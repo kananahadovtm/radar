@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-11-28T14:30:57.309954+00:00",
-"generatedAtBaku": "2026-11-28 18:30",
+"generatedAt": "2026-11-28T21:52:36.311202+00:00",
+"generatedAtBaku": "2026-11-29 01:52",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,33 +9,33 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 42,
-"HRAPARAKAM": 18,
-"ArmenianVendetta": 5,
-"caucasar": 8
+"bagramyan26": 20,
+"HRAPARAKAM": 11,
+"ArmenianVendetta": 3,
+"caucasar": 4
 },
 "pages": {
-"apa": 13,
+"apa": 14,
 "qafqazinfo": 14,
 "haqqin": 3,
-"news.am": 25,
-"armenpress-hy": 22,
-"armenpress-en": 19,
-"azatutyun": 10,
-"tert": 10,
-"hetq": 5,
-"hraparak": 14,
-"1in": 15,
+"news.am": 27,
+"armenpress-hy": 15,
+"armenpress-en": 11,
+"azatutyun": 8,
+"tert": 12,
+"hetq": 3,
+"hraparak": 13,
+"1in": 13,
 "primeminister": 1,
-"civilnet": 8,
-"oc-media": 7,
-"jam-news": 3,
+"civilnet": 7,
+"oc-media": 3,
+"jam-news": 0,
 "eeas-press": 10,
 "eeas-azerbaijan": 9,
 "eeas-armenia": 18,
 "euma": 6,
 "europarl": 0,
-"osce": 4,
+"osce": 2,
 "nato": 1,
 "un-press": 0,
 "un-azerbaijan": 0,
@@ -43,10 +43,10 @@
 "armenianweekly": 7,
 "armenian-assembly": 3,
 "arfd": 1,
-"301am": 12,
-"alphanews": 22
+"301am": 0,
+"alphanews": 17
 },
-"search": 194
+"search": 98
 },
 "errors": {
 "azertag": "403 Client Error: Forbidden for url: https://azertag.az/",
@@ -57,6 +57,6 @@
 "undp-azerbaijan": "403 Client Error: Forbidden for url: https://www.undp.org/azerbaijan",
 "undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia",
 "asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/",
-"search:European Parliament Azerbaijan": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=European+Parliament+Azerbaijan+when%3A2d&hl=en&gl=US&ceid=US:en"
+"301am": "no links found (page may need JavaScript or blocks bots)"
 }
 }
