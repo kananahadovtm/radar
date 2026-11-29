@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-11-28T21:52:36.311202+00:00",
-"generatedAtBaku": "2026-11-29 01:52",
+"generatedAt": "2026-11-29T03:15:46.821934+00:00",
+"generatedAtBaku": "2026-11-29 07:15",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,15 +9,15 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 20,
-"HRAPARAKAM": 11,
+"bagramyan26": 17,
+"HRAPARAKAM": 10,
 "ArmenianVendetta": 3,
-"caucasar": 4
+"caucasar": 3
 },
 "pages": {
 "apa": 14,
 "qafqazinfo": 14,
-"haqqin": 3,
+"haqqin": 4,
 "news.am": 27,
 "armenpress-hy": 15,
 "armenpress-en": 11,
@@ -27,7 +27,7 @@
 "hraparak": 13,
 "1in": 13,
 "primeminister": 1,
-"civilnet": 7,
+"civilnet": 8,
 "oc-media": 3,
 "jam-news": 0,
 "eeas-press": 10,
@@ -43,10 +43,10 @@
 "armenianweekly": 7,
 "armenian-assembly": 3,
 "arfd": 1,
-"301am": 0,
+"301am": 10,
 "alphanews": 17
 },
-"search": 98
+"search": 75
 },
 "errors": {
 "azertag": "403 Client Error: Forbidden for url: https://azertag.az/",
@@ -56,7 +56,6 @@
 "pace": "403 Client Error: Forbidden for url: https://pace.coe.int/en/news",
 "undp-azerbaijan": "403 Client Error: Forbidden for url: https://www.undp.org/azerbaijan",
 "undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia",
-"asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/",
-"301am": "no links found (page may need JavaScript or blocks bots)"
+"asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/"
 }
 }
