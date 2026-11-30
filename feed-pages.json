@@ -1,9 +1,14 @@
 {
-"generatedAt": "2026-11-29T20:53:28.070552+00:00",
-"generatedAtBaku": "2026-11-30 00:53",
+"generatedAt": "2026-11-30T02:56:29.931017+00:00",
+"generatedAtBaku": "2026-11-30 06:56",
 "hours": 30,
 "pages": {
 "apa": [
+{
+"title": "Lavrov: NATO qüvvələrinin Ukraynada mövcudluğu Rusiya ilə münaqişə riskini artıracaq 02:07 30 noyabr 2026",
+"url": "https://apa.az/mdb-olkeleri/lavrov-nato-quvvelerinin-ukraynada-movcudlugu-rusiya-ile-munaqise-riskini-artiracaq-1018195",
+"firstSeenBaku": "2026-11-30 06:56"
+},
 {
 "title": "Bakının Suraxanı və Sabunçu rayonlarının bir neçə küçəsində təmir işləri aparılacaq 00:13 30 noyabr 2026",
 "url": "https://apa.az/sosial/bakinin-suraxani-ve-sabuncu-rayonlarinin-bir-nece-kucesinde-temir-isleri-aparilacaq-1018185",
@@ -35,16 +40,6 @@
 "firstSeenBaku": "2026-11-30 00:53"
 },
 {
-"title": "Səudiyyə Ərəbistanı Ədən şəhərini “qırmızı xətt” elan edib, husilərlə sülhün şərtini açıqlayıb 15:46 29 noyabr 2026",
-"url": "https://apa.az/asiya/seudiyye-erebistani-eden-seherini-qirmizi-xett-elan-edib-husilerle-sulhun-sertini-aciqlayib-1018138",
-"firstSeenBaku": "2026-11-29 16:34"
-},
-{
-"title": "Dövlət Komissiyası Beynəlxalq Konfransın iştirakçılarının Qarabağa səfərinə dair paylaşım edib 13:27 29 noyabr 2026",
-"url": "https://apa.az/sosial/dovlet-komissiyasi-beynelxalq-konfransin-istirakcilarinin-qarabaga-seferine-dair-paylasim-edib-1018127",
-"firstSeenBaku": "2026-11-29 16:34"
-},
-{
 "title": "Bakının Suraxanı və Sabunçu rayonlarının bir neçə küçəsində təmir işləri aparılacaq 00:13 30 noyabr 2026",
 "url": "https://apa.az/sosial/bakinin-suraxani-ve-sabuncu-rayonlarinin-bir-nece-kucesinde-temir-isleri-aparilacaq-1018185?locale=az",
 "firstSeenBaku": "2026-11-30 00:53"
@@ -53,13 +48,6 @@
 "title": "Azərbaycanın rəqəmsal hökumət reytinqində 36 pilləlik sıçrayışı: uğurun arxasında nə dayanır? - TƏHLİL 19:27 20 noyabr 2026",
 "url": "https://apa.az/ikt/azerbaycanin-reqemsal-hokumet-reytinqinde-36-pillelik-sicrayisi-ugurun-arxasinda-ne-dayanir-tehlil-1015796",
 "firstSeenBaku": "2026-11-29 01:52"
-}
-],
-"report": [
-{
-"title": "Biznes BakÄ±da \"RelyOn Azerbaijan\"Ä±n yeni tÉlim mÉrkÉzi aÃ§Ä±lÄ±b 28 noyabr, 2026 10:00",
-"url": "https://report.az/biznes-xeberleri/bakida-relyon-azerbaijan-in-yeni-telim-merkezi-acilib",
-"firstSeenBaku": "2026-11-30 00:53"
 }
 ],
 "qafqazinfo": [
@@ -134,91 +122,16 @@
 "firstSeenBaku": "2026-11-29 01:52"
 }
 ],
-"caliber": [
+"haqqin": [
 {
-"title": "Балтийский вектор: Азербайджан укрепляет связи с Литвой и Эстонией Обзор Хазара Ахундова",
-"url": "https://caliber.az/post/baltijskij-vektor-azerbajdzhan-ukreplyaet-svyazi-s-litvoj-i-estoniej",
-"firstSeenBaku": "2026-11-30 00:53"
+"title": "Российская база, референдум, «последнее препятствие к миру» из заявлений Пашиняна",
+"url": "https://haqqin.az/newsarchive/399798",
+"firstSeenBaku": "2026-11-30 06:56"
 },
 {
-"title": "9 Пульс возрождения: созидательная летопись Карабаха Обзор Теймура Атаева 1113 27 Ноября 2026 13:47",
-"url": "https://caliber.az/post/puls-vozrozhdeniya-sozidatelnaya-letopis-karabaha",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "СОЦИУМ 29 НОЯБРЯ 2026 15:30 Дача кербалаи Исрафила Гаджиева: загородная архитектура старого Баку Экскурс в историю на Caliber.Az",
-"url": "https://caliber.az/post/dacha-kerbalai-israfila-gadzhieva-zagorodnaya-arhitektura-starogo-baku",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "АНАЛИТИКА 29 НОЯБРЯ 2026 08:59 Экономика сопряжения: Баку и Москва расширяют поле делового сотрудничества Обзор Хазара Ахундова",
-"url": "https://caliber.az/post/ekonomika-sopryazheniya-baku-i-moskva-rasshiryayut-pole-delovogo-sotrudnichestva",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "Известный азербайджанский певец впал в кому КУЛЬТУРА 30 Ноября 2026 00:16 70",
-"url": "https://caliber.az/post/izvestnyj-azerbajdzhanskij-pevec-vpal-v-komu",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "В двух районах Баку будет ограничено движение транспорта СОЦИУМ 30 Ноября 2026 00:08 48",
-"url": "https://caliber.az/post/v-dvuh-rajonah-baku-budet-ogranicheno-dvizhenie-transporta",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "Пашинян: Нам нужен мир РЕГИОН 29 Ноября 2026 23:54 48",
-"url": "https://caliber.az/post/pashinyan-nam-nuzhen-mir",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "Премьер Армении не видит необходимости в присутствии российской военной базы РЕГИОН 29 Ноября 2026 23:37 26",
-"url": "https://caliber.az/post/premer-armenii-ne-vidit-neobhodimosti-v-prisutstvii-rossijskoj-voennoj-bazy",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "Пашинян рассказал, что обсудит с Путиным в Москве РЕГИОН 29 Ноября 2026 23:30 23",
-"url": "https://caliber.az/post/pashinyan-rasskazal-chto-obsudit-s-putinym-v-moskve",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "Яковлев: Одной из ключевых проблем венчурного рынка Азербайджана остается доступ к финансированию ЭКОНОМИКА 29 Ноября 2026 23:13",
-"url": "https://caliber.az/post/yakovlev-odnoj-iz-klyuchevyh-problem-venchurnogo-rynka-azerbajdzhana-ostaetsya-dostup-k-finansirovaniyu",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "Ракета компании SpaceX с кораблем Cygnus XL успешно стартовала к МКС МИР 29 Ноября 2026 22:23",
-"url": "https://caliber.az/post/raketa-kompanii-spacex-s-korablem-cygnus-xl-uspeshno-startovala-k-mks",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "Делегация Азербайджана ознакомилась с достопримечательностями Ташкента ФОТО РЕГИОН 29 Ноября 2026 20:23",
-"url": "https://caliber.az/post/delegaciya-azerbajdzhana-oznakomilas-s-dostoprimechatelnostyami-tashkenta",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "В Баку авария осложнила движение на проспекте Гейдара Алиева СОЦИУМ 29 Ноября 2026 19:28",
-"url": "https://caliber.az/post/v-baku-avariya-oslozhnila-dvizhenie-na-prospekte-gejdara-alieva",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "«Карабах» обыграл «Сумгайыт» со счетом 4:2 в чемпионате Азербайджана СПОРТ 29 Ноября 2026 19:24",
-"url": "https://caliber.az/post/karabah-obygral-sumgajyt-so-schetom-4-2-v-chempionate-azerbajdzhana",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "Азербайджанский боксер Наби Искендеров обеспечил себе медаль Кубка мира СПОРТ 29 Ноября 2026 18:51",
-"url": "https://caliber.az/post/azerbajdzhanskij-bokser-nabi-iskenderov-obespechil-sebe-medal-kubka-mira",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "Кобахидзе заявил о важных договоренностях с Азербайджаном в энергетике ПОЛИТИКА 29 Ноября 2026 18:47",
-"url": "https://caliber.az/post/kobahidze-zayavil-o-vazhnyh-dogovorennostyah-s-azerbajdzhanom-v-energetike",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "В Азербайджане ожидаются интенсивные ливни и сели на горных реках СОЦИУМ 29 Ноября 2026 18:39",
-"url": "https://caliber.az/post/v-azerbajdzhane-ozhidayutsya-intensivnye-livni-i-seli-na-gornyh-rekah",
-"firstSeenBaku": "2026-11-30 00:53"
+"title": "Польша готова, НАТО медлит, а дроны все летят Разбираем с Дикинсоном и Малинионисом; все еще актуально 29 ноября 2026, 12:17 3285",
+"url": "https://haqqin.az/newsarchive/399747",
+"firstSeenBaku": "2026-11-29 16:34"
 }
 ],
 "news.am": [
@@ -235,11 +148,6 @@
 {
 "title": "ՈՒՂԻՂ. Նիկոլ Փաշինյանի հարցազրույցը Հանրային հեռուստաընկերությանը",
 "url": "https://news.am/hy/news/1077954",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "«8-ամյա երեխայիս դպրոց չեմ ուղարկել․ հագուստ չուներ»․ Արցախից տեղահանված ընտանիքը ծանր վիճակում է",
-"url": "https://news.am/hy/news/1077968",
 "firstSeenBaku": "2026-11-30 00:53"
 },
 {
@@ -273,6 +181,11 @@
 "firstSeenBaku": "2026-11-30 00:53"
 },
 {
+"title": "նոյեմբերի 29 | 21:18 «8-ամյա երեխայիս դպրոց չեմ ուղարկել․ հագուստ չուներ»․ Արցախից տեղահանված ընտանիքը ծանր վիճակում է",
+"url": "https://news.am/hy/news/1077968",
+"firstSeenBaku": "2026-11-30 00:53"
+},
+{
 "title": "նոյեմբերի 29 | 20:38 Ընդդիմությունը 6 ձայն չի տալու, Փաշինյանը պատրա՞ստ է հրաժարականի. Անդրանիկ Գևորգյան",
 "url": "https://news.am/hy/news/1077961",
 "firstSeenBaku": "2026-11-30 00:53"
@@ -283,12 +196,7 @@
 "firstSeenBaku": "2026-11-30 00:53"
 },
 {
-"title": "նոյեմբերի 29 | 20:19 Երևանի գլխավոր տոնածառի լույսերը կվառվեն դեկտեմբերի 12-ին",
-"url": "https://news.am/hy/news/1077956",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "նոյեմբերի 29 | 20:12 Ձյունառատ ցիկլոն է ներթափանցում Հայաստան․ որոշ մարզերում ջերմաստիճանը կնվազի 12 աստիճանով",
+"title": "Ուղիղ Ձյունառատ ցիկլոն է ներթափանցում Հայաստան․ որոշ մարզերում ջերմաստիճանը կնվազի 12 աստիճանով",
 "url": "https://news.am/hy/news/1077955",
 "firstSeenBaku": "2026-11-30 00:53"
 },
@@ -336,6 +244,11 @@
 "title": "Հայաստանում առատ ձյուն է սպասվում",
 "url": "https://news.am/hy/stories/3647",
 "firstSeenBaku": "2026-11-29 16:34"
+},
+{
+"title": "Երեմյանի փորձը՝ Հայաստանի կայուն գյուղատնտեսության զարգացման համար հոկտեմբերի 24, 11:39",
+"url": "https://news.am/hy/news/1070000",
+"firstSeenBaku": "2026-11-30 06:56"
 },
 {
 "title": "Ովքե՞ր են գնում Հայաստանի թանկացող բնակարանները նոյեմբերի 29, 12:05",
@@ -390,6 +303,11 @@
 "title": "Ֆրանսիականի ու պորտուգալականի փոխարեն՝ չինա-արաբա-հայկական կոնսորցիում. ովքեր են հաղթել Երևանի աղբի վերամշակման գործարանի մրցույթում",
 "url": "https://www.azatutyun.am/a/33867096.html",
 "firstSeenBaku": "2026-11-29 16:34"
+},
+{
+"title": "5 «Անկախությունը Փաշինյանի համար հիմա ատելի է». անկախության մասին ֆիլմը արգելում են ցուցադրել",
+"url": "https://www.azatutyun.am/a/33722589.html",
+"firstSeenBaku": "2026-11-30 06:56"
 }
 ],
 "tert": [
@@ -623,6 +541,11 @@
 "title": "2026-11-28 Միլիարդ դոլարի հայց Վաշինգտոնում․ հայ գործարարը և ամերիկյան ազդեցության ցանցը",
 "url": "https://www.1in.am/3784806.html",
 "firstSeenBaku": "2026-11-29 01:52"
+},
+{
+"title": "2026-11-28 Հայաստանի ընտրությունը և Մոսկվայի ռազմավարական հաշվարկը",
+"url": "https://www.1in.am/3784809.html",
+"firstSeenBaku": "2026-11-29 01:52"
 }
 ],
 "civilnet": [
@@ -640,6 +563,11 @@
 "title": "Podcast Armenian Wine Week seeks to win over the world 30 October, 20:05",
 "url": "https://civilnet.am/en/news/1015109",
 "firstSeenBaku": "2026-11-29 07:15"
+},
+{
+"title": "Hrair Balian Yes, Armenia needs a new constitution that will end one-man rule 22 November, 17:24",
+"url": "https://civilnet.am/en/news/1015559",
+"firstSeenBaku": "2026-11-30 06:56"
 }
 ],
 "osce": [
