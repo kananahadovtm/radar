@@ -1,80 +1,120 @@
 {
-"generatedAt": "2026-11-30T14:26:36.334134+00:00",
-"generatedAtBaku": "2026-11-30 18:26",
+"generatedAt": "2026-12-01T05:04:28.500853+00:00",
+"generatedAtBaku": "2026-12-01 09:04",
 "hours": 30,
 "pages": {
 "apa": [
 {
-"title": "Paşinyan Putinlə telefonla danışıb 16:37 30 noyabr 2026",
-"url": "https://apa.az/mdb-olkeleri/pasinyan-putinle-telefonla-danisib-1018447",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Müğənni Vaqif Şıxəliyev vəfat edib 08:30 1 dekabr 2026",
+"url": "https://apa.az/incesenet/mugenni-vaqif-sixeliyev-vefat-edib-1018557",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Lavrov NATO Baş katibinin müharibəyə hazırlaşmaq çağırışını dəlilik adlandırıb 16:18 30 noyabr 2026",
-"url": "https://apa.az/mdb-olkeleri/lavrov-nato-bas-katibinin-muharibeye-hazirlasmaq-cagirisini-delilik-adlandirib-1018443",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Bakıda bu yollarda sıxlıq var - SİYAHI 08:11 1 dekabr 2026",
+"url": "https://apa.az/sosial/bakida-bu-yollarda-sixliq-var-siyahi-1018547",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Ədliyyə naziri Naxçıvanda vətəndaşları qəbul edəcək 16:11 30 noyabr 2026",
-"url": "https://apa.az/sosial/edliyye-naziri-naxcivanda-vetendaslari-qebul-edecek-1018439",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Hikmət Hacıyev Atlantik Şurasının Avrasiya Mərkəzinin baş direktoru ilə görüşüb 04:40 1 dekabr 2026",
+"url": "https://apa.az/xarici-siyaset/hikmet-haciyev-atlantik-surasinin-avrasiya-merkezinin-bas-direktoru-ile-gorusub-1018537",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Netanyahu Qəzza məsələsində Trampın planı əsasında Sülh Şurası ilə işləmək niyyətindədir 02:02 1 dekabr 2026",
+"url": "https://apa.az/asiya/netanyahu-qezza-meselesinde-trampin-plani-esasinda-sulh-surasi-ile-islemek-niyyetindedir-1018530",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Estoniya Rusiya ilə quru sərhədini insanlar və nəqliyyat vasitələri üçün bağlayıb 00:40 1 dekabr 2026",
+"url": "https://apa.az/avropa/estoniya-rusiya-ile-quru-serhedini-insanlar-ve-neqliyyat-vasiteleri-ucun-baglayib-1018524",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Livan BMT sülhməramlılarının mandatının 6 ay uzadılmasını istəyir 22:43 30 noyabr 2026",
+"url": "https://apa.az/asiya/livan-bmt-sulhmeramlilarinin-mandatinin-6-ay-uzadilmasini-isteyir-1018504",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Ermənistan və ABŞ “Tramp marşrutu”nun idarəedici şirkəti ilə bağlı danışıqları yekunlaşdırıb 22:22 30 noyabr 2026",
+"url": "https://apa.az/mdb-olkeleri/ermenistan-ve-abs-tramp-marsrutunun-idareedici-sirketi-ile-bagli-danisiqlari-yekunlasdirib-1018502",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Leyla Əliyeva “INMerge 2026” İnnovasiya Sammitində iştirak edib 22:11 30 noyabr 2026",
+"url": "https://apa.az/maliyye/leyla-eliyeva-inmerge-2026-innovasiya-sammitinde-istirak-edib-1018500",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Leyla Əliyeva əsaslı təmir olunmuş Yanıq Mərkəzinin açılışında iştirak edib 21:34 30 noyabr 2026",
+"url": "https://apa.az/sosial/leyla-eliyeva-esasli-temir-olunmus-yaniq-merkezinin-acilisinda-istirak-edib-1018496",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Karapetyan Paşinyanı böhtana görə məhkəməyə verib 21:12 30 noyabr 2026",
+"url": "https://apa.az/mdb-olkeleri/karapetyan-pasinyani-bohtana-gore-mehkemeye-verib-1018493",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Səfir: 700-dən çox ukraynalı uşaq Azərbaycanda reabilitasiya proqramlarından yararlanıb 20:03 30 noyabr 2026",
+"url": "https://apa.az/xarici-siyaset/sefir-700-den-cox-ukraynali-usaq-azerbaycanda-reabilitasiya-proqramlarindan-yararlanib-1018489",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Aİ və NATO-nun yüksək səviyyəli rəsmiləri Ukraynaya səfər ediblər 19:49 30 noyabr 2026",
+"url": "https://apa.az/avropa/ai-ve-nato-nun-yuksek-seviyyeli-resmileri-ukraynaya-sefer-edibler-1018486",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Estoniya Rusiya ilə quru sərhədini insanlar və nəqliyyat vasitələri üçün bağlayıb 00:40 1 dekabr 2026",
+"url": "https://apa.az/avropa/estoniya-rusiya-ile-quru-serhedini-insanlar-ve-neqliyyat-vasiteleri-ucun-baglayib-1018524?locale=az",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
 "title": "USAID-lə bağlı yeni ifşalar: İlon Maskın ittihamları və Azərbaycanın illər əvvəl səsləndirdiyi narahatlıqlar – TƏHLİL 15:43 30 noyabr 2026",
 "url": "https://apa.az/siyasi/usaid-le-bagli-yeni-ifsalar-ilon-maskin-ittihamlari-ve-azerbaycanin-iller-evvel-seslendirdiyi-narahatliqlar-tehlil-1018414",
 "firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Bakı Metropolitenində iki tunelin qazıntı işlərinin 60%-dən çoxu tamamlanıb 15:37 30 noyabr 2026",
-"url": "https://apa.az/infrastruktur/baki-metropoliteninde-iki-tunelin-qazinti-islerinin-60-den-coxu-tamamlanib-1018424",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "“Oliver Wyman”: Azərbaycanın dövlət şirkətləri fond birjasında listinqə çıxa bilər 15:02 30 noyabr 2026",
-"url": "https://apa.az/maliyye/oliver-wyman-azerbaycanin-dovlet-sirketleri-fond-birjasinda-listinqe-cixa-biler-1018411",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "“Microsoft Ireland Operations Limited” şirkəti Azərbaycanda vergi uçotuna alınıb 14:45 30 noyabr 2026",
-"url": "https://apa.az/sahibkarliq/microsoft-ireland-operations-limited-sirketi-azerbaycanda-vergi-ucotuna-alinib-1018401",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Gələn il fəsillərin Azərbaycana daxil olma vaxtı açıqlanıb 14:07 30 noyabr 2026",
-"url": "https://apa.az/iqlim-xeberleri/gelen-il-fesillerin-azerbaycana-daxil-olma-vaxti-aciqlanib-1018388",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Malayziya Azərbaycanla iqtisadi əlaqələrin genişləndirilməsində maraqlıdır 11:29",
-"url": "https://apa.az/xarici-siyaset/malayziya-azerbaycanla-iqtisadi-elaqelerin-genislendirilmesinde-maraqlidir-1018312",
-"firstSeenBaku": "2026-11-30 18:26"
 }
 ],
 "qafqazinfo": [
 {
-"title": "Mariya Şarapova Bakıya gəldi - Video",
-"url": "https://qafqazinfo.az/news/detail/mariya-sarapova-bakiya-geldi-video-530255",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Vaqif Şıxəliyev vəfat etdi",
+"url": "https://qafqazinfo.az/news/detail/vaqif-sixeliyev-vefat-etdi-530320",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Vaqif Şıxəliyevin vəziyyəti - Açıqlandı",
-"url": "https://qafqazinfo.az/news/detail/vaqif-sixeliyevin-veziyyeti-aciqlandi-530238",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Hikmət Hacıyev Con Herbstlə görüşdü - Foto",
+"url": "https://qafqazinfo.az/news/detail/hikmet-haciyev-con-herbstle-gorusdu-foto-530314",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Şaumyanın silahdaşının lövhəsi niyə hələ də Bakıda nümayiş etdirilir?",
-"url": "https://qafqazinfo.az/news/detail/saumyanin-silahdasinin-lovhesi-niye-hele-de-bakida-numayis-etdirilir-530206",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Vaşinqtonda tarixi görüş - Türkiyə F-35 proqramına qayıdır?",
+"url": "https://qafqazinfo.az/news/detail/vasinqtonda-tarixi-gorus-turkiye-f-35-proqramina-qayidir-530313",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Bakının bir neçə küçəsində yollar təmirə görə bağlanır - Xəbərdarlıq",
-"url": "https://qafqazinfo.az/news/detail/bakinin-bir-nece-kucesinde-yollar-temire-gore-baglanir-xeberdarliq-530201",
-"firstSeenBaku": "2026-11-30 00:53"
+"title": "Leyla Əliyeva “INMerge” İnnovasiya Sammitində iştirak etdi - Fotolar",
+"url": "https://qafqazinfo.az/news/detail/leyla-eliyeva-inmerge-innovasiya-sammitinde-istirak-etdi-fotolar-530299",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "“Dedilər, köç pulladır, versən, ev sənindir” - Qarabağa qayıdış adı ilə dələduzluq+Video",
-"url": "https://www.youtube.com/embed/Nl6e8Pva__A?si=WjpU7dz5hILui7b5",
-"firstSeenBaku": "2026-11-30 00:53"
+"title": "BMT kürsüsündən Qərbi Azərbaycan çağırışı",
+"url": "https://qafqazinfo.az/news/detail/bmt-kursusunden-qerbi-azerbaycan-cagirisi-530286",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Ədliyyə naziri Naxçıvanda vətəndaşları qəbul edəcək",
+"url": "https://qafqazinfo.az/news/detail/edliyye-naziri-naxcivanda-vetendaslari-qebul-edecek-530295",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Leyla Əliyeva əsaslı təmir olunmuş Yanıq Mərkəzinin açılışında - Fotolar",
+"url": "https://qafqazinfo.az/news/detail/leyla-eliyeva-esasli-temir-olunmus-yaniq-merkezinin-acilisinda-fotolar-530296",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Karapetyan Paşinyanı məhkəməyə verdi",
+"url": "https://qafqazinfo.az/news/detail/karapetyan-pasinyani-mehkemeye-verdi-530288",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
 "title": "Azərbaycan Universitetinin rektoru sayt təqdimatında çıxış etdi - Fotolar",
@@ -87,147 +127,147 @@
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "Təl-Əvivə uçan təyyarənin Bakıya qayıtma səbəbi - Açıqlandı",
-"url": "https://qafqazinfo.az/news/detail/tel-evive-ucan-teyyarenin-bakiya-qayitma-sebebi-aciqlandi-530253",
+"title": "Mariya Şarapova Bakıya gəldi - Video",
+"url": "https://qafqazinfo.az/news/detail/mariya-sarapova-bakiya-geldi-video-530255",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "İrandan Azərbaycana uçuş aparatı keçirmək istədilər",
-"url": "https://qafqazinfo.az/news/detail/irandan-azerbaycana-ucus-aparati-kecirmek-istediler-530252",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Nümayəndə heyətimiz Daşkənddə Heydər Əliyevin abidəsini ziyarət etdi - Fotolar",
-"url": "https://qafqazinfo.az/news/detail/numayende-heyetimiz-daskendde-heyder-eliyevin-abidesini-ziyaret-etdi-fotolar-530243",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Azərbaycanlı sürücüyə yanğını söndürməyə kömək etdilər - Video",
-"url": "https://qafqazinfo.az/news/detail/azerbaycanli-surucuye-yangini-sondurmeye-komek-etdiler-video-530235",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "“Qarabağ”dan 1700-cü qol",
-"url": "https://qafqazinfo.az/news/detail/qarabagdan-1700-cu-qol-530228",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Bakıda binada gizlədilən avtomat tapıldı",
-"url": "https://qafqazinfo.az/news/detail/bakida-binada-gizledilen-avtomat-tapildi-530211",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Bakıda qadın və uşaqlara əxlaqsız hərəkətlər edən kişini - Polis saxladı",
-"url": "https://qafqazinfo.az/news/detail/bakida-qadin-ve-usaqlara-exlaqsiz-hereketler-eden-kisini-polis-saxladi-530199",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "Vaqif Şıxəliyev süni tənəffüs aparatına qoşulub - Ailəsi kömək istəyir - Yenilənib",
+"title": "29.11.2026 22:15 Vaqif Şıxəliyev süni tənəffüs aparatına qoşulub - Ailəsi kömək istəyir - Yenilənib",
 "url": "https://qafqazinfo.az/news/detail/vaqif-sixeliyev-suni-teneffus-aparatina-qosulub-ailesi-komek-isteyir-yenilenib-530197",
+"firstSeenBaku": "2026-11-30 18:26"
+},
+{
+"title": "30.11.2026 12:20 Vaqif Şıxəliyevin vəziyyəti - Açıqlandı",
+"url": "https://qafqazinfo.az/news/detail/vaqif-sixeliyevin-veziyyeti-aciqlandi-530238",
 "firstSeenBaku": "2026-11-30 18:26"
 }
 ],
 "haqqin": [
 {
-"title": "«Дедовщина» в регионе. И посол России пугает Иран Зангезурским коридором обзор на haqqin.az 14:56 2912",
+"title": "Ереван между Москвой, Брюсселем и соседями Наша аналитика 02:12 2084",
+"url": "https://haqqin.az/newsarchive/399893",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "«Дедовщина» в регионе. И посол России пугает Иран Зангезурским коридором обзор на haqqin.az 30 ноября 2026, 14:56 4572",
 "url": "https://haqqin.az/newsarchive/399864",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "Граница на замке для всех",
-"url": "https://haqqin.az/newsarchive/399878",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Закрыли границу с Россией",
+"url": "https://haqqin.az/newsarchive/399907",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Путин на связи с Пашиняном обновлено 16:41",
-"url": "https://haqqin.az/newsarchive/399869",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Электоральный удар по партии Пашиняна Это может помешать миру…",
-"url": "https://haqqin.az/newsarchive/399874",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "США и Армения завершили переговоры",
+"url": "https://haqqin.az/newsarchive/399899",
+"firstSeenBaku": "2026-12-01 09:04"
 }
 ],
 "news.am": [
 {
-"title": "Բաքվից Թել Ավիվ թռչող ինքնաթիռը հետ է շրջվել Հայաստանի երկնքում. Jerusalem Post",
-"url": "https://news.am/hy/news/1078172",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "«Ուժեղ Հայաստանը» դեկտեմբերի 2-ին ակցիա կիրականացնի Հակակոռուպցիոն դատարանի դիմաց",
+"url": "https://news.am/hy/news/1078215",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Սամվել Կարապետյանը դատի է տվել Նիկոլ Փաշինյանին. պահանջում է հերքում և 6 միլիոն դրամի փոխհատուցում",
-"url": "https://news.am/hy/news/1078175",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Հրապարակվել է «Թրամփի ուղի՝ հանուն միջազգային խաղաղության և բարգավաճման» նախագծի վերաբերյալ ռազմավարական համագործակցության մասին շրջանակային համաձայնագիրը",
+"url": "https://news.am/hy/news/1078197",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Պուտինի և Փաշինյանի հեռախոսազրույցը կայացել է հայկական կողմի նախաձեռնությամբ",
-"url": "https://news.am/hy/news/1078136",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "08:46 «Փաստ». Կսահմանվի բնակավայրերի մուտքերի մոտ դրոշների տեղադրման կարգը. նախագիծ",
+"url": "https://news.am/hy/news/1078231",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Տեղի է ունեցել Փաշինյանի և Պուտինի հեռախոսազրույցը",
-"url": "https://news.am/hy/news/1078134",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "08:40 «Հրապարակ»․ ՔՊ-ում էլ չեն հավատում 6 ձայնի լեգենդին. Փաշինյանը հերթական «մուտիտն» է արել",
+"url": "https://news.am/hy/news/1078232",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Օդադեսանտային զորքերի գեներալ-լեյտենանտը բացատրել է, թե ինչու է Ռուսաստանին անհրաժեշտ Հայաստանի ռազմաբազան",
-"url": "https://news.am/hy/news/1078095",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "08:32 Էլեկտրաէներգիայի անջատումներ Երևանի 2 վարչական շրջաններում և 4 մարզերում",
+"url": "https://news.am/hy/news/1078237",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "18:14 Ուղիղ Փաշինյանը Մոսկվա մեկնելուց առաջ զանգահարել է Պուտինին I ԼՈՒՐԵՐ I 18:00",
+"title": "08:16 «Իրավունք». ՔՊ–ում ապշած են Փաշինյանի հայտարարությունից. «Ո՞նց կարա տենց բան լինի»",
+"url": "https://news.am/hy/news/1078226",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "08:10 «Ժողովուրդ». Փաշինյանի հանդիպումն անհետ կորածների ծնողների հետ հարթ չի անցել",
+"url": "https://news.am/hy/news/1078225",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "08:04 «Փաստ». Որքա՞ն վթար է եղել Հայաստանի ճանապարհներին, և արդյո՞ք կխստացվեն վարչական տուգանքները",
+"url": "https://news.am/hy/news/1078224",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "00:42 Ռուսաստանի հետ Էստոնիայի սահմանը պաշտոնապես փակվել է",
+"url": "https://news.am/hy/news/1078218",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "00:14 Փաշինյանը հույս ունի ստանալ Իսպանիայի աջակցությունը",
+"url": "https://news.am/hy/news/1078216",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "նոյեմբերի 30 | 23:00 Հայաստանում արդյունաբերական արտադրանքը կրճատվել է հիմնական մետաղների արտադրության նվազման պատճառով. ԵԱԶԲ",
+"url": "https://news.am/hy/news/1078159",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "նոյեմբերի 30 | 22:31 Փաշինյանը մեկնում է Մոսկվա, իսկ Ալիևը` Վաշինգտոն. «Օրվա ամփոփում»՝ ռուսերեն",
+"url": "https://news.am/hy/news/1078208",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "նոյեմբերի 30 | 22:26 Հայաստանը 640 հազար դոլարի կետչուպ և այլ սոուսներ է արտահանել Վրաստան",
+"url": "https://news.am/hy/news/1078161",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "նոյեմբերի 30 | 22:22 Sport «Ալաշկերտը» 400-րդ հանդիպումն անցկացրեց Հայաստանի Պրեմիեր լիգայում",
+"url": "https://sport.news.am/arm/news/170591",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "նոյեմբերի 30 | 22:01 Հայաստանը հայտնվել է պետերբուրգցիների ամանորյա արձակուրդների ամենապահանջված ուղղությունների տասնյակում",
+"url": "https://news.am/hy/news/1078162",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "նոյեմբերի 30 | 21:42 Ռազմաբազան դո՞ւրս է բերվելու Հայաստանից. Փաշինյանը Մոսկվա մեկնելուց առաջ զանգահարել է Պուտինին",
+"url": "https://news.am/hy/news/1078206",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "նոյեմբերի 30 | 21:30 Հայաստանի քաղաքացիները Թբիլիսիում բնակարանների ակտիվ գնորդներ են. հետազոտություն",
+"url": "https://news.am/hy/news/1078164",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "նոյեմբերի 30 | 21:25 Ցատկելով հասնել, թե հեռվից նետել. Երևանի աղբամանները՝ փորձություն մայրաքաղաքի բնակիչների համար",
+"url": "https://news.am/hy/news/1078069",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Ուղիղ Փաշինյանը մարդկանց փողոց է հանելու. կդիմանա՞ ճնշումներին ընդդիմությունը I ԼՈՒՐԵՐ I 20:30",
+"url": "https://news.am/hy/news/1078199",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Ուղիղ Փաշինյանը Մոսկվա մեկնելուց առաջ զանգահարել է Պուտինին I ԼՈՒՐԵՐ I 18:00",
 "url": "https://news.am/hy/news/1078182",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "17:26 Հայաստանում փոխվում են գնումների սովորությունները. Yandex Go-ում խանութներից պատվերների թիվն աճել է 2,5 անգամ",
-"url": "https://news.am/hy/news/1078160",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "17:12 Միջազգային փորձագետների հետ քննարկվել է Հայաստանի միգրացիոն ռազմավարությունը",
-"url": "https://news.am/hy/news/1078156",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "16:54 Երևանի քաղաքապետը չեղարկո՞ւմ է ԱՊՊԱ-ն",
-"url": "https://news.am/hy/news/1078138",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "16:13 Այզենկոտի կուսակցությունը պաշտպանել է Թրամփի դիրքորոշումը",
-"url": "https://news.am/hy/news/1078120",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "16:07 «Զանգեզուրի միջանցք»–ը կարմիր գիծ էր Իրանի համար, որը նա կասեցնում էր. փորձագետ",
-"url": "https://news.am/hy/news/1078124",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "15:58 Իրանի ու Ադրբեջանի միջեւ դեռւես անվստահությունը մնում է. Սերգեյ Մելքոնյան",
-"url": "https://news.am/hy/news/1078123",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "15:35 Փաշինյանը երկար չի մնալու. Տիգրան Աբրահամյան",
-"url": "https://news.am/hy/news/1078118",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "15:24 Style Դոնալդ Թրամփի հայրը նախանձում էր որդուն․ զարմուհին ընտանեկան ուշագրավ պատմություն է պատմել",
-"url": "https://style.news.am/arm/news/117373",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
 "title": "Ուղիղ Քարով հարվածել են ավտոբուսի վարորդին. բռնության նոր դեպք երևանյան տրանսպորտում I ԼՈՒՐԵՐ I 12:00",
 "url": "https://news.am/hy/news/1078065",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Ուղիղ ՔՊ–ն պարտվել է մի քանի համայնքներում, Փաշինյանը գաղտնիք է բացահայտել I ԼՈՒՐԵՐ I 09:30",
-"url": "https://news.am/hy/news/1078025",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
@@ -246,9 +286,14 @@
 "firstSeenBaku": "2026-11-30 06:56"
 },
 {
-"title": "Իշխանությունները քայքայել են Հայաստանի ներդրումային միջավայրը․ Ֆարմանյան նոյեմբերի 30, 14:28",
-"url": "https://news.am/hy/news/1078098",
+"title": "Հայաստանում փոխվում են գնումների սովորությունները. Yandex Go-ում խանութներից պատվերների թիվն աճել է 2,5 անգամ Առաքմամբ գնումներն աստիճանաբար դառնում են Հայաստանում առօրյա կյանքի մի մասը։ Եթե նախկինում նոյեմբերի 30, 17:26",
+"url": "https://news.am/hy/news/1078160",
 "firstSeenBaku": "2026-11-30 18:26"
+},
+{
+"title": "Ռուսաստանից Հայաստան գործուղումների պահանջարկն աճել է նոյեմբերի 30, 20:45",
+"url": "https://news.am/hy/news/1078194",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
 "title": "Երևանի կենտրոնում գտնվող խորհրդավոր «ուրվական տունը». ո՞վ է կառուցել Մոսկովյան 22 հասցեի շենքը, և ինչո՞ւ է այն տասնամյակներ շարունակ դատարկ մնում նոյեմբերի 29, 16:33",
@@ -256,8 +301,18 @@
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
+"title": "Երևանի քաղաքապետը չեղարկո՞ւմ է ԱՊՊԱ-ն նոյեմբերի 30, 16:54",
+"url": "https://news.am/hy/news/1078138",
+"firstSeenBaku": "2026-11-30 18:26"
+},
+{
 "title": "Կենտրոնական Ասիան Թուրքիայի, Իրանի և Չինաստանի միջև. Ինչու՞ Վաշինգտոնը չի ստեղծի Միացյալ թուրքական ճակատ նոյեմբերի 30, 08:50",
 "url": "https://news.am/hy/news/1078000",
+"firstSeenBaku": "2026-11-30 18:26"
+},
+{
+"title": "Բաքվից Թել Ավիվ թռչող ինքնաթիռը հետ է շրջվել Հայաստանի երկնքում. Jerusalem Post նոյեմբերի 30, 18:10",
+"url": "https://news.am/hy/news/1078172",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
@@ -271,12 +326,22 @@
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "Հայաստանի պետական սիմֆոնիկ նվագախումբը ելույթ է ունեցել Անդրեա Բոչելիի հետ Հայաստանի պետական սիմֆոնիկ նվագախումբը հերթական միջազգային հաջողությամբ է նշանավորել նոյեմբերի 30, 13:44",
+"title": "Հայաստանի պետական սիմֆոնիկ նվագախումբը ելույթ է ունեցել Անդրեա Բոչելիի հետ նոյեմբերի 30, 13:44",
 "url": "https://news.am/hy/news/1078088",
 "firstSeenBaku": "2026-11-30 18:26"
 }
 ],
 "armenpress-hy": [
+{
+"title": "Հայաստանն ու ԱՄՆ-ն ավարտել են ԹՐԻՓՓ-ի բաժնետերերի համաձայնագրի շուրջ բանակցությունները 20:23, 30 նոյեմբերի",
+"url": "https://armenpress.am/hy/article/1267015",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Քաղաքականություն Նիկոլ Փաշինյանը շնորհավորել է Իսպանիայի Ժողովրդական կուսակցությանը ընտրություններում հաղթանակի առթիվ ՀՀ վարչապետ Նիկոլ Փաշինյանը շնորհավորել է Իսպանիայի Ժողովրդական կուսակցության առաջնորդ Ալբերտո Նունյես Ֆեյխոոյին և նրա գլխավորած քաղաքական ուժին՝ ընտրություններ... 20:45, 30 նոյեմբեր",
+"url": "https://armenpress.am/hy/article/1267017",
+"firstSeenBaku": "2026-12-01 09:04"
+},
 {
 "title": "Հայաստան Համբարձում Մաթևոսյանը Ժնևում կնախագահի ՄԱԿ-ի բնապահպանական կոնվենցիաների հանդիպումների բարձրաստիճան հատվածը 16:07, 30 նոյեմբերի",
 "url": "https://armenpress.am/hy/article/1266986",
@@ -293,49 +358,24 @@
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "Քաղաքականություն «Խաղաղության կամուրջ» նախաձեռնության հաջորդ կլոր սեղան-քննարկումը տեղի կունենա Ադրբեջանում 12:46, 30 նոյեմբերի",
-"url": "https://armenpress.am/hy/article/1266953",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Տուրիզմ Ինչպե՞ս են երևանյան խցանումներն անդրադառնում զբոսաշրջության ոլորտի վրա․ քննարկում 20:40, 30 նոյեմբերի",
+"url": "https://armenpress.am/hy/article/1267016",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Հայաստան Հայաստանում հեռախոսների IMEI գրանցման համակարգ կներդրվի 2027 թվականի հուլիսի 1-ից. 3,000 դրամ տուրքը կառաջարկվի հանել 17:39, 30 նոյեմբերի",
-"url": "https://armenpress.am/hy/article/1267002",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Հայաստան Քաղաքացիությունից զրկելը չի կարող լինել քաղաքական պատժի միջոց. Գալյան 19:35, 30 նոյեմբերի",
+"url": "https://armenpress.am/hy/article/1267012",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Երևան Երևանի Քանաքեռ-Զեյթուն վարչական շրջանի մի շարք հասցեներում 24 ժամ ջուր չի լինի 17:32, 30 նոյեմբերի",
-"url": "https://armenpress.am/hy/article/1267001",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Հայաստան ՊՆ ուսումնական կենտրոնը նոր մասնաշենք ունի. բացման արարողությանը մասնակցել է Պապիկյանը 16:28, 30 նոյեմբերի",
-"url": "https://armenpress.am/hy/article/1266990",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "17:12 Դատական կատարողների միջազգային միության մշտական խորհրդի ամփոփիչ նիստին ներկայացվել է Հայաստանի փորձը",
-"url": "https://armenpress.am/hy/article/1266999",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "16:55 ՌԴ գեներալը Հայաստանում ռազմաբազայի պահպանումը կարևորել է տարածաշրջանում Ռուսաստանի ազդեցության համար",
-"url": "https://armenpress.am/hy/article/1266997",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "16:44 Վիեննայում քննարկվել է Հայաստանի միգրացիոն ռազմավարության վերանայված նախագիծը",
-"url": "https://armenpress.am/hy/article/1266992",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Հայաստան Վաղարշապատը հռչակվել է Հայաստանի 2028 թվականի երիտասարդական մայրաքաղաք 19:13, 30 նոյեմբերի",
+"url": "https://armenpress.am/hy/article/1267011",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
 "title": "Երևան Երևանը վերջին տարիներին ավելացրել է սեփական եկամուտները. Ավինյան 13:27, 30 նոյեմբերի",
 "url": "https://armenpress.am/hy/article/1266961",
 "firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Քաղաքականություն ՀՀ վարչապետի խոսնակը հերքում է Թուրքմենստանում Փաշինյան-Պուտին-Ալիև հանդիպման մասին ռուսական լրատվամիջոցի հրապարակումը 19:38, 9 հոկտեմբերի",
-"url": "https://armenpress.am/hy/article/1262451",
-"firstSeenBaku": "2026-11-29 16:34"
 },
 {
 "title": "Մշակույթ Լոնդոնում հայկական կինոյի փառատոնի շրջանակում կներկայացվեն Հայաստանի մշակութային և բնապահպանական նախաձեռնությունները 10:18, 30 նոյեմբերի",
@@ -344,6 +384,11 @@
 }
 ],
 "armenpress-en": [
+{
+"title": "Armenia and US conclude talks on TRIPP shareholders’ agreement 20:46, 30 November",
+"url": "https://armenpress.am/en/article/1267015",
+"firstSeenBaku": "2026-12-01 09:04"
+},
 {
 "title": "Pashinyan holds phone call with Putin 16:38, 30 November",
 "url": "https://armenpress.am/en/article/1266991",
@@ -355,7 +400,12 @@
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "Armenia Armenian environment minister to chair high-level segment of Espoo Convention meetings in Geneva Armenian Environment Minister Hambardzum Matevosyan is leading a delegation on a visit to Geneva, Switzerland, to participate in the 10th Meeting of the Parties... 16:12, 30 November",
+"title": "Politics Nikol Pashinyan congratulates Spain’s People’s Party on election victory Armenian Prime Minister Nikol Pashinyan congratulated Alberto Núñez Feijóo, leader of Spain’s People’s Party, and his party on their election victory. In a post... 21:10, 30 November",
+"url": "https://armenpress.am/en/article/1267017",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Armenia Armenian environment minister to chair high-level segment of Espoo Convention meetings in Geneva 16:12, 30 November",
 "url": "https://armenpress.am/en/article/1266986",
 "firstSeenBaku": "2026-11-30 18:26"
 },
@@ -370,9 +420,14 @@
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "Politics Prisoners, missing persons discussed during latest Peace Bridge meeting 14:07, 30 November",
-"url": "https://armenpress.am/en/article/1266968",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Armenia Deprivation of citizenship cannot be used as political punishment, Galyan says 19:57, 30 November",
+"url": "https://armenpress.am/en/article/1267012",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Armenia Vagharshapat named Armenia’s youth capital for 2028 19:43, 30 November",
+"url": "https://armenpress.am/en/article/1267011",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
 "title": "Armenia Defense Ministry opens new building at training center 16:40, 30 November",
@@ -380,43 +435,28 @@
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "Social issues Armenia's poverty rate drops by 4.4 percentage points in 2025 15:12, 30 November",
-"url": "https://armenpress.am/en/article/1266977",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Education Education Improvement Project concludes after 12 years in Armenia 13:55, 30 November",
-"url": "https://armenpress.am/en/article/1266965",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "17:17 Armenia presents reforms at UIHJ year-end session in Paris",
+"title": "17:17, 30 November Armenia presents reforms at UIHJ year-end session in Paris",
 "url": "https://armenpress.am/en/article/1266999",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "17:01 Russian general says military base in Armenia essential to maintaining Moscow’s regional influence",
+"title": "17:01, 30 November Russian general says military base in Armenia essential to maintaining Moscow’s regional influence",
 "url": "https://armenpress.am/en/article/1266997",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "16:54 Central Bank of Armenia: exchange rates and prices of precious metals - 30-11-26",
+"title": "16:54, 30 November Central Bank of Armenia: exchange rates and prices of precious metals - 30-11-26",
 "url": "https://armenpress.am/en/article/1266996",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "16:47 Revised draft of Armenia’s migration strategy discussed in Vienna",
+"title": "16:47, 30 November Revised draft of Armenia’s migration strategy discussed in Vienna",
 "url": "https://armenpress.am/en/article/1266992",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "16:32 Armenia appoints new ambassador to Belgium",
+"title": "16:32, 30 November Armenia appoints new ambassador to Belgium",
 "url": "https://armenpress.am/en/article/1266989",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "15:25 SRC chairman meets with ADB Armenia country director",
-"url": "https://armenpress.am/en/article/1266980",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
@@ -431,6 +471,21 @@
 }
 ],
 "azatutyun": [
+{
+"title": "Էստոնիան փակել է Ռուսաստանի հետ սահմանային բոլոր անցակետերը",
+"url": "https://www.azatutyun.am/a/33908933.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Հայաստանն ու ԱՄՆ-ն ավարտել են TRIPP-ի բաժնետերերի համաձայնագրի շուրջ բանակցությունները",
+"url": "https://www.azatutyun.am/a/33908626.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Ինչպե՞ս է աշխատելու Հայաստանում բջջային հեռախոսների IMEI շտեմարանը",
+"url": "https://www.azatutyun.am/a/hayastanoum-bjjayin-herakhosneri-imei-shtemarany/33908563.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
 {
 "title": "Սոս Ավետիսյանը՝ Բելգիայում Հայաստանի դեսպան",
 "url": "https://www.azatutyun.am/a/sos-avetisyany-belgiayoum-hayastani-despan/33908487.html",
@@ -447,19 +502,24 @@
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "«Մենք կարող ենք առերեսվել պետականության ճգնաժամի հետ»․ Ծառուկյանը՝ նոր Սահմանադրության նախագծի մասին",
-"url": "https://www.azatutyun.am/a/33908311.html",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Իլհամ Ալիևը կմեկնի Վաշինգտոն, կհանդիպի Դոնալդ Թրամփին",
-"url": "https://www.azatutyun.am/a/33908300.html",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
 "title": "«Կտա՛ք»... «չե՛նք տա». Փաշինյանը՝ սպառնում է, ընդդիմությունը՝ մերժման ֆլեշմոբ անում",
 "url": "https://www.azatutyun.am/a/pashinyany-sparnoum-e-ynddimoutyouny-merzhum/33908370.html",
 "firstSeenBaku": "2026-11-30 18:26"
+},
+{
+"title": "Ո՞ւմ վրա է հույսը դրել Փաշինյանը",
+"url": "https://www.azatutyun.am/a/33908612.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Մոսկվա մեկնելուց առաջ վարչապետը կրկնում է՝ ռուսական բազայի կարիքը Հայաստանը չունի",
+"url": "https://www.azatutyun.am/a/33865756.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "«Ուզում եմ աշխատել, նոր կյանք սկսել». Աբդուլլայի պատմությունը՝ Գազայից մինչև Երևանի սառը թիթեղյա վագոն",
+"url": "https://www.azatutyun.am/a/33908606.html",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
 "title": "Հայ և ադրբեջանցի փորձագետները հաղթահարել են «առաջին մեծ ճգնաժամը»",
@@ -467,50 +527,45 @@
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
+"title": "«Ուզում եմ աշխատել, նորմալ կյանք եմ ուզում». Աբդուլլայի պատմությունը՝ Գազայից մինչև Երևանի սառը թիթեղյա վագոն",
+"url": "https://www.azatutyun.am/a/33908613.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
 "title": "«Կտա՛ք»... «չե՛նք տա». Փաշինյանը՝ սպառնում է, ընդդիմությունը՝ մերժման ֆլեշմոբ անում",
 "url": "https://www.azatutyun.am/a/33908505.html",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "Ֆրանսիականի ու պորտուգալականի փոխարեն՝ չինա-արաբա-հայկական կոնսորցիում. ովքեր են հաղթել Երևանի աղբի վերամշակման գործարանի մրցույթում",
-"url": "https://www.azatutyun.am/a/33867096.html",
-"firstSeenBaku": "2026-11-29 16:34"
-},
-{
-"title": "2 Պատմական նվաճում․ Հայաստանը ներկայացնող գեղասահորդները Տոկիոյում բրոնզե մեդալ են նվաճել",
-"url": "https://www.azatutyun.am/a/33907917.html",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "3 Հայաստանում ՏԻՄ ընտրություններ են․ քվեարկությունն ընթանում է 12 համայնքում (թարմացվող)",
-"url": "https://www.azatutyun.am/a/33907836.html",
-"firstSeenBaku": "2026-11-29 16:34"
-},
-{
-"title": "5 «Անկախությունը Փաշինյանի համար հիմա ատելի է». անկախության մասին ֆիլմը արգելում են ցուցադրել",
-"url": "https://www.azatutyun.am/a/33722589.html",
-"firstSeenBaku": "2026-11-30 06:56"
+"title": "2 Ավինյանը չի բացառում Երևանում մեքենաների սահմանափակումները, առաջարկում է վերացնել պարտադիր ԱՊՊԱ-ն",
+"url": "https://www.azatutyun.am/a/33908289.html",
+"firstSeenBaku": "2026-12-01 09:04"
 }
 ],
 "tert": [
 {
+"title": "Միասին՝ հանուն ավելի ուժեղ Եվրոպայի․ Փաշինյանը շնորհավորել է Իսպանիայի Ժողովրդական կուսակցությանը՝ ընտրություններում հաղթանակի առիթով",
+"url": "https://www.tert.am/am/news/2026/11/30/nikol-pashinyan-/4292231",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Ալիև-փաշինյանական Սահմանադրությունը խզում է կապը նախորդ պետականության հետ, ամրապնդում է ռեպրեսիվ ռեժիմը․ Լարիսա Ալավերդյան (տեսանյութ)",
+"url": "https://www.tert.am/am/news/2026/11/30/larisa-alaverdyan/4292188",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Հայաստանը և Միացյալ Նահանգներն ավարտել են «ԹՐԻՓՓ զարգացման ընկերություն» ՓԲԸ-ի բաժնետերերի համաձայնագրի շուրջ բանակցությունները",
+"url": "https://www.tert.am/am/news/2026/11/30/tripp-armenia-/4292223",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Նախատեսվում է Հայաստանում ստեղծել բջջային հեռախոսների միասնական IMEI շտեմարան",
+"url": "https://www.tert.am/am/news/2026/11/30/parliament-/4292209",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
 "title": "Սամվել Կարապետյանը դատի է տվել Նիկոլ Փաշինյանին",
 "url": "https://www.tert.am/am/news/2026/11/30/samvel-karapetyan-/4292205",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Տեղի է ունեցել Փաշինյանի և Պուտինի հեռախոսազրույցը",
-"url": "https://www.tert.am/am/news/2026/11/30/pashinyan-putin/4292196",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Առանց ՀՀ-ում տեղակայված ռшզմաբազայի ՌԴ-ն կզրկվի ոչ միայն Հայաստանի, այլև ամբողջ ուղղության վրա ունեցած ազդեցությունից. ՌԴ ԶՈւ գեներալ-լեյտենանտ",
-"url": "https://www.tert.am/am/news/2026/11/30/armenia-russia/4292185",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Եթե Փաշինյանի փոխարեն բանակցեր Սամվել Կարապետյանը, ունենալու էինք հայկական շահից բխող Խաղաղության պայմանագիր. Վարդևանյան",
-"url": "https://www.tert.am/am/news/2026/11/30/vardevanyan-aram/4292187",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
@@ -524,14 +579,24 @@
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "Կան աշխատանքներ, որոնք չպետք է լինեն միայն քաղաքի ուսերին. Երևանը վերջին տարիներին իրականում մեծ դժվարությամբ ավելացրել է իր սեփական եկամուտները. Ավինյանը՝ պետական ֆինանսավորման կարիքի մասին",
-"url": "https://www.tert.am/am/news/2026/11/30/tigran-avinyan/4292141",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Այսօր քաղաքապետ Ավինյանը ձեռնոց նետեց Փաշինյանին․ Հակոբ Բադալյան",
+"url": "https://www.tert.am/am/news/2026/11/30/hakob-badalyan-/4292229",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Թիվ 55 երթուղին սպասարկող ավտոբուսի վարորդը չսահմանված վայրում կանգառ չկատարելու պատճառով ուղևորի կողմից բռնnւթյան է ենթարկվել",
-"url": "https://www.tert.am/am/news/2026/11/30/yerevan-bus/4292134",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Վրաստանում ժամանակավորապես փակվել է Հայաստանի սահման տանող ճանապարհահատվածը՝ «Նինոծմինդա»-«Բավրա» անցակետի ուղղությամբ",
+"url": "https://www.tert.am/am/news/2026/11/30/georgia-/4292240",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Կսահմանվի բնակավայրերի մուտքերի մոտ դրոշների տեղադրման կարգը. նախագիծ. «Փաստ»",
+"url": "https://www.tert.am/am/news/2026/12/01/apartment-flag/4292245",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "«Չե՛նք քվեարկելու». «Ուժեղ Հայաստան»-ի պատգամավորներն անվանական մերժում են Փաշինյանի պնդումը. «Փաստ»",
+"url": "https://www.tert.am/am/news/2026/12/01/strong-armenia/4292244",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
 "title": "Հայաստանի պետական սիմֆոնիկ նվագախումբը ելույթ է ունեցել Անդրեա Բոչելիի հետ",
@@ -540,6 +605,16 @@
 }
 ],
 "hetq": [
+{
+"title": "2026-11-30 20:23:00 Հայաստանն ու ԱՄՆ-ն ավարտել են ԹՐԻՓՓ նախագծի բաժնետերերի համաձայնագրի շուրջ բանակցությունները",
+"url": "https://hetq.am/hy/article/185838",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "2026-11-30 19:01:00 «Փաստորեն»․ որքա՞ն պահպանվող տարածք են օկուպացրել ադրբեջանցիները Հայաստանում",
+"url": "https://hetq.am/hy/article/185832",
+"firstSeenBaku": "2026-12-01 09:04"
+},
 {
 "title": "2026-11-30 18:00:00 Խաղաղության խոստում՝ ինքնության կորստի գնով․ ինքնորոշումից ինքնաուրացում",
 "url": "https://hetq.am/hy/article/185827",
@@ -574,150 +649,165 @@
 "title": "2026-11-30 10:10:00 Ավտոբուսի վարորդ է բռնության ենթարկվել․ «Երևան ավտոբուս»",
 "url": "https://hetq.am/hy/article/185811",
 "firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "2026-11-29 08:00:00 Հայաստանի 12 համայնքում այսօր ՏԻՄ ընտրություններ են",
-"url": "https://hetq.am/hy/article/185791",
-"firstSeenBaku": "2026-11-29 16:34"
-},
-{
-"title": "2026-11-22T12:07:00+04:00 Ադրբեջանն օկուպացրել է Ջերմուկի ջրաբանական արգելավայրի 37 տոկոսը",
-"url": "https://hetq.am/hy/article/185619",
-"firstSeenBaku": "2026-11-30 00:53"
 }
 ],
 "hraparak": [
 {
-"title": "Սպիտակում «Ուժեղ Հայաստան» կուսակցության անդամ Արման Ավետիսյանը քվեարկ...",
-"url": "https://hraparak.am/am/post/d9cb23985f8cedb2a5c23c6b6e16a3e7",
-"firstSeenBaku": "2026-11-29 16:34"
+"title": "Խեղճացած և փակուղի ընկած Փաշինյանը չգիտի ինչպես ժամանակ ձգի",
+"url": "https://hraparak.am/am/post/09e7445ecc793034373cc834c352402a",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Նիկոլ Փաշինյանը և ՔՊ-ն Հայաստանում խաղաղության հիմնական խոչընդոտն են. Տիգրան Աբր...",
-"url": "https://hraparak.am/am/post/28f1802ebcb2e5de21ed1712e49dfca7",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Փաշինյանի քավոր մարզպետի երկրորդ ֆիասկոն Նոյեմբերյանում",
+"url": "https://hraparak.am/am/post/266d5216663b8446593db3632b8f3ea1",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Նիկոլ Փաշինյանը խուսափում է, իր բառերին պատասխան չկա. Օսիպյան",
-"url": "https://hraparak.am/am/post/7c33f07d8895adb38d511d35cbb92152",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Նիկոլ Փաշինյանը Հայաստանի համար դարձել է Ալիևը. Անուշ Միրզոյան",
+"url": "https://hraparak.am/am/post/2b742ff47ed766f8f181af980b0b9771",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Ցանկանում են անվանափոխել Խաղաղության մրցանակը",
-"url": "https://hraparak.am/am/post/854cb28ba8124de2f0aec7c3d0758f00",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "«Սամվել Կարապետյանը կալանավորվել է, որովհետև դեմ է ալիևյան ս...",
+"url": "https://hraparak.am/am/post/08b6559762f3e07853e9be1d9b58cbf6",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Սամվել Կարապետյանը դատի է տվել Նիկոլ Փաշինյանին. պահանջում է...",
+"title": "Փաշինյանի իշխանությունը պնդում է, թե TRIPP-ը խնդիր չէ Իրանի...",
+"url": "https://hraparak.am/am/post/d91507f9317d8881485647285aefb10b",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "«Ուժեղ Հայաստան»-ը բողոքի ակցիա կանցկացնի՝ ընդդեմ «ալիևյան ս...",
+"url": "https://hraparak.am/am/post/eb3c1ddb7c46fbc57513684b4fba187a",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Թուրք վերլուծաբանը՝ TRIPP-ի հետևանքների մասին",
+"url": "https://hraparak.am/am/post/a82ca82fd69170b066c184dfdc4face9",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Ռուս գեներալը զգուշացնում է՝ ՌԴ ռազմաբազան պետք է Հայաստանին",
+"url": "https://hraparak.am/am/post/93741605b5d5680c08514d21dbb1c0bb",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Հարությունյանը հաղթեց ադրբեջանցի բռնցքամարտիկին և դուրս եկավ...",
+"url": "https://hraparak.am/am/post/a87139bb1c8fad7429c5766dd84333b4",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Արևմուտքը կողջունի արդեն ոչ միայն Փաշինյանի, այլև ողջ հայ ժո...",
+"url": "https://hraparak.am/am/post/5de628559399f4fbd6cd6d3e929ef7e3",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Փաշինյանի ժամանակը սպառվում է. ընդդիմությունը չի’ քվեարկելու...",
+"url": "https://hraparak.am/am/post/a4a9473586cd08b716636a9060f31c61",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Բա որ ողջ Հայաստանում ՔՊ-ն պարտվի, ո՜նց ենք ցնծալու",
+"url": "https://hraparak.am/am/post/a823c189fff1294c6b9236e22853b2b7",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Փաշինյանի հետ վեճից հետո աշխատանքից հեռացված բժիշկը նոր աշխա...",
+"url": "https://hraparak.am/am/post/2f271ce7f3f379696da2a1d199195ca5",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Ինչու է Փաշինյանի Մոսկվա այցի օրը փոխվել",
+"url": "https://hraparak.am/am/post/941898c4a855d978ce96f7bd91372baa",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Սամվել Կարապետյանը դատի է տվել Նիկոլ Փաշինյանին. պահանջում է հերքում և...",
 "url": "https://hraparak.am/am/post/d0790298659debf2f192a363d1ee2ff7",
 "firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Փաշինյանն ու Պուտինը զրուցել են․ մանրամասներ",
-"url": "https://hraparak.am/am/post/1d61e66db647924f2f661d7386ce4b96",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Ադրբեջանցիները 44-օրյա պատերազմի մասին ֆիլմ են նկարել",
-"url": "https://hraparak.am/am/post/fc3ad0a9ed0fc77b6a9b514114e5c0e9",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Ադրբեջանը պնդում է՝ կանխել են սահմանը հատելու փորձը",
-"url": "https://hraparak.am/am/post/e253b0281100aaf6a2a50ca1e2422600",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Փաշինյանին անպայման հեռացնելու ենք",
-"url": "https://hraparak.am/am/post/ee308240e2dcda1e58fe2ed1850e0207",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Ինչպես են ուզում սահմանափակել ավտոմեքենաների աճը. մանրամասնե...",
-"url": "https://hraparak.am/am/post/a6802d322d0815e3fe6150177f480a42",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Երևանում ԱՊՊԱ-ի պարտադիր պահանջը կվերացվի՞",
-"url": "https://hraparak.am/am/post/988898db716808827fbfa198462358b9",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Կարո՞ղ է դա հայտնվել Ադրբեջանի վերահսկողության ներքո",
-"url": "https://hraparak.am/am/post/725e2d4521d7a38115c76dd8592fa44a",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Բաքու–Թել Ավիվ չվերթի ինքնաթիռը հետադարձ է կատարել Հայաստանի...",
-"url": "https://hraparak.am/am/post/6b65616bf78a9d2f2c89939d23d7e0e9",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "106 տարի առաջ Խորհրդային Ադրբեջանը Լեռնային Արցախը, Նախիջեւա...",
-"url": "https://hraparak.am/am/post/c7c20082af9e96b9f4f0d51826658e01",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "«Հանրային դաշինք» նախաձեռնությունը մշակել է Սահմանադրությանը...",
-"url": "https://hraparak.am/am/post/0eda79b2d7b429d6617ed05dc0dbc236",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Հայաստանի գեղասահորդները բրոնզե մեդալ են նվաճել",
-"url": "https://hraparak.am/am/post/0425beb3650131c166c4b058f8c3611f",
-"firstSeenBaku": "2026-11-30 00:53"
 }
 ],
 "1in": [
 {
-"title": "Հայաստանի պետական սիմֆոնիկ նվագախումբը ելույթ է ունեցել Անդրեա Բոչելիի հետ",
-"url": "https://www.1in.am/3785324.html",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "Խաղաղության աշխարհաքաղաքական արժեքը Հեղինակ՝ Արամ Ամատունի 08:00 2026.12.01",
+"url": "https://www.1in.am/3785489.html",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
-"title": "Արմեն Գրիգորյանը մեկնում է Վաշինգտոն. օրակարգում TRIPP-ն է",
+"title": "Փաշինյանի օրերը հաշված են․ Ալիևին չեմ մեղադրում, զիջողը Փաշինյանն է Հեղինակ՝ Ժիրայր Ոսկանյան 21:40 2026.11.30",
+"url": "https://www.1in.am/3785485.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Հայաստանում փոխվում են գնումների սովորությունները. Yandex Go-ում խանութներից պատվերների թիվն աճել է 2,5 անգամ Առաքմամբ գնումներն աստիճանաբար դառնում են Հայաստանում առօրյա կյանքի մի մասը։ Եթե նախկինում օնլայն առաքման ծառայություններն առաջին հերթին ասոցացվում էին սրճարաններից …",
+"url": "https://www.1in.am/3785340.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Խաղաղության երաշխիքների փիլիսոփայությունը",
+"url": "https://www.1in.am/3785401.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Էլեկտրաէներգիայի պլանային անջատումներ «Հայաստանի էլեկտրական ցանցեր» փակ բաժնետիրական ընկերությունը տեղեկացնում է, որ դեկտեմբերի 1-ին պլանային նորոգման աշխատանքներ իրականացնելու նպատակով ժամանակավորապես կդադարեցվի հետևյալ հասցեների … 07:30 2026.12.01",
+"url": "https://www.1in.am/3785528.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Նիկոլ Փաշինյանը շնորհավորել է Իսպանիայի Ժողովրդական կուսակցությանը ընտրություններում հաղթանակի առթիվ",
+"url": "https://www.1in.am/3785478.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Պատկերագրքում ընդգրկվել են լավագույն աշխատանքները․ Տիգրան Ավինյան Երևանի քաղաքապետ Տիգրան Ավինյանը գրել է․ «Ամիսներ առաջ մեկնարկեցինք Գեղարվեստական տպագրության մանկապատանեկան միջազգային փառատոնը, որի շրջանակներում Հայաստան ժամանած աշխարհահռչակ արվեստագետներ …",
+"url": "https://www.1in.am/3785449.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Իրանում դոլարի փոխարժեքը մոտեցել է ռեկորդային՝ 3 մլն ռիալի սահմանին․ արժույթն արդեն կշռում են",
+"url": "https://www.1in.am/3785360.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Պեսկովը նախազգուշացրել է ռուս-էստոնական սահմանի փակման հետևանքների մասին",
+"url": "https://www.1in.am/3785466.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Հայաստանի մի շարք տարածաշրջաններում ձյուն և մառախուղ է",
+"url": "https://www.1in.am/3785440.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Իրար ասում ենք այն, ինչ մտածում ենք. Սուլթանյանը՝ Ադրբեջանի քաղհասարակության հետ շփումների մասին",
+"url": "https://www.1in.am/3785428.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Երևանում կայացել է Mix Fight 59 մրցաշարը",
+"url": "https://www.1in.am/3785434.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Ադրբեջանի քաղհասարակության հետ շփման պրոցեսը դրական ազդեցություն է ունեցել հումանիտար հարցերի վրա",
+"url": "https://www.1in.am/3785425.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Մեր քննարկումներն էլ երբեմն հարթ չեն. Մելիքսեթյանը՝ Ադրբեջանի քաղհասարակության հետ շփումների մասին",
+"url": "https://www.1in.am/3785422.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Կա երկկողմ ընկալում խաղաղության գործընթացի ինստիտուցիոնալացման վերաբերյալ. Մինասյան",
+"url": "https://www.1in.am/3785419.html",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "2026-11-30 Արմեն Գրիգորյանը մեկնում է Վաշինգտոն. օրակարգում TRIPP-ն է",
 "url": "https://www.1in.am/3785235.html",
 "firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Անձից անդին՝ պետության հեռանկարը Նիկոլ Փաշինյանի՝ 2031 թվականին պաշտոնից հեռանալու խոստումը նոր հարթություն է հաղորդում Հայաստանի քաղաքական ապագայի մասին բանավեճին։ Երկրի ինստիտուցիոնալ կայացման … Հեղինակ՝ Արամ Ամատունի 08:00 2026.11.30",
-"url": "https://www.1in.am/3785206.html",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Հայաստանի պետական սիմֆոնիկ նվագախումբը ելույթ է ունեցել Անդրեա Բոչելիի հետ Հայաստանի պետական սիմֆոնիկ նվագախումբը հերթական միջազգային հաջողությամբ է նշանավորել իր համերգային գործունեությունը։ Նոյեմբերի 27-ին նվագախումբը համերգով հանդես է եկել աշխարհահռչակ … 14:00 2026.11.30",
-"url": "https://www.1in.am/3785297.html",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "ԱՄՆ-ի ճնշման ներքո Իսրայելը հավանություն է տվել Գազայում խաղաղապահ ուժերի տեղակայմանը․ Axios 16:30 2026.11.30",
-"url": "https://www.1in.am/3785336.html",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Ալիևը վաղը Վաշինգտոնում կհանդիպի Թրամփի հետ",
-"url": "https://www.1in.am/3785309.html",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Լավրովը զգուշացրել է Ուկրաինայում Ռուսաստանի և ՆԱՏՕ-ի միջև ուղիղ բախման ռիսկերի հնարավոր աճի մասին",
-"url": "https://www.1in.am/3785267.html",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Լեհաստանը բավարարել է Հայաստանի դատախազության միջնորդությունը. հետախուզվող անձը հանձնվել է ՀՀ իրավասու մարմիններին",
-"url": "https://www.1in.am/3785248.html",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "TRIPP-ի գործարկումը նշանակալի դեր կունենա՝ որպես համաշխարհային էներգետիկ շուկայի գործոն",
-"url": "https://www.1in.am/3784734.html",
-"firstSeenBaku": "2026-11-29 16:34"
-},
-{
-"title": "2026-11-29 TRIPP-ը և ռուսական ազդեցության աշխարհագրությունը",
-"url": "https://www.1in.am/3785060.html",
-"firstSeenBaku": "2026-11-30 00:53"
 }
 ],
 "primeminister": [
@@ -734,14 +824,34 @@
 ],
 "civilnet": [
 {
-"title": "15:16 Yerevan mayor threatens to scrap mandatory car insurance over traffic congestion",
+"title": "30 November, 22:05 Pashinyan says Armenia sees no need for Russian military base ahead of Moscow visit",
+"url": "https://civilnet.am/en/news/1015735",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "30 November, 20:05 Garo Armen on biotechnology, philanthropy and Armenia’s future",
+"url": "https://civilnet.am/en/news/1015720",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "30 November, 15:16 Yerevan mayor threatens to scrap mandatory car insurance over traffic congestion",
 "url": "https://civilnet.am/en/news/1015716",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "09:49 Armenia sees no need for Russian military base, Pashinyan says",
+"title": "30 November, 09:49 Armenia sees no need for Russian military base, Pashinyan says",
 "url": "https://civilnet.am/en/news/1015713",
 "firstSeenBaku": "2026-11-30 18:26"
+},
+{
+"title": "Prime Minister Nikol Pashinyan says that the country does not need the Russian military base.",
+"url": "https://civilnet.am/en/stories/1267",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "A new frontier for cancer treatment in Armenia",
+"url": "https://civilnet.am/en/stories/1264",
+"firstSeenBaku": "2026-12-01 09:04"
 },
 {
 "title": "Government paves the way for takeover of Electric Networks of Armenia: THIS WEEK IN BUSINESS Armenia’s controversial Amulsar gold mine officially launched operations, marking the end to years of delays over the project. It’s expected to generate $120-$130 17 October, 19:05",
@@ -759,42 +869,56 @@
 "firstSeenBaku": "2026-11-30 06:56"
 }
 ],
+"oc-media": [
+{
+"title": "Azerbaijani activists camp outside German Foreign Ministry to demand release of political prisoners",
+"url": "https://oc-media.org/azerbaijani-activists-camp-outside-german-foreign-ministry-to-demand-release-of-political-prisoners/",
+"firstSeenBaku": "2026-12-01 09:04"
+}
+],
 "jam-news": [
 {
-"title": "Deaths of two residents at specialised care centre in Armenia came to light seven months later",
-"url": "https://jam-news.net/deaths-of-two-residents-at-specialised-care-centre-in-armenia-came-to-light-seven-months-later/",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "“We have overcome our first major crisis”: what came out of the fifth Peace Bridge meeting",
+"url": "https://jam-news.net/we-have-overcome-the-first-serious-crisis-armenian-and-azerbaijani-experts-meet-in-armenia/",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Armenia debates draft new Constitution amid controversy over key provisions",
+"url": "https://jam-news.net/armenia-debates-draft-new-constitution-amid-controversy-over-key-provisions/",
+"firstSeenBaku": "2026-12-01 09:04"
+}
+],
+"eeas-press": [
+{
+"title": "Opening remarks by HR/VP Kaja Kallas for the European Parliament’s discharge procedure for the 2025 budget of the European External Action Service",
+"url": "https://www.eeas.europa.eu/eeas/opening-remarks-hrvp-kaja-kallas-european-parliaments-discharge-procedure-2025-budget-european_en",
+"firstSeenBaku": "2026-12-01 09:04"
+}
+],
+"eeas-armenia": [
+{
+"title": "EU-Armenia: Joint press release on the 7th Meeting of the Partnership Committee",
+"url": "https://www.eeas.europa.eu/eeas/eu-armenia-joint-press-release-7th-meeting-partnership-committee_en?s=216",
+"firstSeenBaku": "2026-12-01 09:04"
 }
 ],
 "osce": [
 {
-"title": "News Item OSCE organizes trip of Dushanbe-based Heads of Mission to Tajik-Afghan border to witness results of international support Date Date 29 November 2026",
-"url": "https://dushanbe.osce.org/news/programme-office-dushanbe/670254",
-"firstSeenBaku": "2026-11-29 16:34"
-}
-],
-"armenianweekly": [
-{
-"title": "November 30, 2026 Armenian authors honored in 2026 Indie Author Project contest",
-"url": "https://armenianweekly.com/2026/11/30/armenian-authors-honored-in-2026-indie-author-project-contest/",
-"firstSeenBaku": "2026-11-30 18:26"
+"title": "News Item OSCE Mission to Skopje supports development of a dedicated Law on Youth Work Date Date 30 November 2026 Location Location North Macedonia",
+"url": "https://skopje.osce.org/news/mission-skopje/670347",
+"firstSeenBaku": "2026-12-01 09:04"
 }
 ],
 "301am": [
 {
+"title": "Armenian Opposition Rejects Pashinyan’s Referendum Proposal Despite Pledge to Leave Office",
+"url": "https://www.301.am/2026/11/23/armenian-opposition-rejects-pashinyans-referendum-proposal-despite-pledge-to-leave-office/",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
 "title": "German Foreign Minister Echoes Azerbaijan’s Constitutional Demands as Pashinyan Prepares to Unveil New Constitution",
 "url": "https://www.301.am/2026/11/22/german-foreign-minister-echoes-azerbaijans-constitutional-demands-as-pashinyan-prepares-to-unveil-new-constitution/",
 "firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "IODA Reports Escalating Legal Pressure on Armenia’s Opposition After June Election",
-"url": "https://www.301.am/2026/11/22/ioda-reports-escalating-legal-pressure-on-armenias-opposition-after-june-election/",
-"firstSeenBaku": "2026-11-30 00:53"
-},
-{
-"title": "European Federation of Journalists Condemns Pashinyan’s Hostile Rhetoric and Repeated Insults Against Journalist",
-"url": "https://www.301.am/2026/11/21/european-federation-of-journalists-condemns-pashinyans-hostile-rhetoric-and-repeated-insults-against-journalist/",
-"firstSeenBaku": "2026-11-29 16:34"
 },
 {
 "title": "Daniel Bek-Pirumian: The Artsakh-Born General Who Helped Save Armenia in 1918",
@@ -804,23 +928,43 @@
 ],
 "alphanews": [
 {
-"title": "“On behalf of all our deputies, I declare that we will not vote for the Aliyev constitution”: Tigran Abrahamyan November 30 2026, 18:10",
+"title": "The new Constitution serves Pashinyan’s interests, not Armenia’s: Harut Sassounian November 30 2026, 23:00",
+"url": "https://alphanews.am/en/the-new-constitution-serves-pashinyans-interests-not-armenias-harut-sassounian/",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Worsening relations with Russia could lead to a serious crisis for Armenia: Andrey Bunich November 30 2026, 22:20",
+"url": "https://alphanews.am/en/worsening-relations-with-russia-could-lead-to-a-serious-crisis-for-armenia-andrey-bunich/",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Moscow will insist on full clarity, and Pashinyan will do everything to avoid it: Sergey Stankevich November 30 2026, 21:30",
+"url": "https://alphanews.am/en/moscow-will-insist-on-full-clarity-and-pashinyan-will-do-everything-to-avoid-it-sergey-stankevich/",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "Why did Pashinyan call Vladimir Putin? Samvel Karapetyan sues Pashinyan Alpha News Room 30.11.2026 November 30 2026, 21:00",
+"url": "https://alphanews.am/en/projects/why-did-pashinyan-call-vladimir-putin-samvel-karapetyan-sues-pashinyan-alpha-news-room-30-11-2026/",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "After the departure of our border guards, Armenia will not find itself between France and Germany; it will remain between Turkey and Azerbaijan: Konstantin Zatulin November 30 2026, 20:00",
+"url": "https://alphanews.am/en/after-the-departure-of-our-border-guards-armenia-will-not-find-itself-between-france-and-germany-it-will-remain-between-turkey-and-azerbaijan-konstantin-zatulin/",
+"firstSeenBaku": "2026-12-01 09:04"
+},
+{
+"title": "“On behalf of all our deputies, I declare that we will not vote for the Aliyev constitution”: Tigran Abrahamyan November 30 2026, 19:10",
 "url": "https://alphanews.am/en/on-behalf-of-all-our-deputies-i-declare-that-we-will-not-vote-for-the-aliyev-constitution-tigran-abrahamyan/",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "Pashinyan and Putin discuss upcoming working visit of Armenian prime minister to Russia by phone November 30 2026, 17:40",
+"title": "Pashinyan and Putin discuss upcoming working visit of Armenian prime minister to Russia by phone",
 "url": "https://alphanews.am/en/pashinyan-and-putin-discuss-upcoming-working-visit-of-armenian-prime-minister-to-russia-by-phone/",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "Will the Russian military base remain in Armenia? Message from a Baku prison Alpha News Room 30.11.2026 November 30 2026, 17:00",
+"title": "Will the Russian military base remain in Armenia? Message from a Baku prison Alpha News Room 30.11.2026",
 "url": "https://alphanews.am/en/projects/will-the-russian-military-base-remain-in-armenia-message-from-a-baku-prison-alpha-news-room-30-11-2026/",
-"firstSeenBaku": "2026-11-30 18:26"
-},
-{
-"title": "Anti-Corruption Court acquits nephew of Catholicos of All Armenians on one charge, finds him guilty on another November 30 2026, 16:18",
-"url": "https://alphanews.am/en/anti-corruption-court-acquits-nephew-of-catholicos-of-all-armenians-on-one-charge-finds-him-guilty-on-another/",
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
@@ -829,8 +973,8 @@
 "firstSeenBaku": "2026-11-30 18:26"
 },
 {
-"title": "It is simply impossible to discuss the draft Constitution in Armenia’s current atmosphere: Gagik Tsarukyan November 30 2026, 10:00",
-"url": "https://alphanews.am/en/it-is-simply-impossible-to-discuss-the-draft-constitution-in-armenias-current-atmosphere-gagik-tsarukyan/",
+"title": "Anti-Corruption Court acquits nephew of Catholicos of All Armenians on one charge, finds him guilty on another November 30 2026, 16:18",
+"url": "https://alphanews.am/en/anti-corruption-court-acquits-nephew-of-catholicos-of-all-armenians-on-one-charge-finds-him-guilty-on-another/",
 "firstSeenBaku": "2026-11-30 18:26"
 }
 ]
