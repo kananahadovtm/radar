@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-02T00:20:44.341991+00:00",
-"generatedAtBaku": "2026-12-02 04:20",
+"generatedAt": "2026-12-02T22:02:05.657187+00:00",
+"generatedAtBaku": "2026-12-03 02:02",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,44 +9,44 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 53,
-"HRAPARAKAM": 6,
-"ArmenianVendetta": 6,
-"caucasar": 6
+"bagramyan26": 67,
+"HRAPARAKAM": 9,
+"ArmenianVendetta": 13,
+"caucasar": 9
 },
 "pages": {
-"apa": 35,
-"qafqazinfo": 32,
-"haqqin": 7,
-"news.am": 45,
-"armenpress-hy": 14,
-"armenpress-en": 26,
-"azatutyun": 16,
-"tert": 15,
-"hetq": 11,
-"hraparak": 10,
-"1in": 18,
-"primeminister": 0,
+"apa": 23,
+"qafqazinfo": 26,
+"haqqin": 9,
+"news.am": 43,
+"armenpress-hy": 20,
+"armenpress-en": 32,
+"azatutyun": 15,
+"tert": 11,
+"hetq": 14,
+"hraparak": 19,
+"1in": 12,
+"primeminister": 2,
 "civilnet": 10,
-"oc-media": 6,
-"jam-news": 2,
-"eeas-press": 2,
-"eeas-azerbaijan": 0,
+"oc-media": 5,
+"jam-news": 4,
+"eeas-press": 4,
+"eeas-azerbaijan": 1,
 "eeas-armenia": 1,
 "euma": 0,
 "europarl": 0,
-"osce": 1,
+"osce": 4,
 "nato": 0,
 "un-press": 3,
 "un-azerbaijan": 1,
 "un-armenia": 0,
-"armenianweekly": 3,
+"armenianweekly": 11,
 "armenian-assembly": 0,
 "arfd": 2,
-"301am": 10,
-"alphanews": 14
+"301am": 11,
+"alphanews": 13
 },
-"search": 204
+"search": 208
 },
 "errors": {
 "azertag": "403 Client Error: Forbidden for url: https://azertag.az/",
@@ -56,9 +56,6 @@
 "pace": "403 Client Error: Forbidden for url: https://pace.coe.int/en/news",
 "undp-azerbaijan": "403 Client Error: Forbidden for url: https://www.undp.org/azerbaijan",
 "undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia",
-"asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/",
-"search:PACE Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=PACE+Armenia+when:2d&hl=en-US&gl=US&ceid=US:en",
-"search:OSCE Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=OSCE+Armenia+when%3A2d&hl=en&gl=US&ceid=US:en",
-"search:NATO Azerbaijan": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=NATO+Azerbaijan+when%3A2d&hl=en&gl=US&ceid=US:en"
+"asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/"
 }
 }
