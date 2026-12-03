@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-02T22:02:05.657187+00:00",
-"generatedAtBaku": "2026-12-03 02:02",
+"generatedAt": "2026-12-03T21:47:37.521073+00:00",
+"generatedAtBaku": "2026-12-04 01:47",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,53 +9,52 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 67,
-"HRAPARAKAM": 9,
+"bagramyan26": 53,
+"HRAPARAKAM": 11,
 "ArmenianVendetta": 13,
-"caucasar": 9
+"caucasar": 10
 },
 "pages": {
-"apa": 23,
-"qafqazinfo": 26,
-"haqqin": 9,
-"news.am": 43,
-"armenpress-hy": 20,
-"armenpress-en": 32,
-"azatutyun": 15,
-"tert": 11,
-"hetq": 14,
-"hraparak": 19,
-"1in": 12,
+"apa": 18,
+"report": 3,
+"qafqazinfo": 23,
+"caliber": 22,
+"haqqin": 10,
+"news.am": 49,
+"armenpress-hy": 32,
+"armenpress-en": 38,
+"azatutyun": 18,
+"tert": 13,
+"hetq": 9,
+"hraparak": 20,
+"1in": 17,
 "primeminister": 2,
-"civilnet": 10,
-"oc-media": 5,
-"jam-news": 4,
-"eeas-press": 4,
+"civilnet": 12,
+"oc-media": 6,
+"jam-news": 2,
+"eeas-press": 7,
 "eeas-azerbaijan": 1,
 "eeas-armenia": 1,
-"euma": 0,
+"euma": 1,
 "europarl": 0,
-"osce": 4,
+"osce": 8,
 "nato": 0,
 "un-press": 3,
-"un-azerbaijan": 1,
-"un-armenia": 0,
-"armenianweekly": 11,
+"un-azerbaijan": 2,
+"un-armenia": 2,
+"asbarez": 8,
+"armenianweekly": 9,
 "armenian-assembly": 0,
-"arfd": 2,
-"301am": 11,
-"alphanews": 13
+"arfd": 0,
+"301am": 3,
+"alphanews": 16
 },
-"search": 208
+"search": 332
 },
 "errors": {
 "azertag": "403 Client Error: Forbidden for url: https://azertag.az/",
-"report": "403 Client Error: Forbidden for url: https://report.az/",
-"caliber": "403 Client Error: Forbidden for url: https://caliber.az/",
-"europarl": "no links found (page may need JavaScript or blocks bots)",
 "pace": "403 Client Error: Forbidden for url: https://pace.coe.int/en/news",
 "undp-azerbaijan": "403 Client Error: Forbidden for url: https://www.undp.org/azerbaijan",
-"undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia",
-"asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/"
+"undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia"
 }
 }
