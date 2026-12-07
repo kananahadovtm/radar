@@ -1,9 +1,14 @@
 {
-"generatedAt": "2026-12-06T18:14:33.904567+00:00",
-"generatedAtBaku": "2026-12-06 22:14",
+"generatedAt": "2026-12-07T00:38:29.566935+00:00",
+"generatedAtBaku": "2026-12-07 04:38",
 "hours": 30,
 "pages": {
 "apa": [
+{
+"title": "Kallas AB ilə ABŞ arasında Rusiya ilə bağlı fikir ayrılıqlarının olduğunu təsdiqləyib 03:18 7 dekabr 2026",
+"url": "https://apa.az/avropa/kallas-ab-ile-abs-arasinda-rusiya-ile-bagli-fikir-ayriliqlarinin-oldugunu-tesdiqleyib-1020254",
+"firstSeenBaku": "2026-12-07 04:38"
+},
 {
 "title": "AVRO-2028-in seçmə mərhələsinin püşkü atılıb, Azərbaycan Türkiyəyə rəqib olub 22:02 6 dekabr 2026",
 "url": "https://apa.az/futbol/avro-2028-in-secme-merhelesinin-pusku-atilib-azerbaycan-turkiyeye-reqib-olub-1020228",
@@ -30,19 +35,9 @@
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "Peskov: Moskva Ermənistanın gələcək kursu ilə bağlı qərarını gözləməyə hazırdır 14:24 6 dekabr 2026",
-"url": "https://apa.az/mdb-olkeleri/peskov-moskva-ermenistanin-gelecek-kursu-ile-bagli-qerarini-gozlemeye-hazirdir-1020174",
-"firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "Azərbaycanın bəzi rayonlarında yollarda görünüş məsafəsi məhdudlaşacaq 14:12 6 dekabr 2026",
-"url": "https://apa.az/hava-haqqinda/azerbaycanin-bezi-rayonlarinda-yollarda-gorunus-mesafesi-mehdudlasacaq-1020163",
-"firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "Azərbaycan millisinin üzvü Böyük Dəbilqə turnirində gümüş medala sahib olub 14:06 6 dekabr 2026",
-"url": "https://apa.az/doyus-novleri/azerbaycan-millisinin-uzvu-boyuk-debilqe-turnirinde-gumus-medala-sahib-olub-1020162",
-"firstSeenBaku": "2026-12-06 22:14"
+"title": "Kallas AB ilə ABŞ arasında Rusiya ilə bağlı fikir ayrılıqlarının olduğunu təsdiqləyib 03:18 7 dekabr 2026",
+"url": "https://apa.az/avropa/kallas-ab-ile-abs-arasinda-rusiya-ile-bagli-fikir-ayriliqlarinin-oldugunu-tesdiqleyib-1020254?locale=az",
+"firstSeenBaku": "2026-12-07 04:38"
 },
 {
 "title": "Saida Mirziyoyeva Birinci vitse-prezident Mehriban Əliyevaya təşəkkür edib 14:03 6 dekabr 2026",
@@ -65,7 +60,29 @@
 "firstSeenBaku": "2026-12-06 13:27"
 }
 ],
+"report": [
+{
+"title": "HikmÉt HacÄ±yev vÉ Alen Simonyan GÉncÉni gÉzib 06 dekabr, 2026 00:21",
+"url": "https://report.az/xarici-siyaset/hikmet-haciyev-ve-alen-simonyan-genceni-gezibler",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "HÉrbi AzÉrbaycan vÉ NATO nÃ¼mayÉndÉlÉri hÉrbi tÉhsil sahÉsindÉ beynÉlxalq ÉmÉkdaÅlÄ±ÄÄ± mÃ¼zakirÉ ediblÉr 04 dekabr, 2026 17:54",
+"url": "https://report.az/herbi-xeberler/azerbaycan-ve-nato-numayendeleri-herbi-tehsil-sahesinde-beynelxalq-emekdasligi-muzakire-edibler",
+"firstSeenBaku": "2026-12-07 04:38"
+}
+],
 "qafqazinfo": [
+{
+"title": "Sergen Yalçından Azərbaycan millisi haqda qalmaqallı açıqlama - Video",
+"url": "https://qafqazinfo.az/news/detail/sergen-yalcindan-azerbaycan-millisi-haqda-qalmaqalli-aciqlama-video-530983",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Azərbaycan Türkiyə ilə eyni qrupda mübarizə aparacaq",
+"url": "https://qafqazinfo.az/news/detail/azerbaycan-turkiye-ile-eyni-qrupda-mubarize-aparacaq-530979",
+"firstSeenBaku": "2026-12-07 04:38"
+},
 {
 "title": "Güclü qar yağdı - Bakı–Şamaxı yolunda hərəkət çətinləşdi+Video",
 "url": "https://qafqazinfo.az/news/detail/guclu-qar-yagdi-bakisamaxi-yolunda-hereket-cetinlesdivideo-530959",
@@ -75,11 +92,6 @@
 "title": "Bakıya sulu qar yağır - Video - Yenilənib",
 "url": "https://qafqazinfo.az/news/detail/bakiya-sulu-qar-yagir-video-yenilenib-530934",
 "firstSeenBaku": "2026-12-06 13:27"
-},
-{
-"title": "Simonyan Xan bağını gəzdi - Video",
-"url": "https://qafqazinfo.az/news/detail/simonyan-xan-bagini-gezdi-video-530931",
-"firstSeenBaku": "2026-12-05 23:29"
 },
 {
 "title": "Simonyan Gəncədən paylaşım etdi - Video",
@@ -95,6 +107,11 @@
 "title": "Bakıda gözlənilən yarmarka açıldı - Fotolar",
 "url": "https://qafqazinfo.az/news/detail/bakida-gozlenilen-yarmarka-acildi-fotolar-530098",
 "firstSeenBaku": "2026-12-06 05:14"
+},
+{
+"title": "Simonyan Xan bağını gəzdi - Video",
+"url": "https://qafqazinfo.az/news/detail/simonyan-xan-bagini-gezdi-video-530931",
+"firstSeenBaku": "2026-12-05 23:29"
 },
 {
 "title": "Simonyan Gəncədən paylaşım etdi - Video",
@@ -115,21 +132,68 @@
 "title": "“TRIPP layihəsi ilə bağlı İranın narahatlıqları aradan qaldırılıb” - Kostanyan",
 "url": "https://qafqazinfo.az/news/detail/tripp-layihesi-ile-bagli-iranin-narahatliqlari-aradan-qaldirilib-kostanyan-530907",
 "firstSeenBaku": "2026-12-05 23:29"
+}
+],
+"caliber": [
+{
+"title": "ЗАНГЕЗУРСКИЙ КОРИДОР",
+"url": "https://caliber.az/search/%D0%B7%D0%B0%D0%BD%D0%B3%D0%B5%D0%B7%D1%83%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%BE%D1%80%D0%B8%D0%B4%D0%BE%D1%80",
+"firstSeenBaku": "2026-12-07 04:38"
 },
 {
-"title": "Bakıya intensiv yağış yağacaq - Xəbərdarlıq",
-"url": "https://qafqazinfo.az/news/detail/bakiya-intensiv-yagis-yagacaq-xeberdarliq-530906",
-"firstSeenBaku": "2026-12-05 23:29"
+"title": "Резервы устойчивости: Fitch высоко оценивает экономическую стабильность Азербайджана Обзор Хазара Ахундова",
+"url": "https://caliber.az/post/rezervy-ustojchivosti-fitch-vysoko-ocenivaet-ekonomicheskuyu-stabilnost-azerbajdzhana",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Зов родных очагов: историческая справедливость и право западных азербайджанцев на возвращение Размышления Теймура Атаева",
+"url": "https://caliber.az/post/pamyat-zemli-istoricheskaya-spravedlivost-i-pravo-zapadnyh-azerbajdzhancev-na-vozvrashenie-zov-rodnyh-ochagov-istoricheskaya-spravedlivost-i-pravo-zapadnyh-azerbajdzhancev-na-vozvrashenie",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "4 Сложная геометрия Еревана: о чем говорили Пашинян и Путин в Москве? Эксперты из Армении и России на Caliber.Az 2181 04 Декабря 2026 18:59",
+"url": "https://caliber.az/post/slozhnaya-geometriya-erevana-o-chem-govorili-pashinyan-i-putin-v-moskve",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "10 Oracle Alloy: новый адрес облачных технологий в Азербайджане 1259 05 Декабря 2026 11:24",
+"url": "https://caliber.az/post/oracle-alloy-novyj-adres-oblachnyh-tehnologij-v-azerbajdzhane",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Азербайджан представлен на Международном фестивале еды D8 в Египте ФОТО СОЦИУМ 06 Декабря 2026 23:25 11",
+"url": "https://caliber.az/post/azerbajdzhan-predstavlen-na-mezhdunarodnom-festivale-edy-d8-v-egipte",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Определились соперники Азербайджана в отборочном турнире ЕВРО-2028 СПОРТ 06 Декабря 2026 22:04 11",
+"url": "https://caliber.az/post/opredelilis-soperniki-azerbajdzhana-v-otborochnom-turnire-evro-2028",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Азербайджан был представлен на дипломатической ярмарке в Киеве ПОЛИТИКА 06 Декабря 2026 22:37",
+"url": "https://caliber.az/post/azerbajdzhan-byl-predstavlen-na-diplomaticheskoj-yarmarke-v-kieve",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Посол Ирландии рассказала о культурной близости Азербайджана и Ирландии КУЛЬТУРА 06 Декабря 2026 19:56",
+"url": "https://caliber.az/post/posol-irlandii-rasskazala-o-kulturnoj-blizosti-azerbajdzhana-i-irlandii",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Посол ЕС назвала культурное сотрудничество важной частью партнерства с Азербайджаном КУЛЬТУРА 06 Декабря 2026 18:45",
+"url": "https://caliber.az/post/posol-es-nazvala-kulturnoe-sotrudnichestvo-vazhnoj-chastyu-partnerstva-s-azerbajdzhanom",
+"firstSeenBaku": "2026-12-07 04:38"
 }
 ],
 "haqqin": [
 {
-"title": "Шесть обликов Никола Пашиняна Наша передовица 13:24 4283",
+"title": "Новость дня Шесть обликов Никола Пашиняна",
 "url": "https://haqqin.az/newsarchive/400454",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "Путин и Пашинян ушли в «холодный диалог» Разбираем вместе с экспертами 12:09 3881",
+"title": "Путин и Пашинян ушли в «холодный диалог» разбираем вместе с экспертами 6 декабря 2026, 12:09 4305",
 "url": "https://haqqin.az/newsarchive/400441",
 "firstSeenBaku": "2026-12-06 13:27"
 },
@@ -142,83 +206,68 @@
 "title": "Призыв стран НАТО к России. Ответ Москвы",
 "url": "https://haqqin.az/newsarchive/400491",
 "firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "Уиткофф и Дмитриев обсуждали превращение Крыма в «элитный курорт» утверждает The Washington Post",
-"url": "https://haqqin.az/newsarchive/400481",
-"firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "Требование России к НАТО: Уйдите...",
-"url": "https://haqqin.az/newsarchive/400478",
-"firstSeenBaku": "2026-12-06 22:14"
 }
 ],
 "news.am": [
+{
+"title": "Փաշինյանին օդանավակայանում դիմավորել է Հորդանանի արդարադատության պետնախարարարը",
+"url": "https://news.am/hy/news/1079478",
+"firstSeenBaku": "2026-12-07 04:38"
+},
 {
 "title": "«Ուժեղ Հայաստանը» կոչ է արել ԱՄՆ դեսպանությանը պարզաբանել «Արևմտյան Ադրբեջանի» մասին նախկին դեսպան Մեթյու Բրայզայի հայտարարությունները",
 "url": "https://news.am/hy/news/1079420",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "22:07 Եվրոպան համաձայնեցրել է Ռուսաստանի հետ բանակցությունների ծրագիրը և խաղաղության խախտման դեպքում պատժամիջոցների վերականգնման մեխանիզմը",
+"title": "դեկտեմբերի 6 | 22:37 WP. Թրամփի բանագնացներն առաջարկել են խաղաղության բանակցությունների շրջանակում Ղրիմը վերածել շքեղ հանգստավայրի",
+"url": "https://news.am/hy/news/1079461",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "դեկտեմբերի 6 | 22:07 Եվրոպան համաձայնեցրել է Ռուսաստանի հետ բանակցությունների ծրագիրը և խաղաղության խախտման դեպքում պատժամիջոցների վերականգնման մեխանիզմը",
 "url": "https://news.am/hy/news/1079459",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "21:45 Sport Եվրո-2028. Հայաստանի մրցակիցներն ընտրական փուլում",
+"title": "դեկտեմբերի 6 | 21:45 Sport Եվրո-2028. Հայաստանի մրցակիցներն ընտրական փուլում",
 "url": "https://sport.news.am/arm/news/170720",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "21:36 Զելենսկին Թրամփին խորհուրդ է տվել փոխել Պուտինի հետ բանակցությունների մարտավարությունը",
+"title": "դեկտեմբերի 6 | 21:36 Զելենսկին Թրամփին խորհուրդ է տվել փոխել Պուտինի հետ բանակցությունների մարտավարությունը",
 "url": "https://news.am/hy/news/1079448",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "20:48 Փաշինյանը աշխատանքային այցով մեկնել է Հորդանան",
+"title": "դեկտեմբերի 6 | 20:48 Փաշինյանը աշխատանքային այցով մեկնել է Հորդանան",
 "url": "https://news.am/hy/news/1079462",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "19:56 Թրամփն ու Շումերը կդառնան քաղաքական «կաղ բադեր». Վաշինգտոնում պայքար կսկսվի նրանց իրավահաջորդների համար. Axios",
+"title": "դեկտեմբերի 6 | 19:56 Թրամփն ու Շումերը կդառնան քաղաքական «կաղ բադեր». Վաշինգտոնում պայքար կսկսվի նրանց իրավահաջորդների համար. Axios",
 "url": "https://news.am/hy/news/1079439",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "19:11 ՆԱՏՕ-ի ռազմական կոմիտեի ապագա ղեկավարը նախազգուշացրել է Եվրոպայի համար ամենավտանգավոր ժամանակաշրջանի մասին",
+"title": "դեկտեմբերի 6 | 19:11 ՆԱՏՕ-ի ռազմական կոմիտեի ապագա ղեկավարը նախազգուշացրել է Եվրոպայի համար ամենավտանգավոր ժամանակաշրջանի մասին",
 "url": "https://news.am/hy/news/1079434",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "18:42 Փաշինյանի կողմից տրված հայցով 4 մլն դրամի չափով արգելանք է դրվել նաև «Yerevan.Today»-ի սեփականատեր «Մեդիա պլյուս» ընկերության և «Հայելի» ակումբի գույքի վրա",
+"title": "դեկտեմբերի 6 | 18:42 Փաշինյանի կողմից տրված հայցով 4 մլն դրամի չափով արգելանք է դրվել նաև «Yerevan.Today»-ի սեփականատեր «Մեդիա պլյուս» ընկերության և «Հայելի» ակումբի գույքի վրա",
 "url": "https://news.am/hy/news/1079440",
-"firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "16:28 Style Եթե Հայաստանը դառնար Պանեմ․ ինչպիսի՞ն կլիներ երկիրը «Քաղցած խաղերի» տիեզերքում",
-"url": "https://style.news.am/arm/news/117478",
-"firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "16:08 Սպիտակ տան նոր մամուլի քարտուղարը կասկածի տակ է դրել 1991 թվականի սահմաններով բոլոր տարածքներն Ուկրաինային վերադարձնելու իրատեսականությունը",
-"url": "https://news.am/hy/news/1079402",
-"firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "15:22 Սպիտակ տան նախկին մամուլի քարտուղարը բազմամիլիոնանոց գործարք է կնքել Թրամփի հետ աշխատանքի մասին գրքի հրատարակման համար",
-"url": "https://news.am/hy/news/1079394",
-"firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "15:19 ՌԴ Պետդումայի նախագահը Հայաստանին կոչ է արել միանալ ՀԱՊԿ շրջանակներում աշխատանքին",
-"url": "https://news.am/hy/news/1079416",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
 "title": "Ուղիղ Ի՞նչ են քննարկել Գյանջայում Ալեն Սիմոնյանն ու Հիքմեթ Հաջիեւը. Օրը՝ մեկ տողով 05.12.2026",
 "url": "https://news.am/hy/news/1079326",
 "firstSeenBaku": "2026-12-05 23:29"
+},
+{
+"title": "Ինչպես են Փաշինյանին դիմավորել Հորդանանում",
+"url": "https://news.am/hy/stories/3771",
+"firstSeenBaku": "2026-12-07 04:38"
 },
 {
 "title": "Հայկական ծաղիկը վաճառվում է Թուրքիայում. Արարատ Միրզոյան",
@@ -268,14 +317,14 @@
 ],
 "armenpress-hy": [
 {
-"title": "Ալեն Սիմոնյանը մանրամասներ է հայտնել Գյանջայում Հիքմեթ Հաջիևի հետ հանդիպումից 22:45, 5 դեկտեմբերի",
-"url": "https://armenpress.am/hy/article/1267523",
-"firstSeenBaku": "2026-12-05 23:29"
+"title": "Ինչո՞ւ է Սահմանադրության նախագծի նախաբանում գրվել «Հայաստանի Հանրապետության ժողովուրդը»․ պարզաբանում է Փաշինյանը 23:28, 6 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1267547",
+"firstSeenBaku": "2026-12-07 04:38"
 },
 {
-"title": "Նիկոլ Փաշինյանն աշխատանքային այցով մեկնել է Հորդանան 21:18, 6 դեկտեմբերի",
-"url": "https://armenpress.am/hy/article/1267545",
-"firstSeenBaku": "2026-12-06 22:14"
+"title": "Եվրո-2028-ի ընտրական փուլ․ հայտնի են Հայաստանի հավաքականի մրցակիցները 22:00, 6 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1267546",
+"firstSeenBaku": "2026-12-07 04:38"
 },
 {
 "title": "Հայաստանն ու Չինաստանը քննարկել են «Խաղաղության խաչմերուկ» ու «Գոտի և ճանապարհ» նախաձեռնությունների համադրման հնարավորությունները 12:18, 6 դեկտեմբերի",
@@ -293,34 +342,49 @@
 "firstSeenBaku": "2026-12-05 23:29"
 },
 {
-"title": "16:53 Անդրեա Բոչելին գոհ է Հայաստանի պետական սիմֆոնիկ նվագախմբի հետ համագործակցությունից",
+"title": "00:19 Նիկոլ Փաշինյանը ժամանել է Հորդանան",
+"url": "https://armenpress.am/hy/article/1267548",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "21:18, 6 դեկտեմբերի Նիկոլ Փաշինյանն աշխատանքային այցով մեկնել է Հորդանան",
+"url": "https://armenpress.am/hy/article/1267545",
+"firstSeenBaku": "2026-12-06 22:14"
+},
+{
+"title": "16:53, 6 դեկտեմբերի Անդրեա Բոչելին գոհ է Հայաստանի պետական սիմֆոնիկ նվագախմբի հետ համագործակցությունից",
 "url": "https://armenpress.am/hy/article/1267542",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "16:24 Վոլոդինը հայտարարել է, թե Հայաստանը կարող է վերսկսել աշխատանքը ՀԱՊԿ-ում, եթե մտածում է անվտանգության հարցերի մասին",
+"title": "16:24, 6 դեկտեմբերի Վոլոդինը հայտարարել է, թե Հայաստանը կարող է վերսկսել աշխատանքը ՀԱՊԿ-ում, եթե մտածում է անվտանգության հարցերի մասին",
 "url": "https://armenpress.am/hy/article/1267540",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "14:52 ՀԱՊԿ ԽՎ խորհրդի անդամների հետ Պուտինի հանդիպումը որևէ կապ չունի Փաշինյանի՝ ՌԴ այցի հետ․ Պեսկով",
+"title": "14:52, 6 դեկտեմբերի ՀԱՊԿ ԽՎ խորհրդի անդամների հետ Պուտինի հանդիպումը որևէ կապ չունի Փաշինյանի՝ ՌԴ այցի հետ․ Պեսկով",
 "url": "https://armenpress.am/hy/article/1267537",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "14:22 ՌԴ նախագահի մամուլի քարտուղարը ներկայացրել է Փաշինյան-Պուտին հանդիպման ժամանակ քննարկված հարցերի շրջանակը",
+"title": "14:22, 6 դեկտեմբերի ՌԴ նախագահի մամուլի քարտուղարը ներկայացրել է Փաշինյան-Պուտին հանդիպման ժամանակ քննարկված հարցերի շրջանակը",
 "url": "https://armenpress.am/hy/article/1267535",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "14:14 Ռուսաստանը պատրաստ է սպասել Հայաստանի որոշմանը ԵԱՏՄ-ի և ԵՄ-ի միջև ընտրություն կատարելու հարցով․ Պեսկով",
+"title": "14:14, 6 դեկտեմբերի Ռուսաստանը պատրաստ է սպասել Հայաստանի որոշմանը ԵԱՏՄ-ի և ԵՄ-ի միջև ընտրություն կատարելու հարցով․ Պեսկով",
 "url": "https://armenpress.am/hy/article/1267534",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "13:51 Նիկոլ Փաշինյանը պատարագի է մասնակցել Նորք-Մարաշի Սուրբ Աստվածածին եկեղեցում",
+"title": "13:51, 6 դեկտեմբերի Նիկոլ Փաշինյանը պատարագի է մասնակցել Նորք-Մարաշի Սուրբ Աստվածածին եկեղեցում",
 "url": "https://armenpress.am/hy/article/1267533",
 "firstSeenBaku": "2026-12-06 22:14"
+},
+{
+"title": "Քաղաքականություն ՀՀ վարչապետի խոսնակը հերքում է Թուրքմենստանում Փաշինյան-Պուտին-Ալիև հանդիպման մասին ռուսական լրատվամիջոցի հրապարակումը 19:38, 9 հոկտեմբերի",
+"url": "https://armenpress.am/hy/article/1262451",
+"firstSeenBaku": "2026-12-07 04:38"
 }
 ],
 "armenpress-en": [
@@ -362,6 +426,11 @@
 ],
 "azatutyun": [
 {
+"title": "Նիկոլ Փաշինյանը մեկնել է Հորդանան",
+"url": "https://www.azatutyun.am/a/nikol-pashinyany-meknel-e-hordanan/33914401.html",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
 "title": "Մոսկվան պատրաստ է սպասել, մինչև Հայաստանը 2027-ին ընտրություն կատարի ԵԱՏՄ-ի և ԵՄ-ի միջև. Պեսկով",
 "url": "https://www.azatutyun.am/a/moskva-patrast-spasel-hayastan-2027-yntroutyoun-eatm-em-peskov/33914332.html",
 "firstSeenBaku": "2026-12-06 22:14"
@@ -390,9 +459,19 @@
 "title": "Իրանի բողոքից հետո Բաքուն է քննադատել Թեհրանին",
 "url": "https://www.azatutyun.am/a/33913920.html",
 "firstSeenBaku": "2026-12-05 23:29"
+},
+{
+"title": "Ֆրանսիականի ու պորտուգալականի փոխարեն՝ չինա-արաբա-հայկական կոնսորցիում. ովքեր են հաղթել Երևանի աղբի վերամշակման գործարանի մրցույթում",
+"url": "https://www.azatutyun.am/a/33867096.html",
+"firstSeenBaku": "2026-12-07 04:38"
 }
 ],
 "tert": [
+{
+"title": "ԵՎՐՈ–2028․ Հայաստանի հավաքականն ընդգրկվել է B խմբում. հայտնի են որակավորման փուլի վիճակահանության արդյունքները",
+"url": "https://www.tert.am/am/news/2026/12/06/euro-2028/4292942",
+"firstSeenBaku": "2026-12-07 04:38"
+},
 {
 "title": "Մարդիկ հարցնում են, թե ինչու է նոր Սահմանադրության նախաբանում գրվում՝ մենք՝ Հայաստանի Հանրապետության ժողովուրդը. Փաշինյանը պարզաբանել է (տեսանյութ)",
 "url": "https://www.tert.am/am/news/2026/12/06/pashinyan-constitutionn-armenia/4292929",
@@ -444,11 +523,6 @@
 "firstSeenBaku": "2026-12-05 23:29"
 },
 {
-"title": "Հարյուրավոր գավառցիների մասնակցությամբ տեղի ունեցավ Ընդդիմադիր համախմբման հերթական հանդիպումը` սահմանադրության մերժման օրակարգով․ «Ուժեղ Հայաստան» կուսակցություն (տեսանյութ)",
-"url": "https://www.tert.am/am/news/2026/12/05/strong-armenia-/4292869",
-"firstSeenBaku": "2026-12-05 23:29"
-},
-{
 "title": "Փաշինյանն աշխատանքային այցով մեկնել է Հորդանան",
 "url": "https://www.tert.am/am/news/2026/12/06/pashinyan-hordanan/4292933",
 "firstSeenBaku": "2026-12-06 22:14"
@@ -456,7 +530,12 @@
 ],
 "hetq": [
 {
-"title": "2026-12-06 20:58:00 Փաշինյանն աշխատանքային այցով մեկնել է Հորդանանի Հաշիմյան Թագավորություն",
+"title": "2026-12-06 23:30:00 Հոսանքազրկումներ՝ Երևանում և մարզերում",
+"url": "https://hetq.am/hy/article/185987",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "2026-12-06 20:58:00 Փաշինյանն աշխատանքային այցով մեկնել է Հորդանան",
 "url": "https://hetq.am/hy/article/185985",
 "firstSeenBaku": "2026-12-06 22:14"
 },
@@ -498,9 +577,14 @@
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "Ակնհայտ չէ, որ ԵԱՏՄ-ից դուրս գալու դեպքում Հայաստանը գնալու է դեպի ԵՄ. Արթուր Դա...",
-"url": "https://hraparak.am/am/post/023bdb7568cebbb79da60136dca1776f",
-"firstSeenBaku": "2026-12-06 22:14"
+"title": "Եվրո 2028․ Հայաստանի ազգային հավաքականի մրցակիցները հայտնի ե...",
+"url": "https://hraparak.am/am/post/facbfca85a21a93a5ab4bb0fee57e963",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "«Ուժեղ Հայաստան»-ի հակաալիևյան օրակարգն ու «Ընդդիմադիր համախ...",
+"url": "https://hraparak.am/am/post/04df78d5cdac9a9000ec16eb76476a68",
+"firstSeenBaku": "2026-12-07 04:38"
 },
 {
 "title": "Ֆրանսիայում արգելափակել են Մարգարիտա Սիմոնյանի Telegram ալիք...",
@@ -548,23 +632,18 @@
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "Numbeo-ի վարկանիշը․ Հայաստանում կյանքն ավելի թանկ է, քան Վրա...",
-"url": "https://hraparak.am/am/post/af2d42914f429b2e6b9de6a0992f7b83",
-"firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "Պատրաստ ենք սպասել Երևանի որոշմանը․ Կրեմլը՝ ԵՄ-ԵԱՏՄ ընտրությ...",
-"url": "https://hraparak.am/am/post/e2c5afed50dcec403211f7c29a9bf733",
-"firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "Բրայզայի այս պահվածքն ավելին է, քան ադրբեջանական քաղաքական օ...",
-"url": "https://hraparak.am/am/post/70755cb444192902345bdda4b48b9984",
-"firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "«Անհրաժեշտ է հռչակել Արցախի Հանրապետության վտարանդի կառավարո...",
+"title": "«Անհրաժեշտ է հռչակել Արցախի Հանրապետության վտարանդ...",
 "url": "https://hraparak.am/am/post/b4afd480f2edd65a3f993f8cf0f4aada",
+"firstSeenBaku": "2026-12-06 22:14"
+},
+{
+"title": "Ակնհայտ չէ, որ ԵԱՏՄ-ից դուրս գալու դեպքում Հայաստանը գնալու է դեպի ԵՄ....",
+"url": "https://hraparak.am/am/post/023bdb7568cebbb79da60136dca1776f",
+"firstSeenBaku": "2026-12-06 22:14"
+},
+{
+"title": "Պատրաստ ենք սպասել Երևանի որոշմանը․ Կրեմլը՝ ԵՄ-ԵԱՏՄ ընտրության մասին",
+"url": "https://hraparak.am/am/post/e2c5afed50dcec403211f7c29a9bf733",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
@@ -575,29 +654,49 @@
 ],
 "1in": [
 {
+"title": "Վերադարձի իրավունքը և Ադրբեջանի չկատարված պարտավորությունները Հեղինակ՝ Արամ Ամատունի 23:00 2026.12.06",
+"url": "https://www.1in.am/3787395.html",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
 "title": "Վաշինգտոնում Ալիևի՝ հնարավոր ագրեսիվության զսպման հստակ մեխանիզմ կառուցվեց Հեղինակ՝ Ռուբեն Մեհրաբյան 21:40 2026.12.06",
 "url": "https://www.1in.am/3787252.html",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "Կոտայքի մարզում բախվել են «Nissan»-ը և «Volkswagen»-ը․ կա 2 զոհ, 5 վիրավոր Այսօր՝ նոյեմբերի 6-ին, խոշոր ու ողբերգական ավտովթար է տեղի ունեցել Կոտայքի մարզում։ Ժամը 14։40-ի սահմաններում Իջևան-Սևան-Երևան ավտոճանապարհի 120-րդ կմ հատվածում՝ … 19:45 2026.12.06",
-"url": "https://www.1in.am/3787454.html",
+"title": "Նախիջևանի հայկական ժառանգության ոչնչացումը. արբանյակային ապացույցներ Բաքվի դեմ",
+"url": "https://www.1in.am/3787404.html",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "Հայաստանը կարող է վերադառնալ ՀԱՊԿ բանակցային սեղանի շուրջ․ Վոլոդին 18:30 2026.12.06",
+"title": "Նիկոլ Փաշինյանն աշխատանքային այցով մեկնել է Հորդանան",
+"url": "https://www.1in.am/3787472.html",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Ուիթքոֆֆն ու Դմիտրիևը քննարկել են Ղրիմը էլիտար հանգստավայրի վերածելու հարցը․ The Washington Post 22:45 2026.12.06",
+"url": "https://www.1in.am/3787481.html",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Ակնկալում ենք, որ Փաշինյանը հաջորդ շաբաթ կժամանի Մոսկվա․ Օվերչուկ",
+"url": "https://www.1in.am/3787478.html",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Հայաստանը կարող է վերադառնալ ՀԱՊԿ բանակցային սեղանի շուրջ․ Վոլոդին",
 "url": "https://www.1in.am/3787417.html",
 "firstSeenBaku": "2026-12-06 22:14"
 },
 {
-"title": "Փոխե՛ք ձեր մարտավարությունը Պուտինի հարցում. Զելենսկին՝ Թրամփին",
-"url": "https://www.1in.am/3787382.html",
-"firstSeenBaku": "2026-12-06 22:14"
+"title": "ԵՎՐՈ-2028. հայտնի են Հայաստանի ազգային հավաքականի մրցակիցները որակավորման փուլում",
+"url": "https://www.1in.am/3787463.html",
+"firstSeenBaku": "2026-12-07 04:38"
 },
 {
-"title": "ՀԱՊԿ ԽՎ խորհրդի անդամների հետ Պուտինի հանդիպումը որևէ կապ չունի Փաշինյանի՝ ՌԴ այցի հետ․ Պեսկով",
-"url": "https://www.1in.am/3787365.html",
-"firstSeenBaku": "2026-12-06 22:14"
+"title": "Ինչու՞ է ՀՀ նոր Սահմանադրության նախագծում գրված «Մենք՝ Հայաստանի Հանրապետության ժողովուրդը»․ վարչապետի պարզաբանումը",
+"url": "https://www.1in.am/3787457.html",
+"firstSeenBaku": "2026-12-07 04:38"
 },
 {
 "title": "Չինական ուղղությունը. Հայաստանի պաշտպանական ինքնուրույնության նոր հենարանը",
@@ -607,26 +706,6 @@
 {
 "title": "Անդրեա Բոչելին գոհ է Հայաստանի պետական սիմֆոնիկ նվագախմբի հետ համագործակցությունից",
 "url": "https://www.1in.am/3787411.html",
-"firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "Նախիջևանի հայկական ժառանգության ոչնչացումը. արբանյակային ապացույցներ Բաքվի դեմ",
-"url": "https://www.1in.am/3787404.html",
-"firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "Նիկոլ Փաշինյանը պատարագի է մասնակցել Նորք-Մարաշի Սուրբ Աստվածածին եկեղեցում",
-"url": "https://www.1in.am/3787368.html",
-"firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "ՌԴ նախագահի մամուլի քարտուղարը ներկայացրել է Փաշինյան-Պուտին հանդիպման ժամանակ քննարկված հարցերի շրջանակը",
-"url": "https://www.1in.am/3787362.html",
-"firstSeenBaku": "2026-12-06 22:14"
-},
-{
-"title": "Ռուսաստանը պատրաստ է սպասել Հայաստանի որոշմանը ԵԱՏՄ-ի և ԵՄ-ի միջև ընտրություն կատարելու հարցով․ Պեսկով",
-"url": "https://www.1in.am/3787359.html",
 "firstSeenBaku": "2026-12-06 22:14"
 }
 ],
@@ -639,7 +718,7 @@
 ],
 "civilnet": [
 {
-"title": "17:33 How to end winner-takes-all politics in Armenia",
+"title": "06 December, 17:33 How to end winner-takes-all politics in Armenia",
 "url": "https://civilnet.am/en/news/1015820",
 "firstSeenBaku": "2026-12-06 22:14"
 },
@@ -887,11 +966,105 @@
 "firstSeenBaku": "2026-12-06 05:14"
 }
 ],
+"europarl": [
+{
+"title": "Open in a new page Washington",
+"url": "https://www.europarl.europa.eu/unitedstates",
+"firstSeenBaku": "2026-12-07 04:38"
+}
+],
 "osce": [
 {
 "title": "Press release Chairman-in-Office Cassis presents proposal for OSCE Chairpersonships from 2027 to 2029 Date Date 20 November 2026 Location Location VIENNA",
 "url": "https://www.osce.org/chairpersonship/669951",
 "firstSeenBaku": "2026-12-05 23:29"
+}
+],
+"asbarez": [
+{
+"title": "Rights Advocates Call for Implementation of Swiss Peace Initiative for Artsakh",
+"url": "https://asbarez.com/rights-advocates-call-for-implementation-of-swiss-peace-initiative-for-artsakh/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Opposition Forces Reject Pashinyan’s New Referendum Offer",
+"url": "https://asbarez.com/opposition-forces-reject-pashinyans-new-referendum-offer/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Pope Approves Synod Decision to Remove Armenian Catholic Patriarch",
+"url": "https://asbarez.com/pope-approves-synod-decision-to-remove-armenian-catholic-patriarch/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Armenian Hero Missak Torlakian Remembered on 58th Anniversary of His Passing",
+"url": "https://asbarez.com/armenian-hero-missak-torlakian-remembered-on-58th-anniversary-of-his-passing/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "EDITORIAL: By Ignoring History, Threat of Genocide Will Loom for Future Generations of Armenians",
+"url": "https://asbarez.com/editorial-by-ignoring-history-threat-of-genocide-will-loom-for-future-generations-of-armenians/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "The Pan-Armenian Youth Futbol Association: A Talent Pipeline from the Diaspora to Armenia",
+"url": "https://asbarez.com/the-pan-armenian-youth-futbol-association-a-talent-pipeline-from-the-diaspora-to-armenia/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Armenian Hockey: Building a Future on Limited Ice",
+"url": "https://asbarez.com/armenian-hockey-building-a-future-on-limited-ice/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Armenian Wrestler Karen Aslanyan Crowned World Champion",
+"url": "https://asbarez.com/armenian-wrestler-karen-aslanyan-crowned-world-champion/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Building Armenian Basketball: One Club at a Time",
+"url": "https://asbarez.com/building-armenian-basketball-one-club-at-a-time/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Armenian Gymnasts Win Gold, Silver at Paris World Challenge Cup",
+"url": "https://asbarez.com/armenian-gymnasts-win-gold-silver-at-paris-world-challenge-cup/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Armenia’s Nation League Test: Six Matches, a New Direction",
+"url": "https://asbarez.com/armenias-nation-league-test-six-matches-a-new-direction/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Armenians on the World Tennis Stage",
+"url": "https://asbarez.com/armenians-on-the-world-tennis-state/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "A Fundamental Shift in Armenia–Diaspora Relations (Part 3)",
+"url": "https://asbarez.com/a-fundamental-shift-in-armenia-diaspora-relations-part-3/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "ANCA-Endorsed Candidates Win Big; Azerbaijani Money Falls Short in 2026 Midterms",
+"url": "https://asbarez.com/anca-endorsed-candidates-win-big-azerbaijani-money-falls-short-in-2026-midterms/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Italy Proposes to Send Illegal Immigrants from EU to Armenia, Among Other Countries",
+"url": "https://asbarez.com/italy-proposes-to-send-illegal-immigrants-from-eu-to-armenia-among-other-countries/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "Three Apples: Armenia’s New Export, a Learning Model Built Between Worlds",
+"url": "https://asbarez.com/three-apples-armenias-new-export-a-learning-model-built-between-worlds/",
+"firstSeenBaku": "2026-12-07 04:38"
+},
+{
+"title": "‘Return to Western Azerbaijan’ Festival to be Held in Nakhichevan",
+"url": "https://asbarez.com/return-to-western-azerbaijan-festival-to-be-held-in-nakhichevan/",
+"firstSeenBaku": "2026-12-07 04:38"
 }
 ],
 "armenianweekly": [
