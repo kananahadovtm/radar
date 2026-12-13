@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-12T11:29:38.399307+00:00",
-"generatedAtBaku": "2026-12-12 15:29",
+"generatedAt": "2026-12-13T03:17:39.996938+00:00",
+"generatedAtBaku": "2026-12-13 07:17",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,53 +9,52 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 58,
-"HRAPARAKAM": 16,
-"ArmenianVendetta": 9,
-"caucasar": 8
+"bagramyan26": 19,
+"HRAPARAKAM": 7,
+"ArmenianVendetta": 3,
+"caucasar": 3
 },
 "pages": {
 "apa": 23,
-"qafqazinfo": 17,
-"haqqin": 6,
-"news.am": 28,
-"armenpress-hy": 19,
-"armenpress-en": 28,
-"azatutyun": 10,
-"tert": 14,
-"hetq": 12,
-"hraparak": 9,
-"1in": 13,
+"report": 1,
+"qafqazinfo": 27,
+"caliber": 15,
+"news.am": 32,
+"armenpress-hy": 22,
+"armenpress-en": 34,
+"azatutyun": 13,
+"tert": 15,
+"hetq": 14,
+"hraparak": 13,
+"1in": 18,
 "primeminister": 3,
-"civilnet": 14,
-"oc-media": 4,
-"jam-news": 4,
+"civilnet": 17,
+"oc-media": 5,
+"jam-news": 3,
 "eeas-press": 1,
 "eeas-azerbaijan": 1,
 "eeas-armenia": 0,
 "euma": 1,
 "europarl": 0,
-"osce": 11,
-"nato": 42,
+"osce": 13,
+"nato": 43,
 "un-press": 0,
 "un-azerbaijan": 14,
 "un-armenia": 12,
-"armenianweekly": 8,
-"armenian-assembly": 0,
-"arfd": 0,
-"301am": 0,
-"alphanews": 7
+"armenianweekly": 11,
+"armenian-assembly": 3,
+"arfd": 1,
+"301am": 8,
+"alphanews": 9
 },
-"search": 230
+"search": 101
 },
 "errors": {
 "azertag": "403 Client Error: Forbidden for url: https://azertag.az/",
-"report": "403 Client Error: Forbidden for url: https://report.az/",
-"caliber": "403 Client Error: Forbidden for url: https://caliber.az/",
-"europarl": "no links found (page may need JavaScript or blocks bots)",
+"haqqin": "403 Client Error: Forbidden for url: https://haqqin.az/",
 "pace": "403 Client Error: Forbidden for url: https://pace.coe.int/en/news",
 "undp-azerbaijan": "403 Client Error: Forbidden for url: https://www.undp.org/azerbaijan",
 "undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia",
-"asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/"
+"asbarez": "HTTPSConnectionPool(host='asbarez.com', port=443): Read timed out. (read timeout=30)"
 }
 }
