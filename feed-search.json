@@ -1,21 +1,469 @@
 {
-"generatedAt": "2026-12-17T10:32:24.659111+00:00",
-"generatedAtBaku": "2026-12-17 14:32",
+"generatedAt": "2026-12-17T16:55:55.194645+00:00",
+"generatedAtBaku": "2026-12-17 20:55",
 "hours": 30,
 "search": [
 {
-"title": "Azerbaijan, Central Asia to launch QR payment pilot in 2027 - Report.az",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXNJQ1dXZkZRT3JLNkRnbnhfV1hBNkNtY3FHZEh5NV83dmRZbE9UaXdTalZMV3czM21vSWw3Z1d2LVlMeEVyX3VQOGNGb0xxQ0ZpVU5yLUpXSUZaRlhJQTYxbndqLXRKcGZUUTc5eFp3ellPUnFoUVpIakxDLU9kQnpYNHZpWjBsRk9MWU1ZXzI?oc=5",
+"title": "EU earmarks nearly €12.7 billion in defense loans for 10 members - Report.az",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakFIbFUzLWp2VjUxaFA5LW82ZkJMTjEyRmJFNmpJVlNPdjhKYW1iOFBWZG54amo5SnN1Tk1JUlU3dTU0UzJwSjY3REp0UlBnVkt6Zm1Bdl8wWXJ6Tl85OTA3MFRmSTVTaEVLbjlsMks4TlBZZHJqc0xsVlRoNlZHT1Y4R19XVURDbDFwR3pXcDU3SzF1X0tVN0plZGpFN3BvZWc?oc=5",
 "source": "Report.az",
-"time_baku": "2026-12-17 14:32",
-"query": "Азербайджан"
+"time_baku": "2026-12-17 20:46",
+"query": "Azerbaijan EU"
 },
 {
-"title": "Uzbekistan, Germany co-chair first OECD Green Action Task Force meeting - Trend News Agency",
+"title": "First ever climate loss and damage funds handed to five countries - Yahoo",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZTdyTTlVeXJtcUs0T2dQX1ZNQVBKektpQ0xwRG9UUFNnNnI2WktheElfY1BKbmRCOUk1ZF9fbFBkeUdCeFEybWx2M0hSVjFlc1dZRXYtcG1HY2NLd2Z3Y2N2ZWtUYWpFWDdvM3h0aVdoSGJhYmIzNGFxeXZFQmtuMHdMM3hHUjNkbkJhSXVBWXdwWlk?oc=5",
+"source": "Yahoo",
+"time_baku": "2026-12-17 20:38",
+"query": "UN Armenia"
+},
+{
+"title": "Lukashenko: Armenia's leadership under Pashinyan failed to learn from others' mistakes - infohub.kz",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRHRLSDVHTFg2Q0RuNTNSQjdsVzNZTEhQeG42SUtzX1M4RWl4aVg4Wm5TX29fSTUxUFlOc3BiMnN0NFNuTnVnR1BPc05Ia3FyMk1TTGhaQS03SmQ4ZGtyZW5CWDk2ZS1tT1hDY3FjcXUwSThWRVNNM0JPZ3JENTk0ODR3?oc=5",
+"source": "infohub.kz",
+"time_baku": "2026-12-17 20:28",
+"query": "Armenia EU"
+},
+{
+"title": "Trump’s Big Blustery Baku Gambit - The Nation",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPYUJMVTNMLTZhTGh6bmh4eWVXVWtoM2VTRFpQYldBdlFjUVRQRGlyQWFCcmtKVDRxSUtqY1ZHMWVjajRaTndYTEJiZGhpNVI3Rk5DSldHek1oaExzTmlxamlhaVVmaDV2aFhNcXIxWU5TRW1ETmRvMjlJUjk?oc=5",
+"source": "The Nation",
+"time_baku": "2026-12-17 20:07",
+"query": "European Parliament Azerbaijan"
+},
+{
+"title": "Armenian municipalities learn how to turn plans into funded projects - EU NEIGHBOURS east",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2U1dHd2cFk4eHRydnV2SzM2TkpueXV2RW1kRFlPTU5vdDRmOVd3MUVBcjJ2UDdXTVR0LS1oS1MxaEk3eE0zYUFHTDZ5TTVmVzFfckxYM0dYWEVDWVFrYjhBeFJfVzlScVJhYkMyb2NzUUFaZW5SX2dONnQ0cDROaXFsRE5qN1o3MEZEMk94cTFfSElfNS1RaWRnVVJNMGI1Y1dGNlBrQnNTTXUzbXNrX25kb0Q?oc=5",
+"source": "EU NEIGHBOURS east",
+"time_baku": "2026-12-17 19:56",
+"query": "Armenia EU"
+},
+{
+"title": "UN Security Council extends UNDOF mandate after peacekeepers killed - Operativ Məlumat Mərkəzi",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclVham52WGtNUVJvNjlhNkxuRWhqdmNzQklhWmo5cTJmZnNUbmV0Z2d3NmdKWWw4UlJRVEVHdFYtU095RjRpTHZsWFlLLXdNdTVnc1prd05vMkhiUXRmX1NNbEx5NFl6emFkbmJKS3JWMHgzT1A2QUEyUEFsM1dYeU5KR2JuODBaM2Etd0xWYlhXQ0hCdVdMcDMtLTVwSV9BcGFfNlZ3?oc=5",
+"source": "Operativ Məlumat Mərkəzi",
+"time_baku": "2026-12-17 19:47",
+"query": "UN Azerbaijan"
+},
+{
+"title": "Armenian government allocates AMD 1.8 billion for renovation and construction of educational, sports and cultural facilities - Armenpress",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Rbl9kRDNod2hiNWJQaFd3aW15MmFXUGIySUlKYTJENG9NSm1NSXg5MVZOdDJ2cEJwTXZFOEpuZWpOY1BHQkhTcEVpYmZ6OVdBS0HSAVdBVV95cUxNSWY3NnZ0blhSdm42ZWVkNVdKUU5WMXZab1BqX09SVGc1dU9ub2dhVTAzNjh1WFVaajhHRjNpNkFnRGJPZGc2QVFtbXVnekhQSWVmaDN3NEk?oc=5",
+"source": "Armenpress",
+"time_baku": "2026-12-17 19:36",
+"query": "PACE Armenia"
+},
+{
+"title": "Armenian deputy PM and EU envoy discuss Trump Route declaration - Report.az",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUNnSkpLeWE2ZnlZcjJUVml1UkxVU0t2OERrNEJqSWhwS05ibWducC1sT3IydWlHY2tmRmVNU0c4T0lSRmtGa00yTDcteEJxcmNJTEQwV1A3UUFXMjZJd1JicjE3dVJNTVpkaW8zQjVCMFVwZHBTX1ROcl80cDFVWkF2X1R5SkNGZ292Q25mVWprZ0FYWXc?oc=5",
+"source": "Report.az",
+"time_baku": "2026-12-17 19:18",
+"query": "Azerbaijan EU"
+},
+{
+"title": "Marta Kos welcomes Armenia’s new biometric identification system (PAN.am) - PanARMENIAN Network",
+"url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1ZeXhaTlBxUkVZNVVxb1dlSHdCMmNBZjFvYVV1aHRPRVZoQXpHQzNvM2xDcmhxSEhNcEQtTjl3ZS1XZw?oc=5",
+"source": "PanARMENIAN Network",
+"time_baku": "2026-12-17 19:16",
+"query": "Armenia EU"
+},
+{
+"title": "Armenian Deputy PM highlights importance of TRIPP at meeting with Magdalena Grono - Apa.az",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSGlDN3pjYVRSbF8zVmkzQ1RmbjMtTTZzQmhxV2wzTFR1dkdOM2lraW9YZk5EUmZ1TS1rcGZ4RG9odmNLLWNnenhzQXpLcWJhLV93cTVwTENNbGgxSEhzbmdGcElwblV0MVlmOHVsUXBETE41VllaZk0yQXRIeHNKQnZkYWFEV3JiYjJQeGN2V25JV3FYbE12c0ZxT2JBTVQydWktYllHTnVldW8wLUlyQXlpSnI4TF9yRDk2aw?oc=5",
+"source": "Apa.az",
+"time_baku": "2026-12-17 18:52",
+"query": "Armenia EU"
+},
+{
+"title": "ICSB Names the 2026-2027 Global MSMEs: The Power Ten Influencers - Milwaukee Journal Sentinel",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZU9jQ2c3M0dPanlxM2VGR1Z1clJtQ0YxbVBOdVZlNUVUZnl1UUVnQnFrdUFJOXhmYk1BU1plbUNldTVMb0EyT2RzQVF1TG4yU2NXOXdpS3pzbGVtWTh6cG9mQktudGlMR2Y2V0wxdW0zYlpKTDNpSXEzbU51VFRZU3QzcE9aUG00RE9kVUowenF5OGFXSFRRWUNreF9YUVh5U3JCZDMwYVRZMGZPZ3l2UzZ6ay04QkE?oc=5",
+"source": "Milwaukee Journal Sentinel",
+"time_baku": "2026-12-17 18:44",
+"query": "UN Azerbaijan"
+},
+{
+"title": "Armenian woman extradited from Spain to US to serve sentence for fraud - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9pMXZiVk0xSmhoR0RJRWZJSVQzWHpla3ZVbld4OVRZV3FmUWlvR2x5MmxBRWMybUtxMi1VYXl2VUtpUUFkQUE?oc=5",
+"source": "NEWS.am",
+"time_baku": "2026-12-17 18:22",
+"query": "UN Armenia"
+},
+{
+"title": "Israeli artillery fire kills four Nepali UN peacekeepers in Syria - Tert.am",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52LTR2VjhFR1ZSeWhfV3gxUjE0Nzh0SXBzTlRLUmdLSVRfbnl1NHd4YjFqMlBnRTVQSVVITENpNWZFWUk3QzZxMUxWcGxPT19LbktHeUVkd0l0VFJsZjVmMVRLZWVrVEpNZmJFOQ?oc=5",
+"source": "Tert.am",
+"time_baku": "2026-12-17 18:12",
+"query": "UN Armenia"
+},
+{
+"title": "Video. How Azerbaijan’s sovereign wealth fund builds its portfolio - Euronews.com",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM091MEJWbWlGU3RvTy1BZ21Rb0FKeV9wcmVJc0JvRVR1LXMzMVlicUlPZnpYNFpMWk9Sb2RnOS1hUG9ueEdDYXRVazBhRHBrNVpwSXRUT1J0YXh6VE51Uk5TVnRpWEZabjFvbGVZalJ6OUJ4UFpMUkxBYi1fNkpmZXhPckxDLXBXZWtveFhYQmlOYkNHU3k4U2E5WEYyb25UY2c?oc=5",
+"source": "Euronews.com",
+"time_baku": "2026-12-17 18:00",
+"query": "Azerbaijan EU"
+},
+{
+"title": "EU lifts sanctions on oil refinery in Georgia - JAMnews",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkR2E2bkswdW9keHBiT1dWdXczelhqeGU0SDlNUmtJWDZZc2ZramZLaEVxaDEyTHYyUVFvTFg4c25nREotMUhVanJURXpIOXNuT0ZKQi1vemcwMlRnZDVNYVQ3aHJDbzBIcXlMOW9lWExsdzFWd3c?oc=5",
+"source": "JAMnews",
+"time_baku": "2026-12-17 17:53",
+"query": "Azerbaijan EU"
+},
+{
+"title": "The Head of the Representative office received the Ambassador of Azerbaijan - GOV.KZ",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwX2JremtXdS1pYnFtVTdzY3lGOXcwUk92Wk84WGZKRG5HYVVlZVQ3N0lyQ3RTN1cxUWc2SGR2dk1SalBDMkFvUVl4Y3hvOTRubjNwcEp6ZmVuOGFPWFFVT3RIZzdyaUFYRVJrdlZ1X1pDNnV3alNZ?oc=5",
+"source": "GOV.KZ",
+"time_baku": "2026-12-17 17:47",
+"query": "UN Azerbaijan"
+},
+{
+"title": "Ukraine expects to begin closing EU accession negotiation clusters in first half of 2027 - Report.az",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbllZakVZZ0JqSGcwVHl4Z0lRa3BKdWZwZUl3Zkp0VGI2dFgyVmNFbFFONWdKbjF5Qk5tWFNjeW5OMmtDLXVadmVhV1RPT282eDJyTFNDNDB6cTZDNF9CNWg3Z3ZJaUtxZ1IzR0lEUkl1YTM0bkNqamRHeTlYTDR1NzM0UngyOFA3cmJSdXNya1JBT043eDZxYUo0Q1NzdVg2RjB6ckZsc3hBbTNua0t1OU1NZXVVSEVUalUyZW8yZmFuSW8?oc=5",
+"source": "Report.az",
+"time_baku": "2026-12-17 17:35",
+"query": "Azerbaijan EU"
+},
+{
+"title": "Uzbekistan, China and UNDP explore pilot project to combat desertification - Trend News Agency",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13VDloN21jTEx5Ulp2eVViazNsWGFIXzJaN01VZGluSVpKRjRxQ0k3ZVJiTDd4R3FHLU5ldUk2UEtncm5aUzhiSGhOY3FTRDBRSWxoSGl1S1JIR1NnWEow?oc=5",
+"source": "Trend News Agency",
+"time_baku": "2026-12-17 17:34",
+"query": "UN Azerbaijan"
+},
+{
+"title": "Lukashenko: Belarus does not intend to exercise pressure on Armenia, will wait until people's decision - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBINmt2dzFHNjBOOWU5SHh1S3VZWE8wdnpvbVBYZ0FySWpMUm9yTTFGWklXZ1ZlV0hMRlRhQXItZmEzZjlqdXc?oc=5",
+"source": "NEWS.am",
+"time_baku": "2026-12-17 17:22",
+"query": "UN Armenia"
+},
+{
+"title": "Cyprus urged to do more to protect minority languages by Council of Europe - Philenews",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVdHNk9jS1d2N2syYjVKRVJFNkhUbTM5RDNhcVdUd3V2ZmM5cEZoWTlpN3NvSEVKQXJFZC1oQVJpY0QwNGVEXzV2VzRBZkJFeHpheEY1V3d3LWVTR29ZazRqLWJld09oLWZIYUc4U2lXb2JFeUhKcXNNZU1VUnlLSW5kb0lpZVpDcXc?oc=5",
+"source": "Philenews",
+"time_baku": "2026-12-17 17:13",
+"query": "Armenia EU"
+},
+{
+"title": "China expands its role in Central Asia's air defense and military cooperation - Eurasianet",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdGRCRGpwYlJkNDNNZEtjckRDN210d3hyQnk0X2hCcHNLSHRHMS1NTFZ4QVBCX0c2Tkl6RGt4LUlxLWU0NWpLVU1RYzNuVUhlMklmMU1rNWxiNEUyOUhfSXVnZ2J1LXZFZDdfaWVuTng3QUNpREUzR0JmUjB0WERnVDB0emNzalhwLTRPVmZ4UmtNZGNab09yVkU0aWFUTVpZ?oc=5",
+"source": "Eurasianet",
+"time_baku": "2026-12-17 17:13",
+"query": "eurasianet Azerbaijan Armenia"
+},
+{
+"title": "EU warns companies against involvement in construction of settlements in West Bank - Report.az",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEhydTdoUlVnempFN2tVQmdRTkdYRlI3bVBaY2VXSng0R0pyRVQwaDl0d056NWR3MnBBNzN2RlRPenNVWGxYNnRtUVFoaVdMMGtyV3E0eVlod3E0VU9KakVOTUk2MzRfb0FSSllZQlBwS1ByMy1yTW56dW9ybHYzMU5XcVVvUS1iY0pzNGdINVRhSmFRZnBuVDZRTkl6NXFnUFMtdzVxMWZDME1GY0FhT093?oc=5",
+"source": "Report.az",
+"time_baku": "2026-12-17 17:06",
+"query": "Azerbaijan EU"
+},
+{
+"title": "Lessons from history: When time alone stands as the ultimate arbiter - New Eastern Europe",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWFdwQXd1S3JPYm5id2NHeUFRSlRKY3R6dVR0c2RLNjdmZmtwOWdVVkFhUFpJMWVHZy14dlkxTkh1TlR2RnhYMVdkY0YzVWJsVHFFUDdNTnZMZWoyLW5GUDNIc3pBWmdIM3NCOGx2S0tWVEkteURzMU94NTVyZ05wSVBheXhWQzFpb2ljYjdobTBSdEpiMXVRUU9DdmMwLXBpMWs2Q3dxTGVRRTA?oc=5",
+"source": "New Eastern Europe",
+"time_baku": "2026-12-17 17:05",
+"query": "Armenia EU"
+},
+{
+"title": "Armenia readies for nationwide plastic bag ban - CIVILNET",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtTlFwM08yUUxCOTJCRUJJNTQ1azRjUERORHRNcEVsSmZvd3lvckl3cXRfWXp0U1d0RTJNbUdaSFdjUlhNbDVCNDFMdw?oc=5",
+"source": "CIVILNET",
+"time_baku": "2026-12-17 17:03",
+"query": "Armenia EU"
+},
+{
+"title": "Pashinyan Outlines Regional Transit Rollout and Defense Shift Following Miami Accords - Hetq.am",
+"url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WWVdQNUR5d091V1JveGZvcjhmRXpPQTBkdmh2eU95cFdiMXl0SUpsa2I1VUFCWkRxWUdwTlBBZTk2Q2R5S3Z3cg?oc=5",
+"source": "Hetq.am",
+"time_baku": "2026-12-17 17:02",
+"query": "Армения"
+},
+{
+"title": "UN Security Council fails to agree on Guterres successor in 11th vote - Operativ Məlumat Mərkəzi",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQjJUbGV6UTJZcElfQXZ2VDBrbWlkUjFfdG42ZHVsaEhMYUFOUmt0dktZMHhUVXp3d2ZjQnJzNW04MDZzMFpJc1NRUS1KYzBza0h6RmN0UGg2RUtlZTUtZ2dQLXVEeW5HLWZTeHFwNjNmM3BMOU9JeW5lN181VUEyRDRLbGtEY1VkdG9oOWJ1SVRKOUpmTEpTcjJsUThOVmk1cVdVcnkyeUk?oc=5",
+"source": "Operativ Məlumat Mərkəzi",
+"time_baku": "2026-12-17 17:01",
+"query": "UN Azerbaijan"
+},
+{
+"title": "New Karabakh provocation against Azerbaijan — this time the target is different! - GlobalInfo.az",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTVNtanpwcF8waGxaQ1g0R21oUjBfN1ZoS3BpamJpckppN2FESWsxLXYwZkhyX1IyelZjNE5CNlRlY25IU0gwWmRyNUd2U2VWMW5qcWxtZm5uX1R2WjhhbkdJVy1lendCN0dubjNZdmpFcldzeWJVdjBaQWFuWlJkNl9jeTJjM0NoTktMWGtvdw?oc=5",
+"source": "GlobalInfo.az",
+"time_baku": "2026-12-17 17:00",
+"query": "European Parliament Azerbaijan"
+},
+{
+"title": "Axe murderer and NATO program director serve on same defense journal - The Armenian Weekly",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MY2FHeFFQVGhZQmJJQ0FtSzVfNTZxLWJTZld1RGJSVVB4WWpRd2wtdkZMN1dFNkdLLWtsU3ltNVl3cE94eWUtNXRucjRJcllsN1NCOWc5ZVZJOUZWTjVINTRFRFJrU25GWXVSeTlyY3l2VzF3MU85RnJqVDFOZw?oc=5",
+"source": "The Armenian Weekly",
+"time_baku": "2026-12-17 16:59",
+"query": "NATO Azerbaijan"
+},
+{
+"title": "Selection of the song and performer who will represent Azerbaijan at Eurovision 2027 has begun - VIDEO - 1News.az",
+"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFYwc2Z3LXVtalprY0FuRlVYUEJGSkNPSXoxVHRhWVJHNDlVNTBZUlZZSVpVSjdMbHlVcUFmMk9MTFB2QzlHYTF4M1JQR3BMOGZCUEpnYmVrdTJDU2xoTWRIUXd5UGJQcDU1b1FiaVBtSjFicExUZHRCUDBoN1ZtWVJiSWJYaWNNSWdtNVBlOTlLTmJvUGRyRUc5RVB5Q1Y3cnVvenRnVHdtQkdXNWZUT2hjalJ5ZXpNeklKdVlPYVE1MnlGRmdENFNHb2ctOHBlSUR0TDM5aFlCekU?oc=5",
+"source": "1News.az",
+"time_baku": "2026-12-17 16:51",
+"query": "European Parliament Azerbaijan"
+},
+{
+"title": "Armenia-Turkey border opening roadmap already agreed, PM Pashinyan says - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3N0tYTW5OSjVsaHRvc3g4aXMtUjc2VmlBUW1rR09wWGdxbGNlUXU4enptcEd5ZlNBQnpkdjlUZ0pJYjdBeWc?oc=5",
+"source": "NEWS.am",
+"time_baku": "2026-12-17 16:49",
+"query": "UN Armenia"
+},
+{
+"title": "Indonesia sees Azerbaijan as strategic gateway to Middle Corridor and European markets [EXCLUSIVE] - AzerNews",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jTVdCVUczaXpjNUZheW53blZtYV9NZUE0aXQtU2I0bjcxeUxjeV9tQ3ZHUFNXeUZUSU1lNGV6YURGa2tqeWxzSG55TUQ1RjAxU0UwQlBycw?oc=5",
+"source": "AzerNews",
+"time_baku": "2026-12-17 16:43",
+"query": "Azerbaijan EU"
+},
+{
+"title": "EU agrees to open remaining accession clusters for Ukraine, Moldova - Report.az",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazdOTUtIbFBiWXB3QmRyZHdobTBmSG5OcHJfX2E2MTltdnJnSzcweDlhTDQxWmlveUFHbWF5V09TX1ZpZUFvem9Xdnp4Nm5qajZWa2NVcGZwcE9xRWFYbGZEbTNwaVdTWFdrS3habk1NQ0lERml4MEVPRlV6QUFvMEZid21HSlQ4Z20ydnpFTWJnZENtQVpnVDM0cmt6YzZ3TmxDRUxB?oc=5",
+"source": "Report.az",
+"time_baku": "2026-12-17 16:34",
+"query": "Azerbaijan EU"
+},
+{
+"title": "After the Rain, the Ground Grows Firmer - United Nations Development Programme",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vZ051Q0ZsT2VYZHZ4WGxuUm9xMXhwQnFJRC12MzJsMk1FbnYyR3RRTEZLQkxzVTNUUHFLMFBySEdoVWU4TXpPZEpTdlZlcTJ3ZFRLQ3RzcjlMc1pOSmtxRUFNTVNDeWw3RkpUTUVR?oc=5",
+"source": "United Nations Development Programme",
+"time_baku": "2026-12-17 16:25",
+"query": "UNDP Armenia"
+},
+{
+"title": "Azerbaijan and Russia parliaments plan to sign 2027-2029 cooperation agreement - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS2pDX1dHVlFkXzE5akVaSFo3YWRGeWdVMDViYWtKSWNmcExEMUtlelNmeHZVM2lUOElRcDJxWm9ua19RbGZsNTk0OFpfbENEMWotY2V6UE1xS3VjZXpPR0JPOGNJallmWWZsMVZCbk13SXBpaGdHWHA4b0hzSkl1UFNxTXEzSXZ0SzNSUVlzVG4xYW5UUWI3cnpxOU1EQWlsMlAxeE1lT0poVnRHVmNfWFNLNlY0UFhLUUE?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 16:24",
+"query": "NATO Azerbaijan"
+},
+{
+"title": "Pashinyan says Armenia is more visible in international media than ever before - Armenpress",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96blIwZWJPRDBPdmtqdVo4bjk1OG1WOWV6UUkwM05zeUlBak9RWWpvdnVWcUowLWhzamNHbWlCdmt2UzhiUmhtakVsWUVvbW55eFHSAVdBVV95cUxQU1JZMDdpWE43V2I1YUlZMmxzRmNNTEJsVnRvQ3ZaaUh5ZDVpaVBEOHpWR194X1NYX0tLUldDZ0llWC1Ub0tseF9SbE8yQmRpLXlwd2kyVlU?oc=5",
+"source": "Armenpress",
+"time_baku": "2026-12-17 16:17",
+"query": "Армения"
+},
+{
+"title": "EU allocates €3 billion in financial aid to Ukraine - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRnJVb3dEM1NHR0IxWE9xemZ0OWU4Tm45V1JaMWFCcTYwcU84Rl8weVdlRVhJTndJM2JuWjhoR2V3NUlRRVZrQmU5MUhuWXRZTnA0dkp5b09WWld4bk10MHd5blNEaHdUcDVWenA3SG9NWld6Q3ZHUU5wUGhpcm5od2JLWWJzX2lJdklKUlFyenloTDRj?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 16:12",
+"query": "Azerbaijan EU"
+},
+{
+"title": "Lukashenko says Belarus could use Oreshnik missile system - Operativ Məlumat Mərkəzi",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVdmZHdPVWR0UGdCM2JQYXRRVUR6aTFNWWxieTNHOVA2NDRQZWRGcGVYcWZDcDYzWW1mWGJLVFJXclRFSWEyNzBqQWdCX0pvUU5DTzRvYjVLelVCYXRBdkZGT3pidVRwM2xKWDlvZTU3MkJXUF9HZWE2cXBWZmdoVnZGc0xURzdCdlRNNFctTVRqalRUa0NfTw?oc=5",
+"source": "Operativ Məlumat Mərkəzi",
+"time_baku": "2026-12-17 16:08",
+"query": "NATO Azerbaijan"
+},
+{
+"title": "Azerbaijan plans new agricultural investment projects in Guba-Khachmaz economic region - Today.Az",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKTFBjR196aFZjcnkwcENBT2F5ODBEOUpfSjJpbW5iNGVvenhiOUg3bGZUdTJRSXNoQkFqU3MxQmdxVFBQMzdzeUM1aFU4WjIzLUMzSHFMNmQzdw?oc=5",
+"source": "Today.Az",
+"time_baku": "2026-12-17 16:06",
+"query": "UN Azerbaijan"
+},
+{
+"title": "Ucom: 2026 in Review — Technological Modernization, Digital Transformation and Sustainable Development - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE90eUQ5SHpZTkUyUzFXVkNicGRyZVB4VVpaNlB2RW0wNUNlNjk0Qk51VFBaa3pZd1d5bjk2YUNPY0Zrd2Zybmc?oc=5",
+"source": "NEWS.am",
+"time_baku": "2026-12-17 16:01",
+"query": "UN Armenia"
+},
+{
+"title": "EU and Ukraine extend road freight transport agreement until March 2029 - Report.az",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV0pkR3o1QVdvejlBb3NEaFpFakZvNnRuVi1kWmRfZHlLSkZMRXBrdGV4Q19OaGxIREZWUER0QzdRNE1MVjJfbzhZMWhEelBGU2FNakRvN0Vsbm1CeUgwaEJ0ZnF3RHFMZWdsb0ZKblpBUTgwcHNmZWk3Z1lOMV92OURldXZoenVka1JTci1EVWRHTDIycE1yM0I2QldIeElVenJ6Zi0xaW1zM3VD?oc=5",
+"source": "Report.az",
+"time_baku": "2026-12-17 15:51",
+"query": "Azerbaijan EU"
+},
+{
+"title": "Alexander Lukashenko has spoken about relations between Belarus and Armenia and the Armenian leadership’s aspirations to move closer to Europe - ABC media",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3ZGlYTzgzMFBsNWZtWE9WbzU4SFhaTXIwODVKbjNqcFMzSno4TEZKd1h5MUNLejE4UGJGU0dpbm1JN3doRUptV1EtQ0VkZ0tO?oc=5",
+"source": "ABC media",
+"time_baku": "2026-12-17 15:50",
+"query": "Armenia EU"
+},
+{
+"title": "EU spokesperson acknowledges Armenia’s need for ties with Iran - CIVILNET",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55Ri12U3hPMXBnaDJNeXc4emI2bVI2ZlE0QTRFYi1Pb0lwVUd6M2c1dzhXeHdBMzNFTV9MdEhqdy1yUER3V3dwczFNZw?oc=5",
+"source": "CIVILNET",
+"time_baku": "2026-12-17 15:48",
+"query": "Azerbaijan EU"
+},
+{
+"title": "New Reports Challenge Sole-Shooter Account in Hrant Dink Killing - Hetq.am",
+"url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yOXNIaFc5aFpZbFd3RnVQMllac2IxQTk5Y2s2aHFrdzVLb2xrSHJGTXl5aGcxNjdfUVpna1FzQjJKQTlpMWpvOQ?oc=5",
+"source": "Hetq.am",
+"time_baku": "2026-12-17 15:46",
+"query": "Армения"
+},
+{
+"title": "European Commission allocates €2.9 billion to Ukraine - Report.az",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzItR0NYQWdQeldNaUdlLVE0a2JOZ3ZpV0ExWWx3ZDN5a3EzcUxoRkZmUFJzLXQ1TXRnaEZTNWZpcG5CeVlmNVQ2Z213enVieGRpSldTV0pUUDhLWU9IZmlZT21QQ0J4aG1FN2U2VTVDZnRVbkxSZmVUN3psWThTNmRILWlpVlJ4M1BaM1A0NkJ0VG8?oc=5",
+"source": "Report.az",
+"time_baku": "2026-12-17 15:45",
+"query": "Azerbaijan EU"
+},
+{
+"title": "An \"Urban Biodiversity Zone\" to be established in Yerevan: What awaits visitors? - Radar.am",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03clVDUUt1T0l5eU9BaHpKLTgtMUYwb1dmZ1lXNEZERllMa0hLLUw2Q1BiSWpwUzVjNEw0M0VFNzlEVlZQM192bmRiN2dmZjY5TkpRbkprUQ?oc=5",
+"source": "Radar.am",
+"time_baku": "2026-12-17 15:35",
+"query": "UN Armenia"
+},
+{
+"title": "MOSCOW BLOG: EU India trade deal and Siberian camembert - IntelliNews",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT0VMbjBmOXRZSnFodk1rYzFuQ1o4ZkNUY25LZXBQeWFyTFZKMVdhQkdyeGFtZGxuNktHeVRJQ0h5VU9xRmR1dXE1OE9ZeHBSOXVjTXFlSzVabGJaS0ZSRUNuOHk2ZFk1ZUo5S2xlUy1OS3VCMWVVYmxaRVlfYUhhRFhZN240VFZKS1g4?oc=5",
+"source": "IntelliNews",
+"time_baku": "2026-12-17 15:31",
+"query": "Azerbaijan EU"
+},
+{
+"title": "PM tries refuting Armenia opposition's claims about TRIPP project's \"Turan\" nature - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBzaG9VS0RuWFpSZmhlSHVCajRTZU1LQnU2eFFTak5rLU1sSjdLSnJ3YXFQNHhFN0FxUF9uWjh1VkVuTFFGY2c?oc=5",
+"source": "NEWS.am",
+"time_baku": "2026-12-17 15:24",
+"query": "UN Armenia"
+},
+{
+"title": "Azerbaijan signs €9.5bn in US deals and backs Trump Route - Euronews.com",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYllnODEtYlNtWUhNdXM5N1ZCclg2VGhSQnhiX28tcE9RdUpKVVFrcUE1TWRYUmFVVlNRRlNaTDE1SGt4bV9EbzNseVBpaThHd0Ixel9WdWNxcEdqUnhIdVhpUm1abGZ2bkxpbGVzU3Q4WGtuYi1FSFVzQ3F2elZxR0xMelBNNTFKVGVta2RwMHVyWDAzdGNZcS02d2x4UWhtQUx0eWR3TEhlc3hZOXc?oc=5",
+"source": "Euronews.com",
+"time_baku": "2026-12-17 15:08",
+"query": "Azerbaijan EU"
+},
+{
+"title": "EU clears Ukraine, Moldova to open final accession clusters as Hungary, Slovakia relent - IntelliNews",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQWdiODRiZjhXTk5RX2R2RHlUa0g2RHQ4NEMzSzBRVFdLQzFuZmZnM2UweTBuNFY4MG5zZjExM2hIZE94VlR2aDVTN0ozeThfblU2YkVUNlI4QlFSWEdURUJDRUZUM0xUWXJHTEdmS3Bhc05fSWFVdE02YkJidEhydXhUMTM4bWJiUUpYM2tRVHl2aEhRU3NwbzMyaFNkdk1BLUJabWhGWTVIQTZEMWpyeVBpSUc?oc=5",
+"source": "IntelliNews",
+"time_baku": "2026-12-17 15:08",
+"query": "Azerbaijan EU"
+},
+{
+"title": "Cristiano Ronaldo surpasses Donald Trump in celebrity rankings - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWg0WDVPVVBxUnMxQjdrRW0wWUVNa0VZVVBubzFFUTdhSnY2TllJYUYtRHF6Z21ub2JXMlYtM0xINU9TdElPMWk1MXJHWTFtLW5FYWJMaWJySWNZUTJadkJHQVZpRXBMa2l5Q0swXzRoc1daSDRpeFpuQ2J5VmRtTkFwWEdiaHg2N0hzaDF1SkZwcnFBN1hxVGl0TmpGWUU5dWVDLQ?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 15:08",
+"query": "NATO Azerbaijan"
+},
+{
+"title": "European Union extends sanctions against Russia for three years - Modern.az",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVGFMZEZ0U0FTZkh6akhiSjBsUkFMeGM4elhma2NkZk1saEp0VlVyci1RTE8zVVdPZS1XLUk3NlBCMzZJNDRuX1BRX1hGa3pjNkJIMU9adFRkU29kRlF3Z1MzbnpOZ3VKZXFaUUxraXpMVWU4TzFjNnVwbU1KeDdmXzJrekZQWTRFM3RDaUdadTV0TXMzTzR4c1ZJYzRDYXM?oc=5",
+"source": "Modern.az",
+"time_baku": "2026-12-17 15:05",
+"query": "European Parliament Azerbaijan"
+},
+{
+"title": "Armenian PM: TRIPP Development Company shareholders are Armenia, US - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE13Sk5vQmI4LWRnOGM2cVFoZjhxYmVPbm9LZ1ozamtPaXI0QVpyWkhUa0ZlNklycmZ6SjRreHc5a1FDTlNxWGc?oc=5",
+"source": "NEWS.am",
+"time_baku": "2026-12-17 14:55",
+"query": "UN Armenia"
+},
+{
+"title": "EU Council adopts 22nd package of sanctions against Russia - Report.az",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGJQT0JvTGI4Sl84eVF4RzZ5NkwzajBKX2dfUnc0SlVnV21FcmZCTzkzcHZNQm5EeWItTDNXeVdQQ0ExOGNMbmlCZ2xYVXl6OEZkaC1oMng0MFhUbFV5QkdLYW5nNGl0cUlCbmNrQXZGUWVvVHF2a0prVFRUZ0twSFJVOGx1T003N0V3VnVuUVRwNFpGSEh6V1BxSQ?oc=5",
+"source": "Report.az",
+"time_baku": "2026-12-17 14:52",
+"query": "Azerbaijan EU"
+},
+{
+"title": "Pashinyan says roadmap for opening Armenia-Türkiye border already agreed upon - Apa.az",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdU4zZktsYmhqYXpraDdTMHhkc2pYeUZtTnN4WGo3UndER2VrdE9hVTgxamY3WnVlQ0V6eVVrWVdHUURYbzJnWmd5aUVjQTVXNWRHYm9QN0pJdDJhRk1KWUdHZk43WFdBTS01TVMtbkdiUUVmMHpQZnlWdHF5NjdxdTNyVlV1azh0Wk9qMXUyRGg3TTZvNUtwSW0xVkJUdTZTdzdyVGZ5cmdUR3JCWk1oNTF0RU1Obm8?oc=5",
+"source": "Apa.az",
+"time_baku": "2026-12-17 14:45",
+"query": "Армения"
+},
+{
+"title": "Open Government Partnership offer grants for civil society innovations in Armenia, Moldova, and Ukraine - EU NEIGHBOURS east",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSWdyV3JnV19jcUd6ekxEeUxlZnhubjZZOUpIZkNtM2xyM005UHRud3hBNVNHUjFoVVJ1blhKaTBFbDdDVl9ubDduVTh4cDRUaktJWi1NNVpVaVkyMktXMm1RUlZCMlRTV1VwZ1ZtVkFtdUI4bllSZUI3SHB5bzJaUVhQY2V6MC1FQVdjS1RiRGRhX01PYWd3ZEl2bGZQZDh4eDBBQ2NDVlQ3cU1selU3VG9EU1dXOFZPTnR5SkxvZHNDbXZZSzI1TXRjYWEwbkRfZnB2RC1VSkk2VDZW?oc=5",
+"source": "EU NEIGHBOURS east",
+"time_baku": "2026-12-17 14:43",
+"query": "Armenia EU"
+},
+{
+"title": "European Union adopts 22nd package of sanctions against Russia - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR0NRdjk5YXV3OWhHX0t1R3BxTHlUYlBXVkJUXzZMczJvcEZMTDdoSElrNS02RHdrRjA4c3RoNDYydDRoLThlNkxId1FZQXc4SzJwaXR6UEVnRlZxZ0tScy12STFDSHd5TTNGRGdqV3B3MkVxRW01NWZpRHlFU1BNMk5TWG83eFE2RDJPRXVmUGhfODUxU2RTSnJzTkFiS01mTXBacw?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 14:42",
+"query": "Azerbaijan EU"
+},
+{
+"title": "Real Madrid considering signing Virgil van Dijk - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWHRKa2R2YjNtaFhJODctNFNmQUJqdmszckVWMDdPb2pxMkk5THBOeG5uS1plZjhROFNQZmJNbEROMVZNZjlkVmp2dDJ6YlhQQjdDUVNnU1I3ZnZFbHlhTkRwaHpsYW80YWtzSmo0SWV4bndSay1sYVNLM01XUHhzZ0RPMHpLTGVZOGt4YkY0X0c?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 14:39",
+"query": "NATO Azerbaijan"
+},
+{
+"title": "Azerbaijan GP ‘one of my strongest weekends’ says Albon despite lack of points in Baku - Formula 1",
+"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcHhQdVZKenR2NXNTNzB4SV9pdUhVM3JBNzk1djFDcS1fSWlQMkhtN25va0d4UjFhTDVoVDNISWhOdWVWWnp6Wm5FZ2loZEFvYmtad3FiOVI1aktfd0ZPcjBBOUJDbHhjRkhmZ3NIanJJWUFhdTNhZWhVV3JIOFVaWWlTaGd5NXpjSGtnTUFucVFsbUxoendmSFRCVi1GcHFWcE1rSkJDSE40eHhlRGtaLWpfUGowa0hSZDZiQTZwRkF6azItcE5MVmVJTmJ1dFM3alZObW8zb2FKWWh1Smc?oc=5",
+"source": "Formula 1",
+"time_baku": "2026-12-17 14:35",
+"query": "PACE Azerbaijan"
+},
+{
+"title": "Ukraine Secures Largest Prisoner Exchange of the War as Hungary Lifts Veto on EU Accession Talks - commonspace.eu",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXZESlJKdXluU0UwektaUnJOM20zNFh3bHAzVWJMNHZudFlfeE9lVTMyX1NuYlRfVVNGak5VOVNxb3ppODBlaUF6T0Q4VWxxTnBSam55ZW9sbUJsZDRQWE5VZ1VDbk1zczBJNHI2MktGb2J5QXZjZjhydGtTbEJvMUZEYUNmMnpPWkdXMHdNdUxIR3VCYUJGR0NCaUNVRk4yd2tST0UwMnl2QnV0SGFLVk12WGJVZw?oc=5",
+"source": "commonspace.eu",
+"time_baku": "2026-12-17 14:33",
+"query": "Azerbaijan EU"
+},
+{
+"title": "Armenia’s Pashinyan says he learned in Miami about Turkey’s joining TRIPP project - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE53NTVJV2pSelNjbDRsa0N6LVNOa0xEZ1pkc1ZZMVc3U3daSUk1cFFNeW5iX3NuSDl3UU5xY1BKTDlIazJuRGc?oc=5",
+"source": "NEWS.am",
+"time_baku": "2026-12-17 14:32",
+"query": "UN Armenia"
+},
+{
+"title": "TRIPP Development Company shareholders to remain Armenia, U.S., says Pashinyan - Armenpress",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xeG8ybW54eHc4aHdTWlJqdndzbVhMVFhSbHI3dUZnMzlvMjFjUVhFZFptTFNiam9lRUxGWkVZQUt3MEo5RVFjVS02SVhab3o1YWfSAVdBVV95cUxPTGxzamRHU1BCS0hTWDlFZFJncWF0di1lWGpaRklIMndwYVZ1UWhEemhBZldRYzRjOF85R05jaElNRkhrcHRfcVIzcl9DVnB3bmpnWlRXOEk?oc=5",
+"source": "Armenpress",
+"time_baku": "2026-12-17 14:29",
+"query": "Армения"
+},
+{
+"title": "Horner admits Red Bull ‘under pressure’ as he explains ‘vicious circle’ team are in - Formula 1",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQV1g1Tm5QNzl2ZDZBNlhFRXpFSjZ5TFl0WFVNcEZ6TzFVVUw2TEZCZGhySmpSMFRlQm10ZzhXWk96OHJ5eXJvaGYtY2gzRm50cm91cnZpSFhuc3VaeUNFU2ZIV19sTXVwbFh0NTB6ZWtkZHhKY1ZiVVgyZ25ISmYzY3Y3b3hPWnhvQ3VWRFhqZmdEcDIzN05pTWthQjVBSFdkMVFBSFU0cU5PZDdidHp6RHZGU3VuaktMSlRtZW9GY0toQmtRRmlzT2Y1cUlfQmVUSXRoTmQycG81d3RG?oc=5",
+"source": "Formula 1",
+"time_baku": "2026-12-17 14:23",
+"query": "PACE Azerbaijan"
+},
+{
+"title": "Armenia Secures 26% Share in US-Linked TRIPP Project - Caspian Post",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd01DLThuU1p0VXFkaE1wTWFpS05IN1p1S0FLXy10NnJKUGRUNk1FNHNPNUtWU3NaUWxVZHdXalJhR1dsRkFTTEtxbTJyUVNYem9kcDRNX1I3V25qTGhDd0N0TTdzLURieDFtZFl4ZnVUR3FOaDdNdWJCSDdTQWczanN1ZFg4TWdKR0F3?oc=5",
+"source": "Caspian Post",
+"time_baku": "2026-12-17 14:21",
+"query": "UN Armenia"
+},
+{
+"title": "Uzbekistan, Germany co-chair new OECD Green Action Task Force Bureau - Trend News Agency",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIc0MtNEhydWtLVFZYcXNNa0tGSzVpVjYxbVozRk94dUZXczgyZ1Jrb05rWkk0YjVudlhlRXp6TGhuaFZYUEtNeGMweEpnNWxMMFZoTWNGUHN6eUppTEZ3?oc=5",
 "source": "Trend News Agency",
 "time_baku": "2026-12-17 14:18",
 "query": "UN Azerbaijan"
+},
+{
+"title": "Lukashenko: The majority of EU and US citizens do not want war - Radar.am",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KUEQ4dUZtaTJfVk1iMWU2UzVERnZPNkM1aE8yZ28wRVJfQS1iQTBNZGtwcDZnaXVUdkdiam5YbXE1UW9jbWh6Z1FaLWtRMVFnN21VZQ?oc=5",
+"source": "Radar.am",
+"time_baku": "2026-12-17 14:13",
+"query": "Armenia EU"
+},
+{
+"title": "Armenia government to reimburse utility costs for border settlements’ residents - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40Zk52aXBVV0d3Mjc5cFI1VEVIQXpYN1g4RGE1YklnNEVsQkpRRlJkd09sY2x0c0Y5eE5RNDZfbnExVUZxbWc?oc=5",
+"source": "NEWS.am",
+"time_baku": "2026-12-17 14:08",
+"query": "UN Armenia"
 },
 {
 "title": "Croatia alone blocks four of Montenegro’s last six EU accession chapters - IntelliNews",
@@ -23,6 +471,13 @@
 "source": "IntelliNews",
 "time_baku": "2026-12-17 14:07",
 "query": "Azerbaijan EU"
+},
+{
+"title": "Simonyan: Borders with Türkiye and Azerbaijan must open to implement TRIPP project - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONEh0T2hzOVNPQTJnQnZ6UGhSczJFWTRmUmxRWHBQOFFqR0JfWHcwRzBENHFock9MZGJ5RzZRN19pWTBZMkk4Sjhjb3FCVWpxLXpXYlJ4WC1oVjNuU2w5NVRIaUw0Zk1xSFFKWWdkUGZwUWczeXhXTHJSc212NUM4dGtuOVlWZkhMVGxINnBDdUNPdXhhbzJvcVBQcjB6UnRfd0hRQ3ZBYktiNGVZWEZaaV95Q3RMY2tjTnktYjZn?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 14:06",
+"query": "NATO Azerbaijan"
 },
 {
 "title": "UN Security Council Fails for 11th Time to Agree on Guterres’ Successor - UrduPoint",
@@ -39,11 +494,60 @@
 "query": "Армения"
 },
 {
-"title": "There is no longer uncertainty, unresolved issues regarding TRIPP project, Armenia’s Pashinyan says - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE04RGRpN2p3dU5hUTVNWG1VU29hcnJoYVhLem94UzhlYkJHTlVwYThya05MSk5XcEZWc19FODNGVEdJRW90SEE?oc=5",
+"title": "Tragedy in US: Armenian man, 42, commits suicide – with son, 4 - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9yT0ZlaTZuVDdfckUxaGt2R0ZhbzhHMmF0RUtYYVByVHJRc2stRWljUkg3UnljNl94VFI1ckFaMHY3TjVYNnc?oc=5",
 "source": "NEWS.am",
+"time_baku": "2026-12-17 14:04",
+"query": "UN Armenia"
+},
+{
+"title": "Premier: Armenia held preliminary talks with Kazakhstan on investing in Armenian segment of TRIPP project - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAtUWJSb3VSUFM0UW5adDE4TzRNZngtWmZ4X096aFpJVUpnN2w0eWZZMTR2bnhfRkdZSTl4Z093Rk10Nm5JZ2c?oc=5",
+"source": "NEWS.am",
+"time_baku": "2026-12-17 14:03",
+"query": "UN Armenia"
+},
+{
+"title": "Pashinyan urged to rely on one's own forces in security matters. - Caucasian Knot",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Kbk9ub0ZkcF9kaW9YUWluSjhVRGJRODFyekt5MVBidGJwdEEyNjl3WHBhcHZoUnlQVXdUWVRNb1NFMHFSRU5nemdzQ2VyTGI4ekx5Rnh3QXQ?oc=5",
+"source": "Caucasian Knot",
+"time_baku": "2026-12-17 14:01",
+"query": "European Parliament Armenia"
+},
+{
+"title": "Pashinyan: Border delimitation with Iran for TRIPP project must be carried out as soon as possible - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVZBUzBmdXphdnpjQWdMV3AxbTBaTkFEa1NxT3cxaGdVcFhpbWtWUjJ2aG1ic05LX244MVRZQkFaQ2Y2NWR4VFRjSDRrZTFlR3VIYzU0cnA2SlJnSS14TC1OaDZLbmVVcVBzZE1STGpRNkEyRkxyMGxnNDV5TGFTRE9CM1FYMDNIeEhxQnZfeW1tMFQzdXd6d2NwalNIdUppT1EzMXgxU0lIcE5zRWxZVEF2WWtyLU05WS1NdnBaLVdHeXF0cmZIelRDWGNpaGZxT18w?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 14:01",
+"query": "NATO Azerbaijan"
+},
+{
+"title": "Armenian opposition stance complicates Pashinyan’s referendum plans, analyst says - Anews.az",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZDhWLW83UnU5bkVaZHNjeG4tTUc3Qzh5Szdad0JMVVVXRHA0TnFENFIwMW5KeXVpLTg4R3Nsd2pwLXlOZFpUU2JoRkRTcTNFSll4TTZXT3h3U202Ti01a3NGWTRKT0x1TF9CNjRiLU5TOVhLUFVNanZFcXB1cjAyU2wtMFM2UVFZeVdES0pwUlJEd0NWamQtMnZLTXRTR2o5TXcwZHZwU2NpWVdtaUhXRDBDSTYtcVk?oc=5",
+"source": "Anews.az",
 "time_baku": "2026-12-17 13:58",
+"query": "European Parliament Armenia"
+},
+{
+"title": "Turkey had never signed anything with such content until yesterday: Pashinyan on the document signed in Miami - 1Lurer",
+"url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yc2RhQS1jM0dlRWNWVE52dGRvZkx4SFFiOHUxaHU4YjlMNjVCUTNfY0pneFFoUDN0WUdWVF95VXVReGd5U1hFSA?oc=5",
+"source": "1Lurer",
+"time_baku": "2026-12-17 13:57",
 "query": "Армения"
+},
+{
+"title": "Manchester United seek to strengthen defence in January - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeVYwOTFBV0xJUFYxcFRRUTdnSjM4RVZvWU9QUHdOMURidURpZlJWcEJFOGhFM1JZQUtjaVFFdFc0R05LcUxiX1RHVzhNMG5XWWdsSVRqWTZOYlNVSXZfd0hXNVo0NllZUGJuQTljTjZtY1I5NFNQWV9UYnpwN3c4elNBTFQtT3gzcjY2MVFJT0x4eHRNYklFM1NpMA?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 13:49",
+"query": "NATO Azerbaijan"
+},
+{
+"title": "Armenia army to have separate unmanned aviation corps - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBaN2Q4OW1VV3cwckFzaHN2cEhJWXVBdWh5Z2VOMkxkdm5kQnBPZ1FFTkxzb1VTNXZVbmJVNnRWRWgxMkZNb3c?oc=5",
+"source": "NEWS.am",
+"time_baku": "2026-12-17 13:47",
+"query": "UN Armenia"
 },
 {
 "title": "Armenia to prioritize Yeraskh-Akhurik railway, pursue Ijevan-Vanadzor link in longer term, says Pashinyan - Armenpress",
@@ -53,18 +557,11 @@
 "query": "Armenia EU"
 },
 {
-"title": "Armenia premier: There are missing persons on both Armenian, Azerbaijani sides - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkWGFERWMwOGsxdEJqNzNOVURJeEJsTnNOSXlJNlc1VkhVN2NCQXlXNWJLTVIwRVIxZkZrMDVROTRnbnJRTEE?oc=5",
-"source": "NEWS.am",
+"title": "Kyrgyzstan, UN, World Bank and Switzerland discuss closer coordination - Trend News Agency",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FWV9NSzBEdlVzSkhmU19kaERkT25Ya000UEkwWFJ0WE9sSWt1eFhjQ2toNGZLVy1ORzluRHk5UjZKeFVWOEU2dks0cU9pSExvRUlubFhDSUJrY0dINGZZ?oc=5",
+"source": "Trend News Agency",
 "time_baku": "2026-12-17 13:32",
-"query": "Армения"
-},
-{
-"title": "Azerbaijan, Georgia discuss collaboration in science and education - Report.az",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmItRVowTktveTZicFVQUTA4NTFmd09FdTdDZG9ObWdiUkROajdDci1pWXktV2NKY0NMdmZibUlhbW9zd0JjXzVGM29uWHVfSjhXSk5rZFhUWXlHQjVfNDQxa0pVLWRDNWFsWnNjdEtnM1VCV2xRdmF2Tzh4Z25NSFQ5LWJ1eE8zYzQ4cUlyV3MyaWV5REt2QnFFNHNyd2psV05OUlhn?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-17 13:30",
-"query": "Азербайджан"
+"query": "UNDP Azerbaijan"
 },
 {
 "title": "What TRIPP, the Asia-Europe trade corridor Trump expanded at G20 Summit, means for India - Firstpost",
@@ -74,18 +571,25 @@
 "query": "Azerbaijan EU"
 },
 {
-"title": "Azerbaijan plans over 2 GW of green energy projects by 2028 - IntelliNews",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUHVDMXo1a2wwRFFSVVFKdVZUVlBtSHI5akYwem02cFZ4bzlFZHBzTzRBYkl3UHhzTG5OVXZRWG95X093QmNwUEVxQi1oVmVEU3VJQmYydGpRTHF6NWxJVlBVZkNiaXpqcVplZnl6YW10MU9lVGJGRklhU3JaRTRZbFY4ZEZ4cFVRME00enJzRmMwZw?oc=5",
-"source": "IntelliNews",
-"time_baku": "2026-12-17 13:23",
-"query": "Azerbaijan EU"
+"title": "Azerbaijan says nearly $190,000 worth of goods imported from Armenia in 2026 - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9sNFJJSmNRVHh5SmNtTWFmZmc5bXJ0akpFSzcyRUt5QkVWYVhsVTk3T09HLV9YaUhBM2N1aHB3YXNmLVpsaEE?oc=5",
+"source": "NEWS.am",
+"time_baku": "2026-12-17 13:26",
+"query": "UN Armenia"
 },
 {
-"title": "Azerbaijan begins exporting RON 92 gasoline to Iraq - Report.az",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWEk2LV9jWlpwLVRpWk5Yc1dIRzROdExvUjdGdFNZSFBQVVFpNDFLcjBoZldfSUJ0MHRicjdRSXIxT0s2RkMtdHltNERDZG12MWM4d1Rjb0dKbHFBRGRPdXBFNEpTTUJfalFMcmlrTXROdXFOMHgwc2U1ZEVYUlJ2NjNYWlNkZw?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-17 13:17",
-"query": "Азербайджан"
+"title": "Armenian war criminals serving sentences in Baku will be able to receive parcels - 1News.az",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQzFmWEVWc3U2czZUdndidlJpV0ZzQm5oamxLaFJmaW1zbTNqVHMtX25WMFpJT0FpbEZad3BoMnJ1cjZjSDM1Um4ya1ZHVlExbmpCaGNLYTlTRTZqSTBfdVJSVUFVVXlneVNSTVVKanR0M0RDbVBQQURlZ0hudncwRmdybHVxTXlCd3FLVURzNTRtZWlmZ2Z5czY4eVA4QmptVWdBUk5KOXdBdVdZR3ZvdmFiUjVYRTY3TDhDX05uVnI?oc=5",
+"source": "1News.az",
+"time_baku": "2026-12-17 13:25",
+"query": "UN Armenia"
+},
+{
+"title": "Nikol Pashinyan on Attempted Murder of Anna Hakobyan - Aurora News",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdENmUEdKdzUzY0dkalViRVhuUTgxbWwyTG1tS0I1eEkwcFFHZTBDTXpFTUhKTjYwY0FDVzNZUEE5V05jMU94djQyaUQ1b0R4TGtqSGNSb01zSVM3bllLb3o4bEtEbnMzNUU0RklQOFhoVTlodWxsRXVvLThqT3BSYzZfb2ZaU0tQVVY0ZmVlUUhGbVM3QWVfQg?oc=5",
+"source": "Aurora News",
+"time_baku": "2026-12-17 13:18",
+"query": "Армения"
 },
 {
 "title": "PM: Number of people returning to Armenia will increase - NEWS.am",
@@ -102,18 +606,18 @@
 "query": "UN Azerbaijan"
 },
 {
-"title": "Armenia to allocate $7,200 for purchase of shares in TRIPP company - Apa.az",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbGt2ZnlsZTZiNEg1NmFoNXd6MDZyT1phYVJ2LUZRc3pBaGxoNW5QQXc3cVBtZkNMR3NFd3V4OWNkczJGSS1MQlRvNE82QmxnUWV6Ui1QZW5aYUxxTlRfVTJ4LVdKTS1mZlR3bnQ5cU1BLVRjbFplUks3LWJ1WVYtb1VZay1hZ3B2TktRVEdHMkt5bHQ2ODhfNU9WV0xtNHlhdjNScFNR?oc=5",
-"source": "Apa.az",
-"time_baku": "2026-12-17 12:51",
-"query": "UN Armenia"
+"title": "Serbian Delegation Visits Azerbaijan - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmkyMUpRMFQzV1N6bXJIdURoa0tBcW1IZVFBelMwbUpwa0l5Tmx4V21xMk9Za3BOeVA2LWhrOXRuY0k2SXNvUUhkbTJBdXAydEw4WVZfek8wSnhEVmY1QU02YUFPNUl5bkdpSEZPY24xellNVG5ncENrVE5wczUzQzNR?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 13:00",
+"query": "NATO Azerbaijan"
 },
 {
-"title": "Armenian, Turkish youth interact in Kars, Ani - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBYUEhoWVlDaWlDMTlTV3ZLa0dhMlBTVmdpY05IRmdfQjFHSjc4bVRONlV6RHlieVBpX1ZkZnpwX0YwT0FWeXc?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-17 12:49",
-"query": "UN Armenia"
+"title": "UEFA to award year's best referees for the first time - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNlFnV2U5YUJ0N2trWE9wLVBfOFQ2WXA5dU5OYmZCcC1uSlpHdTFlSWNlME1sUm5HZm82Yk9MLUZrU3ZMekQtdVZVY1F5OThCbjRHeFFaeVd1V0hwN2Q5VVVaTTU4LWZIelBJUkJGNEFCR1NhZHd0bVJRR1JRYkdRVkVBRmV0Z1RmMDM5RTZNTjQ3Q1BaODE5Xw?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 12:51",
+"query": "NATO Azerbaijan"
 },
 {
 "title": "Armenia earmarks money to acquire shares in TRIPP Development Company - NEWS.am",
@@ -128,13 +632,6 @@
 "source": "SchengenVisaInfo",
 "time_baku": "2026-12-17 12:41",
 "query": "Armenia EU"
-},
-{
-"title": "Turkey, Uzbekistan, Kazakhstan join Trump-backed Armenia-Azerbaijan peace initiative - The Business Standard",
-"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM1ZwT0piLWt5NldCWDJ0R3I4YV9MOE1yMDYwQkpOZ3VFLWtDTHQtbzREaGF3cmpfX3lvc2pyX2FCbGlLeEdEUVJlekJkVXdaYm1KUGtjZTlRRUJ5WkR1bFFYNG1Lb29ZdUt4cEZOVXdlRGFrQ19XYlpuVWJJY2kzUklfNk9YbTF3SDdXY0JxYy1HLThWakFZOV9ORHJQaDF1THdURHd2V1QzZ3JXeGVqZGNISDctMXo0ZGVv?oc=5",
-"source": "The Business Standard",
-"time_baku": "2026-12-17 12:41",
-"query": "European Parliament Armenia"
 },
 {
 "title": "Government allocates €8.6 million for first phase of Armenia’s longest tunnel project - Armenpress",
@@ -158,13 +655,6 @@
 "query": "Armenia EU"
 },
 {
-"title": "Armenian PM: We need to figure out what infrastructure we need to have by the time the Armenia-Azerbaijan border opens - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9oOG80ampVaUcyWGpIeW9jZlp0eFZHUVRSTTdsYWhlSll2Y0dNQTZzbTdibmZoOUhBMmtjVjJrdHR5bWNtUlE?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-17 12:22",
-"query": "Армения"
-},
-{
 "title": "Kyrgyzstan to develop roadmap to cut industrial greenhouse gas emissions - Trend News Agency",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tOTBkREExYVlzVkVNVGtMTWVaTmpoa250eU9LLXVkdTNFZ3k5ZzZlX2lUZXl6VDM4ZXdPZmhaSm84NGJqSDd1aTlsOVRWbm9xZVNLQjFKNW1sQUZMa0lR?oc=5",
 "source": "Trend News Agency",
@@ -179,11 +669,18 @@
 "query": "UN Armenia"
 },
 {
+"title": "Russia Restricts Liquefied Gas Exports: What to Expect in Armenia - Aurora News",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOalpOTWYzM18wMkJJRWdINDhaQTcxd0kwcnExaTVsWlRka2tGOXAwNjBmZ281ejE4Mlh2d1d5aDlGNE1vZld4MzU5SmV5a1VFY0JMU2FCNEF2S1QyXzBiTG9adGJOczVDTG9CT0FqUVZyMGlXSUVZZWdUSkU2ZWpYQnpCRXMzc2VJSmk5MzZMbUV6cWc2ZUlhMmhncm1RdUFNa3AzWS1PM0Q?oc=5",
+"source": "Aurora News",
+"time_baku": "2026-12-17 12:12",
+"query": "UN Armenia"
+},
+{
 "title": "Young European Socialists Adopt ARF Youth Resolution on Democratic Backsliding and Armenia’s Sovereignty - Oragark",
 "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnYtdmxLdk15ckVoYU51R1MyMlBITnhYRlFFQWlxdHlMUm1saWZTWXExWkQ1dGZmUWszVHdXQ2pmZkZDQnhTeUJQd3lYZUwwQ1hvNUxSVjJ5OVA5c2dYeE93TUZzZ1M3dHNlXzRZR0ZjWkQwUHFXSE11Sk9zVllUV3huY2E3Q1RiYmtWaHJuUVZxWUZ3RHJTSU5lNV80VnNhYlZDdDRLN29XSUFEYkNzS20tdVRodl9VMHE3Y2c1aU5HaUIxSDhv?oc=5",
 "source": "Oragark",
 "time_baku": "2026-12-17 12:09",
-"query": "PACE Armenia"
+"query": "Azerbaijan EU"
 },
 {
 "title": "Armenian opposition vows to block draft constitution key to Azerbaijan peace deal - Reuters",
@@ -207,11 +704,32 @@
 "query": "UN Azerbaijan"
 },
 {
-"title": "Embassy: France already recognizes Armenia's new biometric passports - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9aVV80RFE5eWc4QjBySGlPdmlVOXdPLXk5OUZqRG9NdkJ5Z2JSVEw1N25qQUxXV0FsUXJIYl94cmE5RDFoc2c?oc=5",
+"title": "Mirzoyan: TRIPP is an important step in institutionalising peace - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRlNqaWZkeEloWVg1N2JnY25ncnlkd21yWXlvQURCRG9zOC15RmdCWHpRZ0xKM01RQ25XakJZU2xEMklUVGNsMlBubDJXc2tHRFNLOHh1d0R3M25WUFNhN1R2QzZxbzVfZG92OEdjem0tUGI0YlRjZWpHMzQxZnVXUHI0UTA2TzlhZDhQcmJnVUlNV3FxTzdtaFpMVkZUUDRXckp1eURB?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 11:47",
+"query": "NATO Azerbaijan"
+},
+{
+"title": "The discussion by British parliamentarians of Kerimli's sentence highlighted the limited possibilities for pressure on Baku. - Caucasian Knot",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zZUZtdXJDNFhfY21uOXFTOEo1c3NhUW5Ob1pPeGVLYzBTb1VGMkhJbFFHS1B4UUpyTFZOX2tDM0JkaC1rWTJHdTdsMFJZTklIa3hGUy1QUk4?oc=5",
+"source": "Caucasian Knot",
+"time_baku": "2026-12-17 11:45",
+"query": "Azerbaijan EU"
+},
+{
+"title": "Armenian, Turkish youth interact in Kars, Ani - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBYUEhoWVlDaWlDMTlTV3ZLa0dhMlBTVmdpY05IRmdfQjFHSjc4bVRONlV6RHlieVBpX1ZkZnpwX0YwT0FWeXc?oc=5",
 "source": "NEWS.am",
-"time_baku": "2026-12-17 11:43",
+"time_baku": "2026-12-17 11:40",
 "query": "UN Armenia"
+},
+{
+"title": "Azerbaijan's exports to Armenia reach nearly $24 million in January–November - Today.Az",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5memlJZ3M4M1MxWk9USm5UaGNwcUNJUHJROU9KNmNQWXRKZk5qcFI5bnlkUGlJUUZ5UFUxbnItQXl0aUgxLUNVcV91Y1B2NWFwbGRLOW9MTy12UQ?oc=5",
+"source": "Today.Az",
+"time_baku": "2026-12-17 11:38",
+"query": "UN Azerbaijan"
 },
 {
 "title": "Azerbaijan's exports to Armenia reach nearly $24 million in January–November - AzerNews",
@@ -228,11 +746,25 @@
 "query": "UN Armenia"
 },
 {
+"title": "Hull City Interested in Signing Leroy Sane - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYW45M05uNVl6QnFBYmplWFRaazQ4ZmtIankyVDVYSE02aktQWS1xRFUtTllyYlpBSGtSU0V4emJ3a1pvbFBiY3RPQU9DWmg2bXRRSzdYdW40aUFIOHdURnlaR0hJMTA1dXNuZnVRdFdsbG8yNjlXamxraWN6Rm1mMXY5T0Y2YXdXZGc?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 11:35",
+"query": "NATO Azerbaijan"
+},
+{
 "title": "Armenia government approves proposal to sign defense agreement with UAE - NEWS.am",
 "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE84LTEwTlMzMUhkd1ZBZnN6YTJ3d253QncxMGVtY3lKcHkxbmFGSGloRjRSak9taUV1eTdQalFtVFphckRRY3c?oc=5",
 "source": "NEWS.am",
 "time_baku": "2026-12-17 11:33",
 "query": "UN Armenia"
+},
+{
+"title": "Azerbaijan highlights importance of enhanced international cooperation on AI at the United Nations - jiji press",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tZDl0UVFGMDNrWTZHNGZnd0hRQUFJM2pVRkVpTndaTzBXTWxWcDROSDI1UUhwRjR1dGI0MGtpZlVTU3N4YnZfeFlRUl92SGVsZGdRS1Jvc1U4c0hIVXV0T3Zfaw?oc=5",
+"source": "jiji press",
+"time_baku": "2026-12-17 11:31",
+"query": "Azerbaijan EU"
 },
 {
 "title": "UN: 2 million people worldwide still live under colonial rule - Report.az",
@@ -246,7 +778,7 @@
 "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9mVlZqS2d1WjM3cl8ydGY1ZTZYQWRLNERmS09ldlJob0JLY3NVbzQxeWxEMWJtU0xGS1BHVXZ0Z1NfWTRNSnc?oc=5",
 "source": "NEWS.am",
 "time_baku": "2026-12-17 11:27",
-"query": "Армения"
+"query": "UN Armenia"
 },
 {
 "title": "Azerbaijan's foreign trade reaches $48 billion as surplus rises sixfold - AzerNews",
@@ -263,18 +795,18 @@
 "query": "UN Azerbaijan"
 },
 {
-"title": "White House: US companies have secured $10 billion in deals from Armenian entities since August 2025 - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1aZDNXQ3VjWDFxSURzejBybkRHU29EUk9DRElNTXg0amttWm1HNHJiaTdWTHl6NVFULWJ4ek1wVXJOX2RpaXc?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-17 11:07",
-"query": "UN Armenia"
+"title": "Chelsea interested in signing Manu Kone - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTDJPbzdndmFvN24tdXVLVUVKOWswRnBfU3BVZGtTS0N4MjRONlhRTHVpWG95bnFuVmg2SG1vT2JYX1lCZWhNUzNDVVd2NnZjZjJHdDhxallNNTB3SGdqYnV5UHZOZGsyNEhCNTMzX01wN0RxM0FjSk0tczVOOEtobC1OSzExZw?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 11:10",
+"query": "NATO Azerbaijan"
 },
 {
-"title": "Azerbaijan's natural gas export revenues rise by 13% - Report.az",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSEtBcjFoNXVKcERVVExDN09qdWZ0aWNTTzlEY2FxaC1jQ1VXME9yWlNpOFR2T0g5akl2SDVIU1RCMjZOREQyZDZZVTFLSWpZS0ZSNnVPRGRmSk96QnFmUGtIak5iM2h6djk4VFNDeHJqZHotRFhaa0FaYkZFRHotNzJxUUhUdw?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-17 10:56",
-"query": "Азербайджан"
+"title": "White House: US companies sign $20 billion in deals with Azerbaijan - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUk13SUVRWF9WR0txSENYMnNpZ3IxcGNjZmk2U1JucUxBTGJXTU5uUlJnSkpYNkliNmFEY0hINnZ3N3U4Q3lhUnpEUjJpYUREYUhVTEVsTFpMNjU5UHVYMndzczJYVXRSbHMwbTFGOVRlRmw1c2dpZnVHNG5QY3JjMWdXRzNpWU9LSU5ZQzBxT2VhelNtRFFoMFBDZFJWRW9RS0dJeklFa3Q?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 10:57",
+"query": "NATO Azerbaijan"
 },
 {
 "title": "UN celebrates World Turkic Language Family Day for the first time: 17 December 11:51 - TengriNews",
@@ -284,25 +816,32 @@
 "query": "UN Azerbaijan"
 },
 {
-"title": "Azerbaijan leads South Caucasus in AI readiness - Report.az",
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMjFBcjk0RmtzcXZyN0tOcW52aE5jRk5NVE1lUTh5SzVJeEE4VmlndzJYblpUWWNtaUNNRWlYTFJqdXd6eDdGY3dsanVnODNBeTJtd3RGV25QUnVHMzMxblVlVUw1NDV4N243Zm9FWkFhcHE4eTBDMF9heGd5dGZDd1psV2hiMkRFenFV?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-17 10:47",
-"query": "Азербайджан"
+"title": "After Putin–Pashinyan Talks: Russian Bans, the EAEU Legal Route and the Price of Gas - Azat TV",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84TE0zUW1PQVV2c2dIV0RZclhzaldiMldMYjF6Z0FFbVd3eXozR0ZvYWVNampUU2ZIR2g1S0tPMWZidHZHUExudzJ5Rkg4UFRlNlRDRF9Dbm5TanItMHdKWGZjbU5IazNMdXc?oc=5",
+"source": "Azat TV",
+"time_baku": "2026-12-17 10:45",
+"query": "Armenia EU"
 },
 {
-"title": "Newspaper: Armenia’s Pashinyan changes his mind after meeting with Russia’s Putin - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKQ1BDRHZ6di03bFdRVTY1eEF3cnZ1VDhQTFpzNk9HbWlTUHR0NU1sbDM5bEJXRmRNaXRmakxXVS1lOTJYYWc?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-17 10:38",
+"title": "Van Orden Warns Armenia’s Iran Trade Risks Undermining U.S. Sanctions - Breitbart",
+"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVzVtS2tER2JYd3RpWU5FWlJJY01QSnZNeEFhRThDczQwc2xNZzIwQWtlc253cGkwZE5TczF4MnFyWVoyMEtuMDVxQkRSUDh1WlJ2R1dfaW53bkJkZW81QVctTzNWU3RKR3dWMjd6ckpBRFdRMGt1bllfeTJEbldydVFKNWlpQWtGZHpVbmxTbTRyZ0RxTVRtOGNiOG1qcWRNMzlRYU9QNjZlMVp5Z2FrSTNhSVVMcjVjRGxHY1N1NVBlR085V1hYWTh6aXVxS2t4MmlaZ3lIbXoxRWIwUm1nOTdZUExzRjB0Q3lobQ?oc=5",
+"source": "Breitbart",
+"time_baku": "2026-12-17 10:45",
 "query": "UN Armenia"
 },
 {
-"title": "Azerbaijan increases oil export revenues by 15.9% - Report.az",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa01tWWxQMFdvZl9VQkZIdDNldzY2SmN6U0NSa3I5Q0RRb2V0TVdxc29CQ1pIOWp0QjZmTmF1bmYybjFHQkRmcTl6WlJPeEkwcHFRcDRhS2FTQjFROVh4SUdTbEFlOWd6UE56RnNpWkx3bC0zTHYtQlVKY29kazhOa253?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-17 10:36",
-"query": "Азербайджан"
+"title": "Jorginho banned from football for four months - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjFIbnlzbUlUOEJ2WEFSYW16cjNldjdXckdCOHRKbW1rNEhUbXpGU1BQa1VHaTJIcXJsQ0x2WjFHR2NDcW5YNWZKeHR3MmlqYkV4bkRzQ1piallHZEpFSFpta3gydThfYmJFQzF1clRkSHZMVnZyRlpvNlYxQWZDQWlJWkFVMVp4NzBJbVh3?oc=5",
+"source": "Operativ Media",
+"time_baku": "2026-12-17 10:43",
+"query": "NATO Azerbaijan"
+},
+{
+"title": "US companies have concluded deals with Armenian entities worth $10 billion — White House - Arka.am",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWxMRTJPNGNIcml0eG8zQmNGQWRZUjJaVEhsNVczbDZoSHJWZjV5OGJ1N0RSeU9BTnJ3VDFwQUxZUFFfTUZDbmo5RFZZbmY5X3lYTktzaVNpQ29pRFV3bGZfcE5IamNCaW1HY0UyVlA3UTFyYkdOVTItc1otdS0yWHM5cS1kNHM0X25sN0JYWjRKVWpmeDQ3b2FKeTNFOFFFblJXSjNDNHFRRUJYY0lCaTB2a0R4UHNPVTdv?oc=5",
+"source": "Arka.am",
+"time_baku": "2026-12-17 10:40",
+"query": "Армения"
 },
 {
 "title": "Georgian FM says EU not interested in resetting ties with Tbilisi - Armenpress",
@@ -319,11 +858,11 @@
 "query": "Армения"
 },
 {
-"title": "Five key messages from Guterres’ final news conference - Operativ Məlumat Mərkəzi",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnhQbXNKQk5oVEExLW5VRWVkbzA3TzhiZ0t5NVFveDNNTEJUdUJCNDdpWjBvVEpNMFFyejFRYUJRcEFfdldjOHpnLW5BYWc2b3VmWVQtenpXTURsSkFpai1TQzRXMUp1LTJ0SGNKX0JIcjRzTXV1OUlxQVR1WkxRTU10RFI3bE9VbERwb0ZzeWUtTHc?oc=5",
-"source": "Operativ Məlumat Mərkəzi",
-"time_baku": "2026-12-17 10:18",
-"query": "UN Azerbaijan"
+"title": "Embassy: France already recognizes Armenia's new biometric passports - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9aVV80RFE5eWc4QjBySGlPdmlVOXdPLXk5OUZqRG9NdkJ5Z2JSVEw1N25qQUxXV0FsUXJIYl94cmE5RDFoc2c?oc=5",
+"source": "NEWS.am",
+"time_baku": "2026-12-17 10:30",
+"query": "UN Armenia"
 },
 {
 "title": "Azerbaijan exports $23.85 million in goods to Armenia in January-November - Trend News Agency",
@@ -331,6 +870,13 @@
 "source": "Trend News Agency",
 "time_baku": "2026-12-17 10:17",
 "query": "UN Armenia"
+},
+{
+"title": "Hungary to extend migration emergency until new EU-compliant rules are adopted - IntelliNews",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS21uMWRET1dnbjY3aWl3XzBzaEtRSTdJaUx6M2l6dG9UaVdvc1YtTWxTNEd2ZFRObHJnTThDN05vUTNEbVM3MFZBeUl3aE9Gd2RlakhZVlNUQmxaajQ5eXNOSjA3bndIOHR2ckdHZnZISE5adDNkbTZsN05tMnJWQjdiU3otLUljVHo4TGdyZmRLY3BheWJVZU9DM0VlZS1qZk9ISnYwQm5lakU?oc=5",
+"source": "IntelliNews",
+"time_baku": "2026-12-17 10:15",
+"query": "Azerbaijan EU"
 },
 {
 "title": "Marta Kos reaffirms readiness to support the visa liberalization process. Minister of Internal Affairs meets European Commissioner for Enlargement - Tert.am",
@@ -354,11 +900,11 @@
 "query": "Armenia EU"
 },
 {
-"title": "When will Trump visit Azerbaijan? – Tentative timeline - TodayPress.tv",
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQmNRRHllN080T3NlcmhxUHNQNHdpMGJzVDhfOHlqN05hODRtN3dwY0tFRW1CdlFJX0JnVjBnZWFjSHFrY2Y4bWl0NGlvLVh3Vm5TMl85WHY5UklyQXVqMHk5WjExUWk1SzhrclN5S2gwRjNVc2RpUDBsdkd3Sll1TERUZkNCUjMtSEE?oc=5",
-"source": "TodayPress.tv",
+"title": "US extends mandate of special envoy for Iraq and Syria - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc0VKYnFxeTIzMzdMdDduZTJkS2pyeE55MmM2cmcwZlZOelV4d3Mxdi1vWXJrR0dwcnZuYkM1YlN4LXBUSmpWTkRPNE9WOGVkUERNQnJVdkZmTE5JOFlVT2JKN1hDaUJ4S0FsYncwLVViNm9OTDFBU2tZdEsxdHE0T285WlZpWmVLSF9IRzkwLVFRa1dKc1RaanlR?oc=5",
+"source": "Operativ Media",
 "time_baku": "2026-12-17 10:14",
-"query": "UN Azerbaijan"
+"query": "NATO Azerbaijan"
 },
 {
 "title": "Hungary’s inaugural wind power tender raises questions over EU funding commitment - IntelliNews",
@@ -382,18 +928,39 @@
 "query": "Armenia EU"
 },
 {
-"title": "Armenia parliament opposition factions’ members sign new declaration - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBTSlRVY0NOTXNwU0JYNTBxOUd4dkRCSEt0Z0VpejhjelFaeEhyNUU0TlI5Z2ZZMmFfWlVEZWN4enhGUDVjdXc?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-17 09:38",
-"query": "Армения"
+"title": "Trump's global leadership put to the test at G20 in Miami - Al Majalla",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR3JXamk5c21yTXdtOEN5UUdlekxkRmJueTByMm9QRnNLSnowQnIyOURrRVMxbl9tbkoyeXZ0eUNQOE44eGxVNUJUaXlEZENFeW9ienNKNWx1UVc1cnNFR2ktcGllS0c1a0U0Snhmekh0UXY5NTBPS1o3UVViRWp2NDRtMVQzeGM2R0pydUZYT2c?oc=5",
+"source": "Al Majalla",
+"time_baku": "2026-12-17 10:05",
+"query": "European Parliament Azerbaijan"
 },
 {
-"title": "Azerbaijani oil prices rise - Operativ Media",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UUG9kaVF3UzV3RV94S0JwTmJ1djgtdGRETUx2M1ZhXy0xQndsZTZvMWZzX29RajVoXzltcHk5WHhkYUJFUE1FVi1ZRGluQUtaV0d6c1M3X21sOXdOREhpWk82SnpiaFlXSGdSc3lPZDhaSTdoMXc?oc=5",
+"title": "Russia returns control of Akzo Nobel assets ahead of possible exit deal - IntelliNews",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcEJjWER6NlBiOFpPWGhWWnZwaC1iTmhwUnBpTHlYLTlGUHlYbVI4c21VS0UzclpfQWlGQUtob0R3OGxZeGt3YzNBWkM2ZU9mYmdkS3VqQ0luZ3RER00zY0FHNWpEdjBYSGdmWkNEbVZORUJuZU52dnZNaHFsT3dhUGhxa1UteW5ISlBPYzhSQzNtcHkxZTJDdEpxa1VDdmlhTEE?oc=5",
+"source": "IntelliNews",
+"time_baku": "2026-12-17 09:58",
+"query": "intellinews Azerbaijan Armenia"
+},
+{
+"title": "Azerbaijan exports $23.8M worth of goods to Armenia - Operativ Media",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRGl6YnVQbnlHX1d2YnZTWE5aNURId3lNOXd5LTBRSHI2ZDVzWFZ4dVc5a2lUSE5MUGQ5LWFuRmNzazdYVjFGX3k4UktoY3hidi1pNk5fRlQ3R254ZmFqSmdNbFF5TkJmSFRWdUhsZkx4bUV1WVpYVVBLdlM0VUpwQklrTGNNRmdKSGw2cjRvc2tibnpD?oc=5",
 "source": "Operativ Media",
-"time_baku": "2026-12-17 09:28",
-"query": "NATO Azerbaijan"
+"time_baku": "2026-12-17 09:56",
+"query": "NATO Armenia"
+},
+{
+"title": "White House: US companies have secured $10 billion in deals from Armenian entities since August 2025 - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1aZDNXQ3VjWDFxSURzejBybkRHU29EUk9DRElNTXg0amttWm1HNHJiaTdWTHl6NVFULWJ4ek1wVXJOX2RpaXc?oc=5",
+"source": "NEWS.am",
+"time_baku": "2026-12-17 09:54",
+"query": "UN Armenia"
+},
+{
+"title": "Snowfall and Fog: Road Conditions in Armenia - Aurora News",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTURPRmk4LTJlT3cxVC1OTGZPY0NmWnkwTWVReEF2ckxvczJkdmxrTnNjZm5zdVc5X2FjWElHRjFKX1VrbjByWlZ4cU45RG1lMTB3SG5iSzlkTGcwOFJRa2U1OUUyUXMwQzRjRl9XQklUeWFTU1diRkhJMVRRbndzdWJkdllOMFExOWE2dw?oc=5",
+"source": "Aurora News",
+"time_baku": "2026-12-17 09:51",
+"query": "UN Armenia"
 },
 {
 "title": "The \"Lifestyle Blogger\" at the G20: How Nikol Pashinyan’s Miami Hotel Tour Split Domestic Audiences and Sparked Global Mockery - Hetq.am",
@@ -410,6 +977,13 @@
 "query": "Armenia EU"
 },
 {
+"title": "10 Billion Dollar Deals Between the US and Armenia: White House Reveals Details - Aurora News",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORS1DeXkxaVZ6d1I4TkNCRktaUk83TnlySUE1OGlrLUJyN0hsYjc4eGtIdk5SLWs2WUNYUURJZ0dZWVVtbG9QZ2RnSFhzU0hRQWxTV3Jvc0NmUkdBeHF2Vmh2U2tCV3RrU2txWmFzLVdaUU93cjVCQk1Nb1QtZ1E1ZDlrTGN0aGlkTElPVXl4S1NneFlva01YYTNjUnVwdlZnN3lobUY4VkYxSzkweTNUZ0thLVJwRC1ya2tv?oc=5",
+"source": "Aurora News",
+"time_baku": "2026-12-17 09:13",
+"query": "UN Armenia"
+},
+{
 "title": "Azerbaijan raised the issue of ensuring peace in the UN Security Council - Baku.ws",
 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1dJUG5NaHNsX1pfcnZrcFU3aGFIVVNwR0NOSGJVRTlBbXFGRkdaWXZNdGI5NHljQXZBR3JYSTlvdlFWRkhweEEtYnVuRmQzUHdjeW9ETHc1NHJNLVVwVzBKSlpOb1hkc3lxOHVDdXZmbkZMTkpmN0tBWDgtdnVTekp5ZUpOcWZVZlVJandzY1QzUUhVR2FsTzFRNWt3d0lTdVE?oc=5",
 "source": "Baku.ws",
@@ -421,13 +995,6 @@
 "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaTg4aGhOSW9WODhLSXZpOHdqYnlGYkhiV0JuLUp3VWFNX0Qwanp1WksyOFNLVmoxZnV1aEVPdDhRU01fRWpreHU3X2tjWTlad1NRbm9zMFlnZHZSQkpwdHUzZlF6UnBWXzRoQ2tKNkxPTDF0d1dMWHlReXpWa0w0LUZUWDBxbG10MHNfSTRzLUZFQkg3SHdXa0ZhRXV6Ui1mSkF1aDNuYnRKalhhSHI5dkdia3M?oc=5",
 "source": "1News.az",
 "time_baku": "2026-12-17 09:05",
-"query": "UN Azerbaijan"
-},
-{
-"title": "Guterres: Sorrow over UN workers deaths in Syria - Today.Az",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTODFGLVA5QmlMTzhvUWhtSm1IczRyYlBkWUd0Y2kyRGliNWp3V181cGhtdGNSVlE4VGxEOGgwWVBqV0RhRUliUERxNGVRRmFNVy1MclA0Ums?oc=5",
-"source": "Today.Az",
-"time_baku": "2026-12-17 09:00",
 "query": "UN Azerbaijan"
 },
 {
@@ -445,6 +1012,13 @@
 "query": "European Parliament Azerbaijan"
 },
 {
+"title": "TRIPP to unlock unprecedented trade and investment opportunities, US State Department says - Today.Az",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvYmkwakhyZjVnZDJJSFdXaVBzN0tESVdCNTctcXpmbjhpWXNWZWxEZlgwZ2J3S0FlOXkzV09ZX1IydFV0Z0UtNkwyMzNxUm1ZSkY5YmxLb3BaUQ?oc=5",
+"source": "Today.Az",
+"time_baku": "2026-12-17 08:40",
+"query": "UN Azerbaijan"
+},
+{
 "title": "India and EU sign free trade deal, with tariff cuts expected by mid-2027 - IntelliNews",
 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFFSV191RTJDeW1wcnJXOTR6MnVmaUl4QlFBb3BBUmVzaWVYUmZSZU03czFza2VFTkNzX1VMZHVtN2tIOURKTElYTzc1bTc0MlV6N1VxVG91MmJfaUhQdlVKTW5wTXYtNGNwc01jNXFIUnZLQlNYNnRiYTdMUXVIRi16amhIalVmU1VpVGgtZGF2ekxWcDliZDE4T2RRRlByZUE?oc=5",
 "source": "IntelliNews",
@@ -452,10 +1026,38 @@
 "query": "Azerbaijan EU"
 },
 {
+"title": "Díaz-Canel thanks Mexico and Brazil over Cuba remarks at G20 - IntelliNews",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOU41ZkxfRjczbTF4U2xKR2ZEdjdJQUNoWjRUY2V1U1FzbENlanlRMmhrNVZlTVZybkRtN0czSGlObExmZlFNbXV0NXlyTFBkeEVKS0RuWG5PaGRkRk1nMjlhaVFvcW9DM0dCNU5GRUhvNk5ydmpRcFZMbWl3T0dDSGQxbF9rSklHQmJSWDdXOG1rN1k?oc=5",
+"source": "IntelliNews",
+"time_baku": "2026-12-17 08:04",
+"query": "intellinews Azerbaijan Armenia"
+},
+{
+"title": "Newspaper: Armenia’s Pashinyan changes his mind after meeting with Russia’s Putin - NEWS.am",
+"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKQ1BDRHZ6di03bFdRVTY1eEF3cnZ1VDhQTFpzNk9HbWlTUHR0NU1sbDM5bEJXRmRNaXRmakxXVS1lOTJYYWc?oc=5",
+"source": "NEWS.am",
+"time_baku": "2026-12-17 07:54",
+"query": "UN Armenia"
+},
+{
 "title": "Korean Air completes Asiana merger in South Korea - IntelliNews",
 "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYm9iMUlIZlB1dHpINWtkbjNwaGxEQ25rM0xza0pPREliQy1XcXlTbk9vNnl5aWV4ZC1ROHdDRklUOGl0UUlhRlFpcnoxTXduamdsQmF6SzRrOEZYMUtxZGRPUV84d0Z3XzlDS0dISlRMZEdLdjM5cmVTaHlIWXNZOXF0V0g?oc=5",
 "source": "IntelliNews",
 "time_baku": "2026-12-17 07:43",
+"query": "intellinews Azerbaijan Armenia"
+},
+{
+"title": "US charges Chinese businessman over Myanmar scam compound internet - IntelliNews",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3lVSEdaWVJVSDFrdUZvd1ZyT0NxalVYa1dFSUY5R3dEUVB2a1M3MUVCZUhPNGlXaVhKbmZEYXo4bjlQdk4ydWYyR2JTYnozaERJVXZObHFfc0RYOU5kbC03dmJNMHNhM2RqT3pKdGJac0xCS1NTdDRoalYwUGpFNWFaazJEeG5QZkF0dF9mNFhxQWctMmQwVW1aZw?oc=5",
+"source": "IntelliNews",
+"time_baku": "2026-12-17 06:55",
+"query": "intellinews Azerbaijan Armenia"
+},
+{
+"title": "Pakistan extends airspace ban on Indian aircraft to 2027 - IntelliNews",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPejU4MjgtMHltdnlRQmdrcVJDX1lEdkFnMGFVWGNPU0lxR0VlQUVydTFlWS1zVnowWF9xTXJQWGZ2WDdNTlJaY3FnM3VPZXZBN0htc2RqMVluTkZiNEVuSXowLWlwUGVIMGZTOXNSY1hTaGdxNzRhVlFvdnlZY0RJLWltVHVJT19Icmw3UC1n?oc=5",
+"source": "IntelliNews",
+"time_baku": "2026-12-17 06:11",
 "query": "intellinews Azerbaijan Armenia"
 },
 {
@@ -480,18 +1082,25 @@
 "query": "PACE Azerbaijan"
 },
 {
-"title": "European Council approves Pablo Hernández de Cos as ECB president - Trend News Agency",
-"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEVkVtMEdUX0FQdnlyekN3QktrZHFiLXFSZy05VnRtVVdPYnRYTE1uTkpRZVZtSThQUk1FNDRCMGp3WEpJVmZESVFnRGNyeDdL?oc=5",
-"source": "Trend News Agency",
-"time_baku": "2026-12-17 03:36",
-"query": "Azerbaijan EU"
-},
-{
 "title": "EU summit urges member states to restrict visas for Russians - Operativ Məlumat Mərkəzi",
 "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1FncWxIY00xOHRneVcwV3lhNVVkTTdvdDNQUEttVk9mN1E1bmdtUEZ5WTQxakhIRlY5N0dJc2tlQ0ZUNW91VnlGLTRGYW4wQk5xV05KTUEybkRjckNrZmlMZjNHQnZ4ME9pQWpDOVRVeGtKSGwyTjBKbkJJaFNfb1ZObnVwQkFBU0laRm5oNmxOY040dEFEUGlidFI?oc=5",
 "source": "Operativ Məlumat Mərkəzi",
 "time_baku": "2026-12-17 03:36",
 "query": "Azerbaijan EU"
+},
+{
+"title": "European Council approves Pablo Hernández de Cos as ECB president - Trend News Agency",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEVkVtMEdUX0FQdnlyekN3QktrZHFiLXFSZy05VnRtVVdPYnRYTE1uTkpRZVZtSThQUk1FNDRCMGp3WEpJVmZESVFnRGNyeDdL?oc=5",
+"source": "Trend News Agency",
+"time_baku": "2026-12-17 03:36",
+"query": "European Parliament Azerbaijan"
+},
+{
+"title": "'NATO refused Serbia's request to return its troops to Kosovo' - Yeni Safak English",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQblFDTnp6RVhWMUk1XzNhTVNKMzZpOTlSd2V2SDdEbVM3dms0OUlrN2U4RUNySlFrVXF6Yms1cUxsdlg2YkdzS3JOM3FGakR4X1E4YlIweGNKUFFjUnJSdS1CcG5xWGJ4S1lUXzhlRWwtMFlubGd1OVNmVlg0TW5UejRvZ0UwMU5zVFZZVUt5ekdoZlJBUHk2YkRXZy1rVzA4a2c?oc=5",
+"source": "Yeni Safak English",
+"time_baku": "2026-12-17 03:33",
+"query": "NATO Azerbaijan"
 },
 {
 "title": "Azerbaijan plans to supply US gas to Europe through investments in American assets. - Ukraine Business News",
@@ -501,13 +1110,6 @@
 "query": "Azerbaijan EU"
 },
 {
-"title": "EU mission in Lebanon unveils key leadership amid fragile security landscape - The Brussels Times",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdEt5QkFkd3NJMHdtNnQtZDAzSTlNamhmbkdVcjZWWm1WWS1PamRyandaeWJWcERtbTg1Z3pPN2YyTjJaUjNMT2tKSDhmS1FVZWNHX3pYejRObDJyU292b2V1Z2swWnctdkV1blRuNUVjdHpvV244Q3RyYkhMNHJmckQ1R0h3X3NkUGRlQ0NrNTFuc3R5UFZObGtXaEpGRDVUaEdVOC1RLTZIaDJzNXFqbVA2UnFBQnFITW9HdlVPTXY5NTQ?oc=5",
-"source": "The Brussels Times",
-"time_baku": "2026-12-17 03:04",
-"query": "Armenia EU"
-},
-{
 "title": "From the Great Steppe to the United Nations: UN Celebrates World Turkic Language Family Day - GOV.KZ",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Gb2Jidzk2ZTdGWGZqMl8yQTI1NVdyLVVUTE9CenFxNnFEVUZibmM0eXY1MGl6VFpuWEZ1QjJPV213UzJ3S3VLckVNQnRtcWstallqQnZHVTAxTlk3ZjkzZDh5S2s0TXlETjNrSlJNRmdXSlZrZkRoVG1aV3ZMb1U?oc=5",
 "source": "GOV.KZ",
@@ -515,25 +1117,18 @@
 "query": "UN Azerbaijan"
 },
 {
-"title": "EU launches ‘Friends of Credits for Nature and Biodiversity’ at COP17 | Business Mirror - newspaper - Magzter",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNlU5YmtnYnpWM0t6NDZzcWhEcXNQV3o2bWV3aW9idElCYTR3ZS1OOTV4ZmczOW9jS2FhQ0kxVEp5YTU4R0l1ZUlVTVFIdHgwcjl0enFtdGtuTWpsQnhNTXFlWVhfTDFxR3YyLU8wWDd2a19mUmZkUmZvRjJFZFFmTUN1VkNlY2NpUm9qc21zcGhqcDFRSUZfSERCZ3dqa1VMZkthV2tpdlpyVDVMS1dVd0JjaXlXSVVfeHBVT0o1cXRTdzg?oc=5",
-"source": "Magzter",
-"time_baku": "2026-12-17 02:19",
-"query": "Armenia EU"
-},
-{
-"title": "Mexico to chair G20 in 2029 as Sheinbaum balances US-China ties - IntelliNews",
-"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN3BRVU1ZaklGWDJpRl9ud195Z2psdzVOTFQ1VFBXN1M1NXduMmFaS3R4TndoczAwR2RxUl90Y0tUOXd2Zy1tQTU4TVJpc0ljVVRmaTRYZEJ1cWFicGhmVm9OS0YyeDY4SllJZWE2UW9PM21kcUhrYUVub0VyV3NKazFFVlRLamVoZkY3VVE5RVJHc01ZcS1F?oc=5",
-"source": "IntelliNews",
-"time_baku": "2026-12-17 02:13",
-"query": "intellinews Azerbaijan Armenia"
-},
-{
-"title": "UN Faces Prospect of Interim Secretary-General After Deadlock - Bloomberg.com",
+"title": "UN Faces Prospect of Interim Secretary-General After Deadlock - Bloomberg",
 "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaEU2X2hETk1EeEVrSlFYZFhPNlBSMk0tejBpS0U1MkRTZVZIZjhKem4wSThuaWs0eGxTWWNKd3lDWWFnbVpDV01RVElBMW4yUC1qQjUySEZ5M1FUQWZ0dXMwQnlYaGZyY3VkdUs3eUY3Wl9XREdvSzJRTVZBOHhITFhFVk41Sjg5UjNDTXR0WDRxMV9NUFQzUUs3SEpOc0xGNHNCeFRmNjE3WGhJU1BRcE13?oc=5",
-"source": "Bloomberg.com",
+"source": "Bloomberg",
 "time_baku": "2026-12-17 01:57",
 "query": "UNDP Armenia"
+},
+{
+"title": "Who impressed our Power Rankings judges in Azerbaijan? - Formula 1",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWFBwRkU4Wng4TzdTQ2NFSm9Ta0FoSlNBSlY0a3VCZVpFODJGT3NrNG9Xa0FjRjlrMk01TUFDckl3a3dvVnFmMnhWcWVVOHRiMTN5ZE1lLVcwUi10cm8zLWY5SDNSSHRHTFpQdHF3b1p5V2tnUjVyS202UUlNT3J1Nm83a3BNTlEtLWR1NzBQVkhqRFk5eXZLN2tyTzVsNUVWRURoZFp1SUpsb0pUZXdyX2pqbjE1V1RURUJqVTEyR1I2dmtvQTRIRmwwN3QwMlZJZWxB?oc=5",
+"source": "Formula 1",
+"time_baku": "2026-12-17 01:56",
+"query": "PACE Azerbaijan"
 },
 {
 "title": "Argentina’s investment slumps 11% y/y as Indec confirms technical recession - IntelliNews",
@@ -613,6 +1208,20 @@
 "query": "Армения"
 },
 {
+"title": "Azerbaijan plans over 2 GW of green energy projects by 2028 - IntelliNews",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUHVDMXo1a2wwRFFSVVFKdVZUVlBtSHI5akYwem02cFZ4bzlFZHBzTzRBYkl3UHhzTG5OVXZRWG95X093QmNwUEVxQi1oVmVEU3VJQmYydGpRTHF6NWxJVlBVZkNiaXpqcVplZnl6YW10MU9lVGJGRklhU3JaRTRZbFY4ZEZ4cFVRME00enJzRmMwZw?oc=5",
+"source": "IntelliNews",
+"time_baku": "2026-12-16 23:42",
+"query": "Azerbaijan EU"
+},
+{
+"title": "There is no deadlock over Armenia’s possible withdrawal from the EAEU — Overchuk - ArmInfo",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44WWxueXlNYkppcndWMXdPcmRwN21HdWV5NDF2bjZESlh3eGhFamZUMUxxMVZ5VVRwbVV5MFBQdDhHQ0NhYlU2b3JzWUMxazQ0Ymg1N00tQzl5bWdSY0U0Z0N3?oc=5",
+"source": "ArmInfo",
+"time_baku": "2026-12-16 23:42",
+"query": "Армения"
+},
+{
 "title": "Video: What happened in Miami as leaders of six countries signed the TRIPP declaration - JAMnews",
 "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenpKYU9jTDY4OUd2blRRV1pVS1d5STBCbUxRUXhBc1NhU0RQNS1jOU5aWGkxLS1kVHJXZnRXdG8yZ2pxSHdpQkwyNExROE5IU2RTNHh5TTVsbUZKcG4yYW8zYTljOXFJT0lHdnRXVDNXd3hCY0tWSmpNY2FtSUJZMDU1TDJNUjBYUEFVd3cxUU5PbVJoVEl6VDVPVG5zU05mOUdMTVMzY3RFVThGZl8zZw?oc=5",
 "source": "JAMnews",
@@ -634,11 +1243,18 @@
 "query": "Армения"
 },
 {
+"title": "Iran left on the “sidelines” of the route – Another gateway to Europe opens - TodayPress.tv",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeGMxVk5PVU14RmxUUjV6TlMzcy1NY3RXa2J6dDZGYjgzcDljQzA1Y095ZGJjWlh1UVZ6Y1FQV3NjaU1iNWFXRWVSRVU0RHZ3N004STZuYVZ6cE9xVG8xaUFDb01EOXlPT2RldXdBNHdiWlBIVC1HTUhzTk5FYkF5ZGJiSzJBX0M2allPNVlmcnBfbnNVVm1PdUtlVFFjekdQdFhhOQ?oc=5",
+"source": "TodayPress.tv",
+"time_baku": "2026-12-16 23:19",
+"query": "Armenia EU"
+},
+{
 "title": "A group of PACE deputies expressed concern over the arrest of Strong Armenia leader Samvel Karapetyan - ArmInfo",
 "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1YmtIYU1TZWg2VFhzS3VJWkRpTnhuX0tqcXVSZnVSem5meFNZWTNsSUNHVU4wWm5mLUdUUWs4Q0tvQ2g1WjhiV0pUd2kzRGpFNU5yLWVpeTBsLXpPUVh1RjdB?oc=5",
 "source": "ArmInfo",
 "time_baku": "2026-12-16 23:14",
-"query": "PACE Armenia"
+"query": "PACE Azerbaijan"
 },
 {
 "title": "Samvel Karapetyan’s team filed a lawsuit against Pashinyan over statements made on OTA. - ArmInfo",
@@ -667,6 +1283,13 @@
 "source": "Latin Times",
 "time_baku": "2026-12-16 22:38",
 "query": "NATO Azerbaijan"
+},
+{
+"title": "Prime Minister of Armenia Arrived in Moscow - ArmInfo",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YVjhtTTZDeVpXSElPb1lFSWp4RG16V1J0dE1YbXJyMjY5X0MyR1F5Wkx5S1ZMQWtaU1JlaWtEVjRROUVQNXJ4bHFZRkxuMlZvU19kYXc2NWpfUlFuU2JPeGp3?oc=5",
+"source": "ArmInfo",
+"time_baku": "2026-12-16 22:20",
+"query": "UN Armenia"
 },
 {
 "title": "Israeli forces block Syrian rescuers from reaching shelled UN post - Operativ Məlumat Mərkəzi",
@@ -739,6 +1362,13 @@
 "query": "intellinews Azerbaijan Armenia"
 },
 {
+"title": "Israeli army strikes UN post in Syria: Dead and injured reported - TodayPress.tv",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjdOVTZJVlpSYzhlbG5lNUZSdnMtd0N2VHNzM1gtSmUwbVBVX3lKbEpSaFVYN0s4cWJZTFF6NnJSME5TT0dTNE13S1N4R3dqRUlVZF9OR0w0Tzl0cHI5QndIYy1iSFExbjJBcWFQbjhfS3dYT1lpTDFHTExpT1VvNHU1SzNvdmZWbWcwSDlXM0gxaUxNQVF2blZn?oc=5",
+"source": "TodayPress.tv",
+"time_baku": "2026-12-16 20:43",
+"query": "UNDP Armenia"
+},
+{
 "title": "Israel says its artillery shell accidentally hit UN facility in Syria - Armenpress",
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HSUJYVXV5M3ZIUWprZnhTN3hPUXYwUUtKNzNrSlR5UF9xc0NuOGlFYmozTVJDandTU0lmZl9aLWQ1RmlKUm9CNldzeXdId3dFTmfSAVdBVV95cUxONHRrYWQ3Q3hYSGtEQ3NEdVg0S1BNWUxsemVLRG5wNktlWkdxdmZNWlpuQVE3QWtzcGxkVEUzNWxpZmg4b3JJZUFYVFY3T1ZyR0EtLXdac2c?oc=5",
 "source": "Armenpress",
@@ -774,20 +1404,6 @@
 "query": "NATO Azerbaijan"
 },
 {
-"title": "European Council names heads of civilian and military pillars of newly established EU support mission - Naharnet",
-"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcTRnbXQzajF4SlRGa3BSUzRQTzhJdnhiUFgtNk91RUpSVHJwT1JaeTZBMzdJT0ZBM3QzbVBMRXdkcjY0eVdvT3cxaks2OE0yTDJMSTlXQU5MU0FpQ2lpdGFrMndheXVJclhKV19ha3dhNlZINnpzVkhWWEhrV2dKMUpxY3hoaHYzYkhkOVJWaWtZd1hQTnlIdVRlRTZ1LXpmdzBsUUdXZ0dJMU40ZkxjNVlqVVpqMDBzeE01LThOeVZhODdQX0YyaGZGRXIwZVU2Y0hKNUtJSEZUUQ?oc=5",
-"source": "Naharnet",
-"time_baku": "2026-12-16 19:46",
-"query": "EUMA Armenia"
-},
-{
-"title": "Azerbaijan offers Bulgarian firms gateway to regional markets - Report.az",
-"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU2Zfbk9IR1A0SjI3bEMwWUVtR0tLLWpxa1FyN1psQl9Vd1hvRkxlZnFXRl9meGE4WjFoNFRMczQ2Y0tBRjdjaGctZWIzcmNaZHVLUHI1Wm1neGJFMnJUV21ZckIxcHlfNDB4MzlSUHhnVTJfQjRuby1kTVNjaGE1Q0JSNi01S2dGamFJelNQTTZpN3N1Vmc?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-16 19:33",
-"query": "Азербайджан"
-},
-{
 "title": "Brazil’s Lula refuses Trump’s G20 declaration as US rift widens - IntelliNews",
 "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSml2V1J4bER2VWpwQzYwQ0xGSmdKZVZ0TVI2VWhGTjRMWF9weTVsNmhsaVA3YnJyczBxanViN2RkUFFLNFd6c1pqUDcyYm9kRjg3VzdlbXM2NFAtdFd0VE1xT3BHTGx2dURqZnoxMjB6ZTE2NVVJZlZoZm5NT2M1UHR6U3lhS3d6TmZvUTZsTU1mNWVq?oc=5",
 "source": "IntelliNews",
@@ -809,20 +1425,6 @@
 "query": "UN Azerbaijan"
 },
 {
-"title": "Azerbaijan plans Shusha Park in Bulgaria's Veliko Tarnovo in 2027 - Report.az",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXFIYjVtV0tSZ2tKRGRib1NuN3NrdGVGME9WUUNPVVV3NFZoTFVTcVJxbVlHeHNtQ2RHT0xTRTBWSm1iVVVfNVAtQjhmeFo0MEs3ZndKRUtyclhCZHpJWkg0V1U1Q2tTRUROWm5ud2FwUHdWNk9BZjI0NUF2aW4zblJsekdUQko2UHBndXpRdjZ6czNpTWFLMXdKV2gyMGV4MGFXdEN3?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-16 19:14",
-"query": "Азербайджан"
-},
-{
-"title": "Kremlin says it has yet to see Zelenskiy offer to quit as Ukraine war talks move to Belarus border - IntelliNews",
-"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOHdDck52SjZGalJRUzBFX1RhSVhTaE14MUo5aklhT2tGclB2U1BWbDhwZW0xNUV6MGVIQnBPR1VvbGR1ZDFqNVVZTFdxQ3ZJbEFjNGdBYU4tTE9KaFdIclhNYk5Da0lFX3hycjlTRTJjYTJFcm4zdTlnMi1YYUlpY1JEV3JMWlgwQ3lVZVg4VkJfMmNVUU84T25uLWgtNU9rOWw3aTRqR25pcG9ycVEyUDhWRTFXZG1NamJGOFpJeW8yRGFxblE?oc=5",
-"source": "IntelliNews",
-"time_baku": "2026-12-16 19:04",
-"query": "intellinews Azerbaijan Armenia"
-},
-{
 "title": "Erdogan: No policy excluding Türkiye can succeed in Europe - Report.az",
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVGF1eElTTlI1ZTdVR1AwOWVwZVI4akVUc1NjRGJoQ201enV6TTRSWllsck5OZG54VVRKZmV0MDlnU0Q3MjBoazFnQm9aYTh6VmtSUC1MTUpac1QyaU5wNnViSTlMNTN0QTRJNS1TOXIza2lrS1FTNEJNaklQWXEtUmJoR3lzSXBLZlQ3cG13?oc=5",
 "source": "Report.az",
@@ -841,7 +1443,7 @@
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wZGV1SlVvWE02eGNQY1RhX0VPT2RfZ2cyLXFVTEFmNC1uMkJkV3pqaVAwbXBGTENGWTlXR3BLazRzWGtpcm9reElndnBvczRtbmfSAVdBVV95cUxQVXB6LWRRM0dobDYwQ21Gb1Q2UXdrbU91eXg3NGMwbVV2T21Nd21zUTBXZWQ4VWc5SDViRzhKOTFxR2c0elFaRlRENk5zXzZnaFZKVGdDQmM?oc=5",
 "source": "Armenpress",
 "time_baku": "2026-12-16 18:47",
-"query": "OSCE Armenia"
+"query": "Armenia EU"
 },
 {
 "title": "Explainer: Is the Russian Military Set to Leave Armenia? - Transitions Online",
@@ -900,6 +1502,20 @@
 "query": "Armenia EU"
 },
 {
+"title": "Georgia launches seabed survey tender for Black Sea power cable - Report.az",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeEk3MUpCUFF1cVpwMXJKSHV0VG45ME9UNU54a2wyYjN3YVNJSC04ajFlZlVhQXZHaG1fd29HTmhaMS1PTElzWUhiZTBMcWlTV1JDVWl2ck5fUnY5bjRaN0VfNldscjloeVVVTWlYbjlJYzNZbHR0TG5YNFRIVEpoQjQtQkFXd1A0blIwT1V6LVJxalAzRXc?oc=5",
+"source": "Report.az",
+"time_baku": "2026-12-16 18:16",
+"query": "European Parliament Azerbaijan"
+},
+{
+"title": "European Council names heads of civilian and military pillars of newly established EU support mission - Naharnet",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTVdLcnpkd21VR3pDaTNrZWRfUGZXLXJNN0IteGdjZVRjc2JRcTk3Y3R0NFBoVlUtSU5UNFFwYmVrT1o1dVY1WDRvZHo1OFlldEVFQlpXZ2ZaUFVFNlIzNFItZVhhenN0ZXFubmNubXdmR1VxXzJVczNEeUxBY0RRUzhUVGVpU0IxWkNkdWp1U3BoT0tfOU5RcTNEek0yc3pWV0xScE1aSUxILU52VExVM0VoQlZYSmlqMmFhOURHaVRhQW1DWDBjbnNIZ1ZuQjczRTFwbGlaZw?oc=5",
+"source": "Naharnet",
+"time_baku": "2026-12-16 18:10",
+"query": "EUMA Armenia"
+},
+{
 "title": "Newly selected Young European Ambassadors in Armenia explore clean energy tools with CEER - EU NEIGHBOURS east",
 "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMUJjbFQtdWxiX3dWd2gzQzRhNGxFbmxiMl9uSUVySXg5X1NjM2I2RlVqOFZLR1Z5THdLaWRzRU9LQ1JBcVhaNmtIa3VPQ3ZYQlN5WTJRTTRVcE5oQlg5YXRxYS01QU03dXBVOXdVNUllSDlYWE42ZFJISVhQLWVDMmZpbUliczdCN19Xc1JkQXlMU0RyODJJZzBuUUJsUzYwbEtnSF9EczNDNFd6YUY3T3JVMDBNNWNtMW9pRndqblptZGozekFrbmJ0VUxFOHBq?oc=5",
 "source": "EU NEIGHBOURS east",
@@ -912,13 +1528,6 @@
 "source": "Operativ Media",
 "time_baku": "2026-12-16 18:01",
 "query": "NATO Azerbaijan"
-},
-{
-"title": "US expert: TRIPP to open up new markets for Kazakhstan, Uzbekistan via Azerbaijan - Report.az",
-"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSE1mWTY3N2lPMEtXNlNyQzlPczNLMEE1U0dQZkQ2Qi1odTRway11YWVTRWp4MWRWRndfYUdkVTV1dXVudTB6UnhVNFh0ODZjRFhyRVVRdXdDc1FDVWxFdmlHQ05fRlN5VzJVcDdmcEpiSzNCcUthM2tNS0VpQUZJOVBucE1JV1JHVkRKWWxRSEpUQWdsVUZCM0pRVFJhWTRnMTBJck1BZlhoZkd2V0UxWjdRMG8yZw?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-16 17:52",
-"query": "Азербайджан"
 },
 {
 "title": "Armenian PM Goes Viral for Hilarious Tour of Trump’s G20 - Newsweek",
@@ -947,20 +1556,6 @@
 "source": "Armenpress",
 "time_baku": "2026-12-16 17:30",
 "query": "European Parliament Armenia"
-},
-{
-"title": "Azerbaijan's production 99,000 bpd below its OPEC+ quota in November - Report.az",
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObV9ZVElfYkpiOVBJZlhaTW1WRGJMSldLWmc1N2pHY08xUHdqd0tjUTVmOE1EYkU5aTV5bHUwM3pKLVV4Z2lhN2I2dVNwV01mdlNkT0FxNVg1dURzNkNxQmNzNmtyVEJkSjRCS0NWQjB1LUc4TEg5NU9GTHJEaU1Wc3Y3N0w5NnI2ZFJ5ZTQzb1RKMzZ3bm1FRk1nWWhwSnY1?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-16 17:30",
-"query": "Азербайджан"
-},
-{
-"title": "More than 700,000 tourists visiting Azerbaijan are citizens of D-8 countries, official says - Report.az",
-"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTlVZUUZiVGZ3QmVFWUh3NnM2NS1XOFJidG9NZE8xVDRxRHlRbDFOcmROYXM1VTQ2cFJuNWZRbmlUN1ZFdVRXaFIzYlFJWU01N2RfV1M4TktMeU1tZlU0S3Y0N1R3ZzRlTmtsRmxZbHJkRVVCU0tpTTE5RDdnS2FRRFN2MzZVM04ycTc2a21ISzdRZjBfbzBlVEk1bVlOUFZCcXJ4ZXl6UXR2aEd6QjBKRlZ5TTdpeDFEWjBv?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-16 17:27",
-"query": "Азербайджан"
 },
 {
 "title": "UAE investment in Azerbaijan quadruples to $1.06 billion - Today.Az",
@@ -1019,13 +1614,6 @@
 "query": "UN Armenia"
 },
 {
-"title": "Madi Raimov: Azerbaijan working to connect Caucasus, Central Asia into single transport artery - Report.az",
-"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSF9WUmdmeWgyMC1ybHJwdFJ6VVRPUjlnQ2lic0JsQTVrQVc1OGpvX2t1ZzV1QTFDaEh3dmJOcmtEbjdJMVNpSXQ3RkhQWnM4ejRKbWlUMGlkTHBkaVV5X09ySF90eDFITVBsQ1IwdVVQVF95QXR1eXNkeWIwMHJzSnZCMVViYl9WREpMTDFKbGdvQnpnQ1NIdlotUXZxYTFyLTJzT2JsM1MzNzIydkxfM04zVTdGUmVrQzJENA?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-16 16:59",
-"query": "Азербайджан"
-},
-{
 "title": "Opinion: New order is taking shape in South Caucasus. Is Georgia being left behind? - JAMnews",
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb3Bzc18xYzdSRUJMSXowTmg1RDk5cnNGcWZsVGtZd1VxWXhKTXFqQVg2c2o1d19yZVhBaThHRzVTT1FSUGo0WXRsQmJfZnE5VVVScFFWVlZkdzZiRDJ5SlM5Q1VRcWxtZjlJWTZBdDc1bFllelJvdVNjSDE0dFNqb1ZGWXI0Vm9icmtpRXEwZE5TSXBuYkJDOU9nbjZ4TmtLTkRmRw?oc=5",
 "source": "JAMnews",
@@ -1038,13 +1626,6 @@
 "source": "NEWS.am",
 "time_baku": "2026-12-16 16:58",
 "query": "Armenia EU"
-},
-{
-"title": "Азербайджан в январе-ноябре увеличил добычу золота на 5,1% г/г - TradingView",
-"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VUGVJOXdmTnlLa3JITFhJV0dnRDVuVDYzcHp2dFIxb3FUNmtWTDNKWGdseldzbTdvX1VCZEFfWmhXOHM3UlE5MEwwaXN2LUJUWEk2Y1o0eDdnY0Rnc3EzUnJqQWw0SlZWTklwdFJtTl9XcTZhSExkag?oc=5",
-"source": "TradingView",
-"time_baku": "2026-12-16 16:57",
-"query": "Азербайджан"
 },
 {
 "title": "North Korea launches missile towards Sea of Japan - Today.Az",
@@ -1103,30 +1684,9 @@
 "query": "Azerbaijan EU"
 },
 {
-"title": "Azerbaijan's agricultural exports surge 14.2% in first 11 months of 2026 - Today.Az",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNYU1oZm1mdWkwbTdUdDhzUzAxMnhxMlpGdXp4bEVtSWV6cVF3aUl2NWtHVGxUUUpFY19yVUswN3oydnpKZkM0andwaV8xcjRGYjdhZWdPZnRXdw?oc=5",
-"source": "Today.Az",
-"time_baku": "2026-12-16 16:06",
-"query": "UN Azerbaijan"
-},
-{
-"title": "Azerbaijan produces 46.2 billion cubic metres of natural gas in January–November - AzerNews",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14QlhzcHFCZVlEanoteW40c1VCZkx0M2dCaXJiZE5jRi1CekEyVnM4Z0hoTXc3Z0s0WXlFTWs0ekpJU290Uk1zUXBrTDBsWnpLTDlJeHlTUE5yQVk?oc=5",
-"source": "AzerNews",
-"time_baku": "2026-12-16 16:00",
-"query": "UN Azerbaijan"
-},
-{
 "title": "US dollar exchange rate drops, euro also falls in Armenia - NEWS.am",
 "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1hVG9iX3o2bG9aazNOM2NDTXMxcVh0WDk3SjdTeWplUXlYQlVDV2NsNnEteXdZUGt0Y0FReWdPaEhBZmVwd2c?oc=5",
 "source": "NEWS.am",
-"time_baku": "2026-12-16 16:00",
-"query": "UN Armenia"
-},
-{
-"title": "Mel Metal Successfully Deploys Ace Green's Lithium-Ion Battery Processing Technology in Armenia - 巴士的報",
-"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaTBLN1B3Y01qXy1oazBnNU5NLU5DZDBvLWVUNHNuVjlhOTNEb0Vsc05mdEV0S0ZVaUhDd05XQ09RMHRlWEJGWnRhdDVZTWZVbXR6MWZFTU9DNlJ3NkhVOEdsQmJtUUFtSy02ZFhoTWl4cmVHV2RjLWNxYjRDU1preF95Rk5OM214dmJVTFlTY0I3S29vQnI2bm83SXBDbzh6OFluRWhmclVCQTNIbjFfSU0tZ08xQXlFNXRldDN2UnF3RzljNVF1eER2WlplcUlUQk5LcjYtbll6NFRmcS1N?oc=5",
-"source": "巴士的報",
 "time_baku": "2026-12-16 16:00",
 "query": "UN Armenia"
 },
@@ -1145,27 +1705,6 @@
 "query": "Azerbaijan EU"
 },
 {
-"title": "Europe is preparing to send its own astronauts to the Moon - Radar Armenia",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fYXpWUWJlZE5WaUJKc2t6RDJQaFZDS19SZEZRYWd5dkpLc0k4WnJNSC0xYWNxb2RYNHBkSGxSWHVkbEZvQlNPdGtGVTdiZTljZGRUNGJ5NA?oc=5",
-"source": "Radar Armenia",
-"time_baku": "2026-12-16 15:31",
-"query": "Armenia EU"
-},
-{
-"title": "Armenia, US discuss cooperation in law enforcement - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZUkF0MlNfMGRoOWtkUjJweURPSC05VjFmUjhUN3ZTS2VmX01XUzJ6OUpzcTJnOFJUSEZQdDBLWmpKcXpDN0E?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-16 15:29",
-"query": "UN Armenia"
-},
-{
-"title": "Ilham Aliyev congratulates King of Bahrain on National Day - Sia.az",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EeGdFLV9hY3FOSlBfM2RtakVLQjBOLUs1a0t1eHlNbVE5UzkzakNWLXEyNDE3U0tzX0NUX0l4VjNBUERCQXI5akVTWXpYTkN0NTZ3N3NhWQ?oc=5",
-"source": "Sia.az",
-"time_baku": "2026-12-16 15:27",
-"query": "UN Azerbaijan"
-},
-{
 "title": "Armenia and EU Sign Agreement to Strengthen Cooperation on Drug Control - Caspian Post",
 "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFBtT0ZrZ3o2UEItTXloNEMwSWJNOG04OG92NUhqY0NWMm94OHlraFotUlNxZUlhazhNS2tsRzRGTGJxcFlCS1JyUlFLVmNnT0FZeUVacEotYVZhdDMyMG9CWlVoSGVNVGFMQUJhR3JqbllLNUtZZVVyUm0yX19tWDljdS1aZmJpNzFYWDF5eVZfeWl2VVJqc01uaVJVSURZd1Y5b0JB?oc=5",
 "source": "Caspian Post",
@@ -1177,13 +1716,6 @@
 "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQckYxTWpfOFlCVVZFWVRzTDNqV2JwVzVqWmY5bkd1NWMyQ1UwVFV4cUdicWtvaEF5UjQzaG5Zd216ZzZYeC04bExQejAxYnJyaC1YTURoZUc3bUZHd2FDR1E0SE93NmxCczZqUV9ROG1CTmE5T0IyRUdnZ2J6Qld4Znljel9Vb09nVWFUZGxBTVZSWlE4S3lfaHd2S05heElVc0VvUXhpLUVXQnNLR0ZYQ25iMXMyeU0?oc=5",
 "source": "Operativ Media",
 "time_baku": "2026-12-16 15:19",
-"query": "NATO Azerbaijan"
-},
-{
-"title": "Monaco extends contract with Paris Brunner - Operativ Media",
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZW13aTU5MmpUQy1qT2NqODQ2VjI0ZUVYRXF6SmJoSVRucUNTVi1pRUhZaDdTTm01UVI0a2dpZzVCNk9XaFcwYmtSNGhHNEY3VHctT2lHelZqY1JBVDctdTZZWkpMaEIzcUNsRlFWaldmWjBMaXZaSjFIaDFxcTFjRTM1X1ZaMWl2Vmc?oc=5",
-"source": "Operativ Media",
-"time_baku": "2026-12-16 15:15",
 "query": "NATO Azerbaijan"
 },
 {
@@ -1213,601 +1745,6 @@
 "source": "Daryo",
 "time_baku": "2026-12-16 15:00",
 "query": "UN Azerbaijan"
-},
-{
-"title": "Ucom’s sales and service center on Paruyr Sevak Street reopens - Armenpress",
-"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rWUlnMWN3NnZNUmRlSGxuOWZjTkQ1VU1QQi1rVmN0dzQzam9iTGZrMndWaXlBWXdzYzNhWlYtRjRoS0Q0Z3Z0dmNHUnQyNUdpWVHSAVdBVV95cUxNSGRDQ1VKb3hNaEdkWWNKNzg1MmRQLWY1OWRueVZ5ajBDVXk3ejVwWk1ubDNjRmhSU2U5Vl9tTzFRa3Q4dEtwN1hJSFdlNzFwYWZ6V05WY00?oc=5",
-"source": "Armenpress",
-"time_baku": "2026-12-16 14:59",
-"query": "Armenia EU"
-},
-{
-"title": "Ceremony held for preservation-handover of Armenia army’s new battle flag (VIDEO) - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tVnpfRGx2Wm9MSVBOelppVDFtVm9JRzhGWTlsUzJtLU1FZWluTm1fZnlTRkVoMkwydGQ5UkpOSEk4SUhJUVE?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-16 14:55",
-"query": "UN Armenia"
-},
-{
-"title": "Azerbaijan holds regional agricultural development meeting in Masalli - Trend News Agency",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82eUFSS1ZGZ0N3dEhPTTRBNW53ODJUT0g4VlZITlMxaDFzdGpYdmh3MlhqcEZsRndSZWREbTVPZ1NaVFktb2FtUlFrbFpkMldjV2xtOWxjWQ?oc=5",
-"source": "Trend News Agency",
-"time_baku": "2026-12-16 14:52",
-"query": "Азербайджан"
-},
-{
-"title": "President: Combating destructive sectarianism - one of factors in ensuring civil peace in Azerbaijan - Sia.az",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XVjM0Z1JOWHlaLTZZTlFqNEdjWTh1bl9RMjY2OGN0dXhMdjhpNllObWw1TWM5Vm9sREZnazhVeU16UmhDZ0RhelptYV9ObGlWd2MyRzRFNA?oc=5",
-"source": "Sia.az",
-"time_baku": "2026-12-16 14:50",
-"query": "UN Azerbaijan"
-},
-{
-"title": "Representative of Turkmenistan’s Mejlis Attends Regional Women’s Forum in Tashkent - Turkmenportal.com",
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUJvdHdFQm54alJaSkVfY21kb0Z1bjJhbDFxRWZCa2V4QWRvYVFPeGxMNnQ2UTVMaTU3Zk5jbEFuN3JqU043RUk0dVZ6Qzdnai1EbnJPNnp5SHlyUV9RRnlkdEhXdXRmZ3FWMFRKd0NJVGIyNl9VRkZtQ3BoZmRQbnYxT25zeTlLclpPUml2ajdGbHpKMWtzZFR3VWpIamxjbXItdkNpMmFJbDNfMzdwTXUyaE9WVmRyemRzZmxn?oc=5",
-"source": "Turkmenportal.com",
-"time_baku": "2026-12-16 14:50",
-"query": "UN Azerbaijan"
-},
-{
-"title": "Russia’s fossil fuel export volumes hit wartime low as EU rushes for LNG before ban – CREA - IntelliNews",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWjVOVmVaN053dFJSZjdCUlMyc3pZNlc2N3IwUjZHWEpoenNkdmJyUWpTa09WSGN3TWpPbHM2ZS1UeE95cV8yRVhsY21TeGJWZC1hVTJMT19Kd0NBa0lKczJLVTZpQVlYdndTcU9leHlGUE9sZi1KRGtqa3lFRzhwZ1cxTnFrVGpRRG9Za3AtYlFvY0dnWWV0WkItazRabGs3bFh2VkM2UVBoUHBnXzd2dnRnS1FrTDg?oc=5",
-"source": "IntelliNews",
-"time_baku": "2026-12-16 14:48",
-"query": "Azerbaijan EU"
-},
-{
-"title": "EU spending on Russian gas rises 16% in 10 months - Operativ Məlumat Mərkəzi",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcmk0a0k1TjNGN2tYS0tzWE5lR3VyOUFpVHlGbkczb2plalRMenhaNjNVUjBzZXE2NnJJVjI2dGJycEpIUWNGcGxBRU9TeFpqSVZ2SU5xR0NSZ054SVRKVFAyNjVKMDdfSi02LUk1Qnltd1g5N1Izdnh2Z2hlT0NJTS1tSDcydWtYSTRwNw?oc=5",
-"source": "Operativ Məlumat Mərkəzi",
-"time_baku": "2026-12-16 14:41",
-"query": "Azerbaijan EU"
-},
-{
-"title": "Vahagn Khachaturyan recalled ambassadors from a number of countries - ArmInfo",
-"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81cXJhYjFGT3FpZWN2SkNDM0t3UzBlLXBwY0tIVHh4d29xYXBFbjlZa01iT3FuVGVaYzVCbjJpMmppdnczZG5HRURYSlhIV0JLQXhoMjdINnhCZnV4Mm5VSG1R?oc=5",
-"source": "ArmInfo",
-"time_baku": "2026-12-16 14:36",
-"query": "Армения"
-},
-{
-"title": "Around 14,000 tons of plastic waste are generated in Armenia annually - ArmInfo",
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11ZFBqQWhyZXhyZU54STRwMTZ2Mlp3aGxhMWxnTHF5cVJMQlFiOEVTb2w5RUdtYlQyWXpHYlFoRlY2ZUFyaTEtZzVBWkhFNlhkWFdqd2t2Ykp4blZMMnZRbg?oc=5",
-"source": "ArmInfo",
-"time_baku": "2026-12-16 14:15",
-"query": "UN Armenia"
-},
-{
-"title": "International media continue covering Armenia PM’s social media activeness during G20 summit - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB1TS1BY0JsQVFOdzEwamNJZllNdHBtSERENHo0RFFlTUJBTExXYTBMSDJXSjBPLTl6Z3ptWE5ydGQ3dzk5LUE?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-16 14:13",
-"query": "UN Armenia"
-},
-{
-"title": "Europe heads for record LNG imports in December as Russian cargoes rush in before EU ban - IntelliNews",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN2pMMVJoeU0wR3R1NExUSUZZeG9rc2hvSTlpOGpXbEJLZzNtem1sQnJIN0xWU2tjX2Q0Y0c3S0NYcXJSRmNqeE9Vc2tyQVNUTGhxdjZaLVZQS2tURjRRRFBoR0E1Nm56YUphN2lhVUxubG9YNXg4WUkwVmJ3UFNWT3VpbGVfNmxIYjVxVmp1cnMyR0RET0hGOUxyNE1Rank1OVlTSi1MSkhjWV9wZGNWTHFSbC13ZTdL?oc=5",
-"source": "IntelliNews",
-"time_baku": "2026-12-16 14:07",
-"query": "Azerbaijan EU"
-},
-{
-"title": "Rights group calls for Armenia to amend phone registration bill over data privacy concerns - Jurist.org",
-"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSGtxYkNHQl9ySlF1WkNIWE9BZGgtMXktYTlWbmRyMDB1b3ItRU1aWWs3c1pPUHp2b2ZnWVVRS1lFUWlITU5fTVEyMVd5bjdqajQzekZibVlkamN1TUNFTU5fdHpGVEI3T1FDRzQ1bG03OUVJT2FVZjhmYzAxYVV0eGVKcEdnOFRrbG1Xem9qS0hxTWxkc3pmN3dqNWpkaW5FdkZXbzc5ZE9CdlJUQmVRc1dfMkZMWUtfaGt5TElQd2I5aXRzMUl5TDZoOGpQOThpek54Mmpn?oc=5",
-"source": "Jurist.org",
-"time_baku": "2026-12-16 14:06",
-"query": "ECHR Armenia"
-},
-{
-"title": "Leclerc hails ‘amazing’ Baku pole as he extends run - Formula 1",
-"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ251dnV0dTJFRUt3ODV2TmEtaFpJSk5rVF80UlB6YUJIdlFxSEN6SFg4VVJnQVZFRm5IVjVHTGtpVWc3VVpUd2pXdUdLck55ZGhFNkNIN1JYZ2hTQUE2eTRieXFRd2lydFlGSk9qbkxZVUdMb3Ftbm5YQ0xiemQwaWpRZDVyT0x2VXdyeHlFTzJQOVBtWjRZdk02QkpObmtsZ1VaSjlNVGVyeVhmUElDclk4UGZrQmo5LThsZ1pITWV1cXExLUNhRlVjdWlrVWg1MWRhUE9PXzVnQjVrQ1E?oc=5",
-"source": "Formula 1",
-"time_baku": "2026-12-16 14:03",
-"query": "PACE Azerbaijan"
-},
-{
-"title": "Armenia to chair UNECE industrial accidents convention for first time - Armenpress",
-"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UREc0MTh0OFFmMTJxSk5OSEJrUHJPRXlsRFQyTjFtX3ZGbmZmZXU3M29VREt1YjFFSmJLTlN6cDJPNVpNTFZRbWlLdlpEWVV3a1HSAVdBVV95cUxPNnBjZ2t3cWlaYU11T3VVeEtNRHdEeTdIWVkzSGs0UHUwc01NLTEtRTVjWkpLbEhRYlBtNi1KT2ZiSXVvWVFuYWlLT3lrZFpzVTRKLWxjTjg?oc=5",
-"source": "Armenpress",
-"time_baku": "2026-12-16 14:01",
-"query": "Armenia EU"
-},
-{
-"title": "Football slogan named Word of the Year in Norway - Operativ Media",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbzVHZzhodVhKZU1WRmV5cWxxNGUyOVozX19IYjViaXFjdG1iRUI2ekR2cnpjVkVrU3lVNF9oMnpOeVhqaXJxRl85X3FKWDhEMGZhV3pHZ3lja1RIeFNsMEkzY3M4a3ItM2NBOTBHTi1PMEpUdnRWUi12cElVenBMd252am9YRm1KZ0dhUDl6bS02Zw?oc=5",
-"source": "Operativ Media",
-"time_baku": "2026-12-16 14:00",
-"query": "NATO Azerbaijan"
-},
-{
-"title": "Unlock even greater economic potential: US embassies in Armenia, Azerbaijan make posts on TRIPP project expansion - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1GYmtxZUJSaXVGd2tydnNsb0FZM2J5TWlHSkRnNjl2RTdQWnVYTDZBT0dONVB3UENNS2ZGVDdqeF9VZkdzMkE?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-16 13:58",
-"query": "UN Armenia"
-},
-{
-"title": "UN official highlights economic benefits of Azerbaijan's energy transition - AzerNews",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YUkNNRGo1UzFYNEg2a1BOQVJZTERYMWRrT1lPcXY0R0xwZnVabFlZajVQQjhEUDF2cmV2eE8tSUpnN3pUZDFpOXlOY3EwZS1UWWZySHlwcw?oc=5",
-"source": "AzerNews",
-"time_baku": "2026-12-16 13:56",
-"query": "UN Azerbaijan"
-},
-{
-"title": "Expert hails TRIPP Accords Declaration, says it could turn Armenia into international transit hub - Armenpress",
-"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wRTRiZ2VNajcyM1NyZjJsMmQ3NVpBR0JKLVlrVUFNR0VXazdDTDhJTVZ3LUVJSmZlWnAtbnBFNHN0b1dsWXBwT0JJamtiUGxOQkHSAVdBVV95cUxOMHZoUzJVN2trUEwyRm9NMVRrTDZLclNkU3FiSzNjTnFHSlh1NzVMOEdoYXRjZXZuWnVhdVVlMTZlSVpSYVBGdmpUazRBX1ZUN0xEa1Z0am8?oc=5",
-"source": "Armenpress",
-"time_baku": "2026-12-16 13:54",
-"query": "Armenia EU"
-},
-{
-"title": "European Court holds Russia responsible in cases concerning 2008 war and occupation of Georgian territories - JAMnews",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTDVPNTJPNVNtLWQxYXdqOGJKRnY0Vmc5MjR5LUVic0dSQnFIQ2pzVTcybTJHM3MwVkVWakp4djZvMEpmcWdOWnFIdFFvbTBDTmlzdGU3a0Q1cU9TVFlVcF9mX1N5THZjanBsaWZhZFcxX1RQWFE5YXJxZnFLemlFMWJwNFk0RlhrZGhSV1JYRFBaMm5PRHdLdjlwSXNvcnNNeVhtZzBNWlFrbS1fTTdxekFfeFNucWtzYXdzRkN4aEJGSVM1enVJUw?oc=5",
-"source": "JAMnews",
-"time_baku": "2026-12-16 13:47",
-"query": "ECHR Azerbaijan"
-},
-{
-"title": "Juventus considering candidates for head coach role - Operativ Media",
-"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVVaeDg0bVZncFVWcXNaODhQV3VzNEx6dTRDQ0hQYnFUSmtXSjR2NDdfSkpsNG8zUWtYczBLRS15elZTQktON3JvRnIyZUV3bEk3NTlrMHFFNjluaEUxUmFVTUM5Zmg3VTAtTzlJYUI3NVBxUmxELXBrazJNdlFCVVBhWHdvSExyMFpvUGtjWXkzamdhekE?oc=5",
-"source": "Operativ Media",
-"time_baku": "2026-12-16 13:45",
-"query": "NATO Azerbaijan"
-},
-{
-"title": "Legislative reforms create fertile ground for Azerbaijan to attract larger investments in solar, wind energy projects - Report.az",
-"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTXBabnZuTHZZa3V5aW1qREV1WHMxUmNIVzkwWWloMWpZR0Zoa1JPRlYzM3FySjctQzBZRzdZeTdlRHlwRzQyaHN3VjdVcE4wWmstUHJHMzVRMnZSR3VDRWpLVjI5THozbVJUSVR3ZXdBSnM4UFdwSXdzYmJCREMxSGtVSjVCeWxCQjBsa3ZYcmxUUU95QmpHeVliQm9fYzdUdFFpUTFNQU1iNTA2SjlxZkFONV9KME1ydWxZRWlnQkRtaVFOOW44VF9ScmRhMFpmWG45XzVFYlJ2Q0Vy?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-16 13:36",
-"query": "UN Azerbaijan"
-},
-{
-"title": "ENA reports major increase in applications for new connections - Armenpress",
-"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tMDZwT2l3WGFuRDRjaGlvaEJtcVJiOG52TDVKckF0OFBNeU1GZDdjTUhtVDE5WUluUmdiRThmaEgxdXowUzZQSXo4cGdtVHQ0MkHSAVdBVV95cUxQZ1BDZmtLVlFMVjItZkZmQkpVM1NmLWs2MHhabjAyZ1FSakJkaldERk9IMUxGMzhfVnlZM1VybTZ6Qld6TVVucmp1Y3dMb0RBRklHMmxCdjQ?oc=5",
-"source": "Armenpress",
-"time_baku": "2026-12-16 13:31",
-"query": "Armenia EU"
-},
-{
-"title": "Azerbaijan could achieve 30% renewable energy target by 2027 - AzerNews",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0Rk1OOG5yYVpaRWVFcmNybnRaQV9zZ3NqN2libXl0YXlOdFIxc0NPUVQ2QUpkWFdIZGFCZ2VCSkVWR01TZjZaSW9oOC0wWXpRbnk0bzBxQQ?oc=5",
-"source": "AzerNews",
-"time_baku": "2026-12-16 13:27",
-"query": "PACE Azerbaijan"
-},
-{
-"title": "Azerbaijan could achieve 30% renewable energy target by 2027 - Today.Az",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UbG9Wa0l2U2JNMkdLVUpLMUJENkFPSGtLQ3V1RHd6bjlVMVkzZ3J0V3ZqY1FuZm9zMDZZT0pCVGdfNWFGYWRUNGZOR3h3ZFZOaTZNZE5RV29BQQ?oc=5",
-"source": "Today.Az",
-"time_baku": "2026-12-16 13:27",
-"query": "UN Azerbaijan"
-},
-{
-"title": "Azerbaijan discusses green energy corridors with Central Asia, Europe - Trend News Agency",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95QTBxRHNOS1NtazNEaXFRS25TbHY0eDNhay15bGMxVVZpa016Nl8zQ0RrbDRGSDQycFR2TWliLXhyUlI5aVVkSm85QldwcVVTYzdoTVA0aw?oc=5",
-"source": "Trend News Agency",
-"time_baku": "2026-12-16 13:23",
-"query": "Azerbaijan EU"
-},
-{
-"title": "Ilham Aliyev the fourth President of the Republic of Azerbaijan - Report.az",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsckRuQUlOLU0tNGdlZXpHOEZYYTVVdXExNk9nSGxOc1F3SzFObFgyUlhWbDg1Qi1POGxHYzFwOFFFLXUtakFaY0RJdkkxbVA5MlBhLXJMRkZxZU1fUmpF?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-16 13:22",
-"query": "PACE Azerbaijan"
-},
-{
-"title": "Ilham Aliyev the fourth President of the Republic of Azerbaijan - Report.az",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjT0xsZkxQU2E3ZjVJWE1FOFFIOFdMUERYTlREU2otZXQ0V2lGQzBKdHFhQnRaLWNvM2VlV3JSSzVmU3YzanVMeWFmT0ZXZVBRQU9qTnZTenVZUS1BNWtz?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-16 13:22",
-"query": "NATO Azerbaijan"
-},
-{
-"title": "Ministry of Internal Affairs and EU Agency Establish Direct Ties in Combating Drugs - Azat TV",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd1M3Sm9tdE05N2NENkNIbzVOYm5sdm00clVPWTJZSjZ4Y3JSWUFndzdpaUtXQzhvUTZKZTg5YjNZS2owRnJhUE9FcnNSeUR2R1VYdVF5OE43bU9zSzhUblZSTy1vR0J0ektZYkY0YVlLZ2hVRGgzb00xUmxOakJTVzBoTmxxWW1JLXFIOEZqblE4M1ZfazRDVEFDc3YyT3VnY1NKN095S1lOT0szLTZvQQ?oc=5",
-"source": "Azat TV",
-"time_baku": "2026-12-16 13:15",
-"query": "Armenia EU"
-},
-{
-"title": "Erdogan: TRIPP project largely in line with Turkey's long-standing vision - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5WdWltMXFYeUwxNFI3OU1taWVnOGVqZFpydzBCQWo0VURSTXBpckwtX2xWSGh6ci1kN09GclQ5UVRZOXV5TEE?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-16 13:14",
-"query": "UN Armenia"
-},
-{
-"title": "Ilham Aliyev signs obituary for Murad Adigozalzade - Operativ Media",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUUVVZXBwZ0tBMjBNM3Nsd2F1Mi1Qc0N4cUNWSzJuNzNpdEJodWJsTjJlQTVsRlo3TVB5WVU1ZUVzOGlLMlJOWmlaaUlSalN0T2dTbWU0Z2lfYW5GNExzU3pKUVJhTzJScHFmNkEyRmpiOXRMRWhIVnNvUWJvN043REJVZDVUcHUyWFR3Z2gybkNTcGxH?oc=5",
-"source": "Operativ Media",
-"time_baku": "2026-12-16 13:13",
-"query": "NATO Azerbaijan"
-},
-{
-"title": "Armenia proposes doubling salaries of prime minister and president in 2027 - AzerNews",
-"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55QmxWQjljLXluUTlOOGpMTWdOb3k3SF9ubk5NY1g3VGd6M0hPTFJ2OXRwR3RtUzVMVUZ5UlRXZWJkUHJLcDBzd1RzRUt3ZDJKWGU3UQ?oc=5",
-"source": "AzerNews",
-"time_baku": "2026-12-16 13:13",
-"query": "UN Armenia"
-},
-{
-"title": "Azerbaijan delivers 1,254 letters to prisoners of Armenian origin (PHOTO) - Trend News Agency",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80eGppa2NpQVE3WlA4eFF3NnBCNGpsVmk1YlZSRUZubTRJeVI1d1AxYVVUZlNEX19OTXhwY1dNZ0lKbmE0Z25BX1dhYk43dURsc2tYVVR5OA?oc=5",
-"source": "Trend News Agency",
-"time_baku": "2026-12-16 13:10",
-"query": "UN Azerbaijan"
-},
-{
-"title": "Sainz revels in magical Baku podium for Williams - Formula 1",
-"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTG9pYzFTWXQzNlR3WlJPTV9oM3Y2TDJoWUxFY01KUTVaVkV1T0hBVlhkOXVaNmFyZVY4b0p0cjBzRmdMYjRrdnVZVnZMY0RMN2Y2UHlwMUh0WnE0ZWtsa0VBcU5qU0djZFBsdi03bzJBdk5sT3ZSc2R2OWI3NFZFWE83dG8zZGVHd0Q1amNnQ0xCWWVTZER3RUxQeDBpZ29fQ1dBYVRKREFEYjNjaGpOZ3pGdEJCRDdXY1RBa0lOYWI3VmZMejB1c2dvSTR6aWtJZDlxbWl4c2wyYkU?oc=5",
-"source": "Formula 1",
-"time_baku": "2026-12-16 13:07",
-"query": "PACE Azerbaijan"
-},
-{
-"title": "US embassies in Armenia and Azerbaijan post statements on TRIPP - ABC media",
-"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00MHZMdXEyaEQ3TEtKMUlBWThnQXd0Ni1VYXFHWEdwRGFWS0tMbnU1SW1jMXkxOTJBTUdjejN1ZUVTdzl0YnZ2NE9MRQ?oc=5",
-"source": "ABC media",
-"time_baku": "2026-12-16 13:04",
-"query": "UN Azerbaijan"
-},
-{
-"title": "Armenia, EU Drugs Agency sign working arrangement on cooperation - Armenpress",
-"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaUFZYmE3dWhsVlFVTGxFdU1yZ3AyaEowR3c1REZmTEEzNmNqb3JwR1F4NzNtaTVlZllMTk9LUVpfd05Bc09hSWU2bDBWa24wQUHSAVdBVV95cUxOWVAzd0hwRUtzNzM4Y2NUVmduY19RZFNkemNaUzA5OEhRR28zVDMtcU5OSkl3bGstNElQbDlYZFBRSTBMYkxTVklCSkpvU2VwOE9IQUw5TkE?oc=5",
-"source": "Armenpress",
-"time_baku": "2026-12-16 13:03",
-"query": "Armenia EU"
-},
-{
-"title": "Journalist jailings rise to 341 in 2026 - Committee to Protect Journalists",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzbzhMM0JYWGhTaXIyVmhJaXR3NmJPWmNOdEJlcU9vamR2cXBfNWt1UXVZa3p5cFpuSW15YkVLT00tV2U4ckgyYXBqU0lwOXd3TXhUak9kOXJOR054NW5uZ3Fsb2V5ZUZaOGZHVElER21Ld3JuaGJudE1aRGs?oc=5",
-"source": "Committee to Protect Journalists",
-"time_baku": "2026-12-16 13:00",
-"query": "UN Azerbaijan"
-},
-{
-"title": "Poland’s budget deficit reaches 77% of 2026 limit after November, behind last year’s pace - IntelliNews",
-"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVS1CYWtJRTZCOG1rWFBOWjVDTWFPMkxwVlVQdmNVY3ByMU9BRWxsNWl0aWpLNjF1ajJvRU9jdnM2R1EtTjZtdVJyR2JLTHc5Uzd2NVV3Z1pTZm9jZjVzcm9qSnJTbk12dVk2U1FkTVlZaTduc3pSb1JWbEJvYk1USjVTVUh2TzEydUJYeDQxQWFKakJDNk44TWkydTFTcGtnTUkzSUlDQWNGVkpxVFdyWG5RY1E?oc=5",
-"source": "IntelliNews",
-"time_baku": "2026-12-16 12:59",
-"query": "PACE Azerbaijan"
-},
-{
-"title": "EU Praises Armenia’s Visa-Free Progress as Yerevan Targets 2027 for First Phase - SchengenVisaInfo",
-"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaHdqVVlja0RObW9ER1ZYV2RESGVmUldudDg1UlFiUHZJU1F5b19RTEdKUnJsMlI3aElxX19LZDRZdDhXTGVhUFRYNVhKTk42WHhRaF8yUGdPdWJSVmRTLTYxbXA0Yzd2eWN6MGtJQlR3aV81Yk9oTTA4TWNXQ0V5aVZkTkJmZDlKZzJEeTZtQjYwWC00dmFiUGFibVphVm4wbFB6T2J6Sk9IYl9GcndyVTJQOA?oc=5",
-"source": "SchengenVisaInfo",
-"time_baku": "2026-12-16 12:57",
-"query": "Armenia EU"
-},
-{
-"title": "Newspaper: New appointments expected at upcoming Armenia government session - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1LWmxHRGhqYUp4aVJkc1BuRzBFdGxqX3hpOUswQndFSnB4SHFmcm95RXhWNGZHUEtYZHdwQU5qdmFZUTBqTnc?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-16 12:50",
-"query": "UN Armenia"
-},
-{
-"title": "The 25th meeting of the intergovernmental commission on economic cooperation between Armenia and Russia took place in Moscow - Tert.am",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DR1Z1UkdkNDJrVUl4N1JOYTFPbWEyaDhmMFRTamIyQnF0X2RLZDBBSFhDbG1rYktaUURwd3d5VkYwR01NWERLYldFTTdzdUtuQ3hxcjdaRG9YNTdhMTNRQTRUSTVxcWdGZzZZ?oc=5",
-"source": "Tert.am",
-"time_baku": "2026-12-16 12:48",
-"query": "Armenia EU"
-},
-{
-"title": "Byblos Bank Armenia Cup 2026 will bring together young chess players in Yerevan - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE94RldWWVpxdWJVRVVTQzd6eVF6QjlUeXZnbDVZZ2pFcDVBUWpNQ0ZIaE05V1BtWkwzRzNBbWJCYXNWLTlUZ0E?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-16 12:47",
-"query": "UN Armenia"
-},
-{
-"title": "Armenia’s migration policy priorities have been presented - Radar Armenia",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxNjNMa0xDUUZDbUNQSGpYdUxHWnhpSGhKMUJpNU95U2p2amY0YjVnSTRrb2NnR3RLZktOaHV5RUlsaEhIZ0dhaXMzYzJMQ2JRMWJ0TFNR?oc=5",
-"source": "Radar Armenia",
-"time_baku": "2026-12-16 12:46",
-"query": "Armenia EU"
-},
-{
-"title": "Gasly lost for words after contact with Colapinto and double DNF for Alpine - Formula 1",
-"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQkpyZGRFRnNGSFVteGIxUEZlVEo3N2JTVlNlNWFtRFp6bkJ6QTNKSm5tU29Wc2JtSFZUSUEzNTU1NXJMVVFicHVCX0RlN0JoMEk4N2wwZndVblhueklMdXp3QlNkSFM1QkZXTWtrbDNCNWs0X0w3Y3owM3ByYU1tX3daa29iODVtenIwc2tkdVNES0JBNkQwdy01V243ZTMwQTUzcUJmVXhTT2FrYmNDNEtWMFpDSGdGNjJhQ0NvanFCeWJyMDQyQVRWZjQ?oc=5",
-"source": "Formula 1",
-"time_baku": "2026-12-16 12:40",
-"query": "UN Azerbaijan"
-},
-{
-"title": "UN to support Azerbaijan in fulfilling its climate commitments - Report.az",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3M1cDRUMzZFRmE5VkVYSXFJRlNOZVdLcnNwZm1VZmktTlVpN3UwQUxoUk15WG5sRWlHMTlsSkRLdkdFYUdMRF9qbUhKV2JBRUpQaC04UFVTQXpEX2luck9ZVnRiZDBpYndXa3JCdC1HY1dTQVRFWmRZQUk2aUotcTU5YmlDbnA3ZDZDc1gzSHEyYTB3?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-16 12:39",
-"query": "UN Azerbaijan"
-},
-{
-"title": "Neftchi and Ganja to play away matches in FIBA Europe Cup today - Today.Az",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZmtfMGNKR2ZPWGtpaUR6MWhycXpqZi1yMXVpLW5GaFRNYk9LLWtraEFwT0VsNUlyV3Q1WXFQbjFmY2kzbFdOVEt3eHRkSHFBaGJPbnRXYw?oc=5",
-"source": "Today.Az",
-"time_baku": "2026-12-16 12:38",
-"query": "Azerbaijan EU"
-},
-{
-"title": "Trump Reveals How Zelensky Offended Putin - Aurora News",
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa2xFSE8wY3dvN1dJcExNUDZqRklDUGkwWThKTlhwTVhSTVJmUTVkMG8yUERiNk1rUF9LaTRxY2tUV0N3WDRlV3RkcHBlR19GZ0JOcnh1M29nWDhPSWpKWlVxU01zdXZHQnRjTnRsUjFKYUpUQWVMalFIM3RmTS0wcUkwZV9CbWxwSmc?oc=5",
-"source": "Aurora News",
-"time_baku": "2026-12-16 12:36",
-"query": "NATO Armenia"
-},
-{
-"title": "Yerevan school principal and 12 other staff members arrested - Aysor.am",
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6aFB1Zm0xT0dDeVVqeXdOc09MVlFsV0Y5SGJON2ExVjFuQUR2WDhSc1dLSDJJMXVDaU1EVjNNWDdNdUlwRDA2X2V4T2NZaW1qZGVQUUdEaWxDY0RmWkVqTV8zYzlLVDQ?oc=5",
-"source": "Aysor.am",
-"time_baku": "2026-12-16 12:26",
-"query": "Armenia EU"
-},
-{
-"title": "Major Fire in Tunnel Leaves One Dead in Armenia's Yerevan - Caspian Post",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcE4tbWxkVkNBRWc1NlZXSDdjeGR4dm0wb3h4Vy1tdDJCTUd6OEVTOE5pTWRWaEZQYjE0RDNJTmFUY3NGcXZsb2h6aWNEVmJlZ0IzNVlWSndiMDkxQ2pXeEpQeW9sdm1ScEZDQnBEUWxpdmJweTJkWVVJbXkwRTZzS2EyelhPdlhmQV9zWmhKMnNpWlk?oc=5",
-"source": "Caspian Post",
-"time_baku": "2026-12-16 12:25",
-"query": "UN Armenia"
-},
-{
-"title": "JPMorgan lowers S&P 500 year-end 2027 target amid AI investment risks - Today.Az",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uV0MyVThWWFp2SW5TQlBtNGlrc2VxaGtBMVhNTmgtMVlqalRtTVROclI1SVNLZkhKUG1CR3BSR0NVSTVIUmJLV1lrSE9vWHlvLTlmUzdETlZ3UQ?oc=5",
-"source": "Today.Az",
-"time_baku": "2026-12-16 12:24",
-"query": "UN Azerbaijan"
-},
-{
-"title": "Savannah Energy awarded $187.3mn net in Chad-Cameroon oil arbitration - IntelliNews",
-"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVBNLTc0ZFFtWEhlOUNzYnRycGlpdmQyQ3dWNG44NVR6U2M4cVNSM29ZcldzMzl3eTE2dWlNTWVhc0FLTGRCODhjQ1VYdDBCLTdoX1NLeFVkZjNWa2E5QV9TeFBZTy1Gcm10anBDQnZ4VTlUdldmN1N1RDc0UmM5a2F4bUNjRGEtbU5tQzE2bUJhOTZldk90UzF4NW1idw?oc=5",
-"source": "IntelliNews",
-"time_baku": "2026-12-16 12:20",
-"query": "intellinews Azerbaijan Armenia"
-},
-{
-"title": "UN Resident Coordinator commends Azerbaijan's efforts in clean energy sector - Apa.az",
-"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNVVJTkc0aDNnMW5iNDJmaTZkUjBMd0JUNDcyUFoxY0lsVzY5SUtnUmhwUnNSN1JiWVltSnhoamQzdHNhQkdDUXFST05FdEFkbzRBbjFxYV9TaGdDcnhjS2x1ekN6SF92cTdRMWZSWUlMeFN3NmNDUzhmOTNUcXlLWjYzbVJNYzJ6SlhvMjhEZGRaOWc0eGFWaEtsNUQ2Y0Nqa2p5aHUwWGQyRWZoNy1Ia0lVTGU1YWxKcWRjeQ?oc=5",
-"source": "Apa.az",
-"time_baku": "2026-12-16 12:14",
-"query": "UN Azerbaijan"
-},
-{
-"title": "Azerbaijan records 20.7% growth in non-state investment in non-oil sector - Today.Az",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGT3pnYTF0a3VxdVRvcHJxZDZsVHpubDRZbkI0ZjJnVFBCdGl6eWdDd0xJNVFVWmRTWGtrOXc1X1BfQXFGMmpaSlNwZkFxM3RZa0lIUnh1SEJJUQ?oc=5",
-"source": "Today.Az",
-"time_baku": "2026-12-16 12:11",
-"query": "UN Azerbaijan"
-},
-{
-"title": "Türkiye to keep backing Azerbaijan-Armenia peace efforts, Erdogan says | America News - Yeni Safak English",
-"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSEx0M0RzNkU2aC1HcUhyS0pnY3hja1YzMkRWNV9Ed1B1clVzVEhvZExnYUFYS1JWWVVUMzBYbHg1TVFpRnh3cWx4bXBxOU9zMGJKdXRad0Z1RHdPSmF5OW91MXU2aks0X19tMURvamhuVFdUZlZ2NUczTGJjNmdZOEUtVnY1bXQxRzc3emlSMWVsd0tVM0hnWGJRV0NhTGNpdUdNbmQ3dTdqT1h0?oc=5",
-"source": "Yeni Safak English",
-"time_baku": "2026-12-16 12:09",
-"query": "NATO Armenia"
-},
-{
-"title": "Azerbaijan establishes itself as reliable partner promoting intercultural and interreligious dialogue - Report.az",
-"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSHo4OTk1UzA5dnBjWEwwVEUzTWFSWllxY0RfVW1VZlNhZklQZlVhY3F4WmxLRGd6VzFfbjM1MDRzOURmSHNzQ1VMSDF3SElaUFpWTnYzaUYxcFIxaDhCZHpLSFQ1ZWFSMHU2X0VvdFBQdzdlYjRySmVSOHpCaTFhdkVkeU9IXzJqT1JHdUQ1TTJfQ2ZZS3N2YXB0cFRoTzZsNlBFeFVlT2kxTTlyVGhTdFBKOW1ZeTVmNzl4OUc4clQwTVNyWERFdTdpWQ?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-16 12:09",
-"query": "Азербайджан"
-},
-{
-"title": "Nagorno-Karabakh’s Political Leaders Are Protected Civilians: French Jurist - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UbmZqMkN6ei1TWkhGcGZwNXE5Nm5jS1U0WmZTZnRvRkItYVhxdFBDUTJ2b25fa09FaTZ2ckI4aTdNUWc2RUE?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-16 11:41",
-"query": "UN Armenia"
-},
-{
-"title": "Armenian diplomat Movses Abelian considered for interim UN Secretary-General role if UN fails to elect successor – Bloomberg - Public Radio of Armenia",
-"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUkFHemRSaDJTMDlob3dMV0VNSjhBZTZHdXE2blZ6VExBOWZXX3I1TDBhT1cyeTNLN0VSMENsWUlJNlFLYjBkVUV1TTRfVGpaQXBqR3BhLWN0RWNwZDNEeDhyOUJnYzdaLUFfTFBXR29zOExtQTFCZ1RlZnNkTGtEMHdKN2F3T2tIZ3pFaVpja1RCZWU4eWtUN3c5d2NYdDNfZnJVclJzc1lnMVhNeDRSSnJSTEM5b0RIWnNTMGlYN1JHS3Z1QUtRQUJIZ3dwZmpUdkFmeEFFamtfSjJycTZ5VDU0VWVmYlFZTEZQYkZR?oc=5",
-"source": "Public Radio of Armenia",
-"time_baku": "2026-12-16 11:37",
-"query": "UN Armenia"
-},
-{
-"title": "Pashinyan’s viral social media posts during G20 summit make global headlines - Armenpress",
-"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CNHJ2Wjl3RUZPeFJFTzdfbkVQSEVpYjJEN0hkRzNELWZnWmVKLWVEZjNCWWhUZy0ybUZ2MGN4UmJmOEZ5WWpubnJTdXVtbVpEaHfSAVdBVV95cUxPUlBMRmJLOFEtTm9YeFp1eDB5OG54YXlSanExWS1MTGY2bEdtMVY5ckxDbkdVRW5tdDBIS1RDdnlldTNGZ0U1YlJ0cm1qcE9wRU0yaHRPOFU?oc=5",
-"source": "Armenpress",
-"time_baku": "2026-12-16 11:36",
-"query": "Armenia EU"
-},
-{
-"title": "Azerbaijan's new regional realities strengthen its global positions - official - Trend News Agency",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zalVaZlItUGhDczVIRHkxRExRXzB4U1ZPb3ZZaVhiRHdIenRja2EwbFdKNjJ1cE1nb1FOelBRT2ZFdndQemxvN3pUUEpvelhxZjE1WERSbw?oc=5",
-"source": "Trend News Agency",
-"time_baku": "2026-12-16 11:36",
-"query": "UN Azerbaijan"
-},
-{
-"title": "When the global agenda coincides with Baku's: how Azerbaijan's course proved consonant with the Doral Declaration - 1News.az",
-"url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMjZhcldqblBaVmc2U2VtellMNW84aEc1RWpvdnE5V0NJYXd4UUJobmUtSE4xY2xDT0tCVTd3S3lVUWhCMzZDWEtsVXVGVXllN1BnRGtyMGRPeHhMWDhjc3JDX3RWdkdPOWtLOXdGLS11bXdhb21OdUoza3lJNURCY0lKTndTNEVudm9UcjdzNWxtcUhLcWNKN2tjWTFMamVlWmpOR0tQcTdtQXhsaHp2Z3hLYzdTU3lOYWZBR2VrSHpJVTZKY1UtWS1pSmRsdko5cElNMlBFbFZHTUQ4X0NYa1lFdUZZREJ0dW44?oc=5",
-"source": "1News.az",
-"time_baku": "2026-12-16 11:30",
-"query": "European Parliament Azerbaijan"
-},
-{
-"title": "Alleged Armenian criminal group busted in US - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBuVjRGUFlQOURwbHA5REN3d1kyNmVhZURpclBYVkM3SjU0Q09fcEJoVEpVOVdNcl90dGZOZHQtbVhDeF9mZ3c?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-16 11:25",
-"query": "UN Armenia"
-},
-{
-"title": "Pashinyan and Macron met in Miami; prospects for Armenia-EU cooperation were discussed - Tert.am",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8ySjBjbmoyVkUxZllRR1lvR0U0SGZuWGJrSFNNRElITDJObWRhc2pJUjBydWJhMi1TS2M5U1p3d19KOFlHNlBfZmtiZ21kbUpGRUxaRzhQeW44cHItWmtHMjBQYXVUYVFxWnRFeWMzY2dFeWt6eVE?oc=5",
-"source": "Tert.am",
-"time_baku": "2026-12-16 11:24",
-"query": "Armenia EU"
-},
-{
-"title": "Iran moves to ‘break’ US blockade - Armenpress",
-"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fd1JjZ2JTS1VqcDVMNGhPSlc2emNhdHJFRFZyRUNHdWFqNC16cGMxQ0lWNlkza3NoYVZSSEE0ODkzQU4tUE1KSzdBeVk5bkloNEHSAVdBVV95cUxPZWg2MlZncTh4bFBZQ3F6Q3ZEV2stWWVYOVdyblNMNTNrb0czd3lwSURZTkZtTkp3YzNvQnhfYk5vU001bVVDWmxkbVBfTThHV2RYeTVhRVE?oc=5",
-"source": "Armenpress",
-"time_baku": "2026-12-16 11:23",
-"query": "European Parliament Armenia"
-},
-{
-"title": "PM Modi’s day full of bilaterals on the sidelines of G20 - The Hitavada",
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcktldTBlTW95QXJRZlJHQ0xmTGN3czdFYkxaNFRMMHhEUjFYQjdRYXZ5UjlhZmdGUkt1VWcxc1BOZmI1U2tTdXl1WGlqajZOdnVSbmdaVzhvd0d2OVlxUXBnQjE1SWdiMFJ5bnIxWGZ3SEVZOG1FMlRVS2l5T081Q0FITTkzQjR0YWt4Q1l5dmo5dzBHVmh6bks5Tjg3N1dtV0VqZ0lOSkc?oc=5",
-"source": "The Hitavada",
-"time_baku": "2026-12-16 11:23",
-"query": "PACE Azerbaijan"
-},
-{
-"title": "Azerbaijan's peace agenda strengthens international position, official says - AzerNews",
-"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vUFFxWlowNXdPd2MtX0hBdVB4QXpOQW9sT2VuenhuTzZ3d204VGU4N0tRcXU0Q05idE93dzFfckFXRUJ4WmNvNWxHeWFYLThEWE1EZg?oc=5",
-"source": "AzerNews",
-"time_baku": "2026-12-16 11:18",
-"query": "UN Azerbaijan"
-},
-{
-"title": "Pashinyan, Macron discuss Armenia-France ties and TRIPP at G20 Summit - Public Radio of Armenia",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1VvbHZxTjBkYjVzOGRZSlpHYi1DZVRrS1ZjLVRTeE5sajRZZjJHRXNlYThjRHlhN3pLVkNMTUgzdk54d044bzlhNVR1VElKZ2lKYVU2c09xSmQ4X1dwbDM5S0hqdGoxcTN3SnNkekR3clVmeVlzbjREdHdJRTF4YW5keW1ldmF1WTVCYm9WdU5KNDdtcFF6X2tQTWVGR0paUHk0ZEpZdlQwd1k?oc=5",
-"source": "Public Radio of Armenia",
-"time_baku": "2026-12-16 11:08",
-"query": "Armenia EU"
-},
-{
-"title": "Armenia, US, Azerbaijan, Kazakhstan, Uzbekistan leaders sign declaration on joining TRIPP project - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5idFNGQ3RzWW5VbnJmTlZRTHZ3WUVCR25pQVZmczl0SlNSVG54X3dKRzYtZkZTb1Y0S3pWWS1SOXdqVFcwOGc?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-16 11:07",
-"query": "UN Armenia"
-},
-{
-"title": "The EU will support the fight against illicit drug trafficking in Armenia - Radar Armenia",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cEtuci01Q1JlQUUtMFhncXVTLWdIT2lYdll6Rkh4S0pLYWYtZ09DSExkNmVqbmhiSlplOWVlTmM5NWJWcHJUQmJldllHUDduWEk1UVBB?oc=5",
-"source": "Radar Armenia",
-"time_baku": "2026-12-16 11:05",
-"query": "Armenia EU"
-},
-{
-"title": "Uzbekistan, UN hold talks on 2027 priorities for Aral Sea development fund - Trend News Agency",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1anlqU0JtR3Vwb29LU05mTzZjSmctVmJ4dmRnVDRXRHlTWWctSGtIOUhNa19VZ1dKU3hmc3JKREtVRkJUU0k5MnF2RmFJWm5BZlIwNlB6WlBwY2FIQURr?oc=5",
-"source": "Trend News Agency",
-"time_baku": "2026-12-16 10:56",
-"query": "UN Azerbaijan"
-},
-{
-"title": "From Waivers to Partnership: A New Era in US–Azerbaijan Ties - orfonline.org",
-"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUzg5UElxZVh1QlZzalFIM3NXSHE0NUhZeUZBQXlURmN3V1NmYmpyemVUVU1GdF9IXzJxVUJyWkpCZl96M2JNRUVNY0hUR0NWTEUxME40WmtId0FyUkpiVmxWNXJlenhWYmx1N1I2T0hSa1JWU1RNVk9fXzRZZ0FCVGdMbkdOYW5iTDFadmxRTnZlaWhFQmpLSDZtZ0E2eEE?oc=5",
-"source": "orfonline.org",
-"time_baku": "2026-12-16 10:46",
-"query": "Azerbaijan EU"
-},
-{
-"title": "Armeconombank Donates AMD 50 Million to the Hayastan All-Armenian Fund - NEWS.am",
-"url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rQmE0dzVqTzVtT2xOVjFkcnNVdnpUU3lfNDY5anRoN0pMVFRiRzZnY3FYNUJWYXFlZnQxYjJMODIyVkhwZFE?oc=5",
-"source": "NEWS.am",
-"time_baku": "2026-12-16 10:42",
-"query": "UN Armenia"
-},
-{
-"title": "EU Commission President von der Leyen set to visit Kazakhstan in April 2027 - Trend News Agency",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BemdkT3dEMjlTb0FKQ3J0ejZWdXlCNjJmUmZKdmdpQUFWT1Bsam5OZ04tbkI0Y0Q0Y2UtN00tWlRwMVFRVGFCNGRlSVIxemNrNEtGQzlLZGxxY09oeW5B?oc=5",
-"source": "Trend News Agency",
-"time_baku": "2026-12-16 10:33",
-"query": "Azerbaijan EU"
-},
-{
-"title": "Magnussen shocked by Haas's poor Monaco form - Formula 1",
-"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRTZtd1Q3dTUtcE13cXJJZXNKYjZ1d1hsdEZPV3JQSmhESXdjS2ZEdHNEZ29SZmdTa1BCSFl6Y1BWaUZJLTlqTnN0a0l3SU56VF9Za25Cek1XbDlPb0ExWS01WHN4WmtLNDAwRmp2cnd5UHdpSExObzF3Q0w0ZWtId1drLXh0ZkZ5VnF4UUw1a01qZWNYTDctRXJqRk1xMUlWT1UzWVlHVmVMQVUwR1JGQ2Fn?oc=5",
-"source": "Formula 1",
-"time_baku": "2026-12-16 10:22",
-"query": "PACE Azerbaijan"
-},
-{
-"title": "The EU Commissioner for Home Affairs and Migration melcomes progress in the Armenia-EU visa liberalization process during a meeting with Armenia’s Minister of Internal Affairs in Brussels - Tert.am",
-"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT014ZnlmZE9DbFBOZXBYZkF2RldlQ25pWDI5NEJUYWFFd1d1Q0Q5UDBSYUM2RmZoaS1YV0JUMFBac3JPaWh4RmRSZTFqUDctWlZPVG9LTElJazlRN3JSRkl2aW0zeks0ZURmd1JJZ3NIdHlwcHpSM0M1NUtvVG55NlNNTQ?oc=5",
-"source": "Tert.am",
-"time_baku": "2026-12-16 10:16",
-"query": "Armenia EU"
-},
-{
-"title": "Armenia endorses Doral Declaration adopted at G20 Miami summit - Armenpress",
-"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yU2M5ZG9ZZHlSbFVpSkVla0lYS3BRTEN3SVFKWXZ1bGVvekhubjVjaHpjcUxFS2Nwa1dQWU5MRzd6dmMwUmNEQjYzTGQ0WjRqVWfSAVdBVV95cUxNNF8zdnZXajRJM09SNzhtN25rME91X2tiRlVIVzVDcUJyT3o1d3BuRDhHMDJrOFV0WDR2MDkwbXBOcmFGbXk1c2NvamVUclQtekNrVGdiT2s?oc=5",
-"source": "Armenpress",
-"time_baku": "2026-12-16 10:16",
-"query": "European Parliament Armenia"
-},
-{
-"title": "Azerbaijan's religious leaders convene for third national forum (PHOTO) - Trend News Agency",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKd1NhZFJONkJYNGppRkRWNG5uTnlpaTVRMWxnSGttVnEzODJYOWNwTHZ6Q01vNVdCVTBKMG4zNkhmeFprenVOaS1DRi0xQ3ZRbXRVTkQ1MA?oc=5",
-"source": "Trend News Agency",
-"time_baku": "2026-12-16 10:12",
-"query": "UN Azerbaijan"
-},
-{
-"title": "BMW ramps up production of iX3 at Hungarian plant - IntelliNews",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZlRLcWVWd1FQQk9FMWJuTjVYbEZjR2VQc2pLeWF6YjhoU1dINk9VV3pXLUxaYzRDR0lNVzJpQVZvTnFXMkEycWNTREQ3ZTNHYmVCTHhyMTk2QWFzcmF1WXB3d2ZYVkdmQ2JCN2wwZE11VUpLYm5TV01tZlNBNktKZFB1TjA?oc=5",
-"source": "IntelliNews",
-"time_baku": "2026-12-16 10:10",
-"query": "intellinews Azerbaijan Armenia"
-},
-{
-"title": "Eurasian leaders sign expanded Trump route deal - IntelliNews",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYjYyZUp4elVvdWk4cXczejFqeTRFaFVJMUZ4ZzFTQUE3OGhfOGl3Tlo1MnJFcjdmdGRrZTFUMF9fRHJSa18tT0IwRVh6NGNJYzFCR1RqRUVkN0dPZ19QZXYzS21MR1NCaTZrWjdVZFo4NmhweDk1TFVsajctSWo1bU5n?oc=5",
-"source": "IntelliNews",
-"time_baku": "2026-12-16 10:06",
-"query": "Azerbaijan EU"
-},
-{
-"title": "Kushner, Witkoff head to Belarus for major Russia-Ukraine prisoner exchange - Armenpress",
-"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WazBuU1d3LTlNMGp0T0o0eWQ2cFNRTUtVdndVQzNMbUpZLVJIVlUteVFCQVphSndTQllwTlJzbUt5bm54TVg0eTJwOTRBZTJwRmfSAVdBVV95cUxNTi1EQXhZMW4wQnNlZWF6VzI2eWFjWW4xQjRNQjlZR2VYM0ZhUTJ2a1ktNTY2VU1wY2dzWkc3US1VaVpseVJBR1RHOHpRUGlRQnkxdjFjOXc?oc=5",
-"source": "Armenpress",
-"time_baku": "2026-12-16 09:57",
-"query": "European Parliament Armenia"
-},
-{
-"title": "Azerbaijan takes its international relations to the next level - Latest news from Azerbaijan",
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRkw3RGszWlJqX3FfU2daOVBrQm5UVi1qbzVNOVZ1U3NEQ29hcG9aVE9tejhUYXVmZmNuR1BXb2VvZkFhbmxueG9ZSlZIWDhUZTV4MlMwTnV1cTFFZG9fR0kwekR1c2pubWRwMURsMVU4Y1I1LXdSR01ZZWNjZHlYVUR5Y3A2OEZESlBB?oc=5",
-"source": "Latest news from Azerbaijan",
-"time_baku": "2026-12-16 09:52",
-"query": "Azerbaijan EU"
-},
-{
-"title": "Trump says Putin was offended by Zelensky’s NATO and Crimea remarks - Operativ Məlumat Mərkəzi",
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTjF5SmdYX1B3RmtoWTdESzZ3amI2YjNPV0QwOFRZV1FWY2xXa0d1aXduMXFYMEFUSlg4aTd0UlV0LTI3VUJ6QS0zcHNrYl85OVprOTg4Q3pvdDhaVk5ZV25tRmxkNlk1cmMwRE82dEdxcFNHUENkTXF3V1NCV0RaRjcwMkZmc1B4QUxIeHBfbjdjdy1WckU4X283ZGQtZE9HdC02cA?oc=5",
-"source": "Operativ Məlumat Mərkəzi",
-"time_baku": "2026-12-16 09:38",
-"query": "NATO Azerbaijan"
-},
-{
-"title": "TVS Motor buys stake in India’s RCB cricket franchise - IntelliNews",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXNBR0NFZXJiQTBkeTBNa2dQaE9qZUozWlh3YTZsamNtS24yd1ZraWxwajdtNXR0ck5kOVFodl9YRVRZNDRYeEhtN2k5NnZsd0xjak5FZVZoMGJtZjF4M25PV0w5WDktc1FIM1NIZG10WEJCczM5bXFRWThSbVJ4UFpyNWRBS1Vo?oc=5",
-"source": "IntelliNews",
-"time_baku": "2026-12-16 09:35",
-"query": "intellinews Azerbaijan Armenia"
-},
-{
-"title": "23 years pass since national leader Heydar Aliyev's death - Ednews.net",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1VqRmdzZTExNGVsWnQtTHY2YUNKbGxZblRNcFF0NGpzUnhRZTctejZWeTBjTkVqUmF2d3FqUmhBaG1iZjhLSmc5MElDQnYyY1N1Zll2cnc3RGZmSnViTFpUbzZTTUhwNlZfQ3RlOW41bDRuX0ttanNWQ2JUS2lOeEFXN1o4dw?oc=5",
-"source": "Ednews.net",
-"time_baku": "2026-12-16 09:33",
-"query": "NATO Azerbaijan"
-},
-{
-"title": "Turkmenistan Takes Over Women’s Dialogue Chairmanship in 2027 - Arzuw.news",
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWEt2LTJDYTRLV08wUWVOeWVId18tLWo2TGlpRE9ZQ0JGM2dWQWFrQUZHVnpmMkZqYmU3UURaaEpCZm0wTDE5VWdodTMtRWJFSE0yN3JaLXdYaUY4ODA2Wk1hWnlIYW1EYndZRjdNTmpUOWhEUnFZOE9hdVRadUlHZVl3OThxbDdIdnc?oc=5",
-"source": "Arzuw.news",
-"time_baku": "2026-12-16 09:33",
-"query": "UN Azerbaijan"
-},
-{
-"title": "ADB appoints Yong Ye as director general of Central, West Asia Department - Report.az",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVDBPX0wtVDBoYTF5c0tzUUdpMXY5WVVVYVdfR3FpN1EwbTc2NS1hc05Va01RVFYzb29QbTJ4QUFSZzFCRW5PaVZVQ3RsVTBsQ09vUzRDdEtGZ0NqVThaYWJpbnVlZGliaVFzUXpuYTBiZkNHc1BYYXJ1YjRSWnFaVi1jVmNZVDVtMGh0Ri1kdUh1RzQ0UkZIdzA0YldpUnBIcmtB?oc=5",
-"source": "Report.az",
-"time_baku": "2026-12-16 09:25",
-"query": "Азербайджан"
-},
-{
-"title": "Leaders of Azerbaijan and Armenia will meet in the US - Modern.az",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkxoMGgwbnVZdHgwRXZ6RTBwSlVSQXZyUkYzT1FLX3ZBOUE3V19WSFVYSjJneG9jVURDanNZSDVQYllXZk1qOHRXc2Fhak5tMEZvSnA1a3l6Q1VFeFV0dGdfa1NLdVdXTHZFZGxSVUhyN2tYWWNJUHZmczF0bThtZl8yUjFJWVBOdlpEc2xBdUdSTGc?oc=5",
-"source": "Modern.az",
-"time_baku": "2026-12-16 08:58",
-"query": "UN Armenia"
 }
 ]
 }
