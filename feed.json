@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-17T16:55:55.194645+00:00",
-"generatedAtBaku": "2026-12-17 20:55",
+"generatedAt": "2026-12-17T21:29:23.467320+00:00",
+"generatedAtBaku": "2026-12-18 01:29",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,45 +9,45 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 80,
+"bagramyan26": 76,
 "HRAPARAKAM": 19,
-"ArmenianVendetta": 9,
-"caucasar": 8
+"ArmenianVendetta": 7,
+"caucasar": 6
 },
 "pages": {
-"azertag": 69,
-"apa": 16,
-"qafqazinfo": 17,
-"haqqin": 7,
-"news.am": 39,
+"azertag": 67,
+"apa": 11,
+"qafqazinfo": 16,
+"haqqin": 6,
+"news.am": 33,
 "armenpress-hy": 23,
-"armenpress-en": 36,
-"azatutyun": 13,
-"tert": 15,
+"armenpress-en": 26,
+"azatutyun": 9,
+"tert": 14,
 "hetq": 10,
-"hraparak": 9,
-"1in": 14,
+"hraparak": 13,
+"1in": 19,
 "primeminister": 0,
-"civilnet": 12,
+"civilnet": 11,
 "oc-media": 4,
 "jam-news": 1,
-"eeas-press": 3,
-"eeas-azerbaijan": 2,
-"eeas-armenia": 3,
+"eeas-press": 2,
+"eeas-azerbaijan": 0,
+"eeas-armenia": 1,
 "euma": 0,
 "europarl": 0,
-"osce": 8,
+"osce": 5,
 "nato": 0,
-"un-press": 2,
-"un-azerbaijan": 2,
-"un-armenia": 1,
-"armenianweekly": 8,
+"un-press": 5,
+"un-azerbaijan": 1,
+"un-armenia": 0,
+"armenianweekly": 5,
 "armenian-assembly": 0,
 "arfd": 3,
-"301am": 11,
-"alphanews": 15
+"301am": 7,
+"alphanews": 13
 },
-"search": 249
+"search": 265
 },
 "errors": {
 "report": "403 Client Error: Forbidden for url: https://report.az/",
@@ -56,7 +56,7 @@
 "pace": "403 Client Error: Forbidden for url: https://pace.coe.int/en/news",
 "undp-azerbaijan": "403 Client Error: Forbidden for url: https://www.undp.org/azerbaijan",
 "undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia",
-"asbarez": "HTTPSConnectionPool(host='asbarez.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='asbarez.com', port=443): Failed to resolve 'asbarez.com' ([Errno -3] Temporary failure in name resolution)\"))",
-"search:Азербайджан": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD+when:2d&hl=en-US&gl=US&ceid=US:en"
+"asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/",
+"search:ECHR Azerbaijan": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=ECHR+Azerbaijan+when%3A2d&hl=en&gl=US&ceid=US:en"
 }
 }
