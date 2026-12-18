@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-18T19:15:27.526970+00:00",
-"generatedAtBaku": "2026-12-18 23:15",
+"generatedAt": "2026-12-18T23:04:19.647988+00:00",
+"generatedAtBaku": "2026-12-19 03:04",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,45 +9,44 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 69,
-"HRAPARAKAM": 11,
-"ArmenianVendetta": 3,
+"bagramyan26": 53,
+"HRAPARAKAM": 12,
+"ArmenianVendetta": 2,
 "caucasar": 4
 },
 "pages": {
-"azertag": 50,
-"apa": 12,
-"qafqazinfo": 18,
+"azertag": 43,
+"apa": 9,
+"qafqazinfo": 15,
 "haqqin": 6,
-"news.am": 39,
-"armenpress-hy": 17,
-"armenpress-en": 19,
-"azatutyun": 14,
-"tert": 13,
-"hetq": 5,
-"hraparak": 13,
-"1in": 10,
+"news.am": 40,
+"armenpress-hy": 16,
+"armenpress-en": 16,
+"azatutyun": 12,
+"tert": 14,
+"hetq": 4,
+"hraparak": 12,
+"1in": 11,
 "primeminister": 1,
-"civilnet": 16,
-"oc-media": 7,
+"civilnet": 12,
+"oc-media": 6,
 "jam-news": 2,
-"eeas-press": 2,
+"eeas-press": 1,
 "eeas-azerbaijan": 0,
 "eeas-armenia": 0,
 "euma": 0,
 "europarl": 0,
-"osce": 7,
+"osce": 3,
 "nato": 0,
 "un-press": 6,
 "un-azerbaijan": 0,
 "un-armenia": 0,
-"armenianweekly": 9,
+"armenianweekly": 6,
 "armenian-assembly": 0,
-"arfd": 0,
 "301am": 4,
 "alphanews": 8
 },
-"search": 214
+"search": 248
 },
 "errors": {
 "report": "403 Client Error: Forbidden for url: https://report.az/",
@@ -57,12 +56,6 @@
 "undp-azerbaijan": "403 Client Error: Forbidden for url: https://www.undp.org/azerbaijan",
 "undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia",
 "asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/",
-"search:OSCE Azerbaijan": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=OSCE+Azerbaijan+when%3A2d&hl=en&gl=US&ceid=US:en",
-"search:OSCE Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=OSCE+Armenia+when:2d&hl=en-US&gl=US&ceid=US:en",
-"search:UN Azerbaijan": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=UN+Azerbaijan+when:2d&hl=en-US&gl=US&ceid=US:en",
-"search:Kallas Azerbaijan Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Kallas+Azerbaijan+Armenia+when:2d&hl=en-US&gl=US&ceid=US:en",
-"search:UNDP Azerbaijan": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=UNDP+Azerbaijan+when:2d&hl=en-US&gl=US&ceid=US:en",
-"search:intellinews Azerbaijan Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intellinews+Azerbaijan+Armenia+when:2d&hl=en-US&gl=US&ceid=US:en",
-"search:Азербайджан": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD+when:2d&hl=en-US&gl=US&ceid=US:en"
+"arfd": "520 Server Error: <none> for url: https://www.arfd.am/eng/news/"
 }
 }
