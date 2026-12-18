@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-17T21:29:23.467320+00:00",
-"generatedAtBaku": "2026-12-18 01:29",
+"generatedAt": "2026-12-18T00:59:15.301261+00:00",
+"generatedAtBaku": "2026-12-18 04:59",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,20 +9,20 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 76,
-"HRAPARAKAM": 19,
-"ArmenianVendetta": 7,
-"caucasar": 6
+"bagramyan26": 58,
+"HRAPARAKAM": 16,
+"ArmenianVendetta": 6,
+"caucasar": 5
 },
 "pages": {
 "azertag": 67,
-"apa": 11,
+"apa": 9,
 "qafqazinfo": 16,
-"haqqin": 6,
+"haqqin": 5,
 "news.am": 33,
 "armenpress-hy": 23,
 "armenpress-en": 26,
-"azatutyun": 9,
+"azatutyun": 10,
 "tert": 14,
 "hetq": 10,
 "hraparak": 13,
@@ -38,7 +38,7 @@
 "europarl": 0,
 "osce": 5,
 "nato": 0,
-"un-press": 5,
+"un-press": 6,
 "un-azerbaijan": 1,
 "un-armenia": 0,
 "armenianweekly": 5,
@@ -47,7 +47,7 @@
 "301am": 7,
 "alphanews": 13
 },
-"search": 265
+"search": 249
 },
 "errors": {
 "report": "403 Client Error: Forbidden for url: https://report.az/",
@@ -57,6 +57,8 @@
 "undp-azerbaijan": "403 Client Error: Forbidden for url: https://www.undp.org/azerbaijan",
 "undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia",
 "asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/",
-"search:ECHR Azerbaijan": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=ECHR+Azerbaijan+when%3A2d&hl=en&gl=US&ceid=US:en"
+"search:EUMA Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EUMA+Armenia+when:2d&hl=en-US&gl=US&ceid=US:en",
+"search:intellinews Azerbaijan Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intellinews+Azerbaijan+Armenia+when:2d&hl=en-US&gl=US&ceid=US:en",
+"search:eurasianet Azerbaijan Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=eurasianet+Azerbaijan+Armenia+when%3A2d&hl=en&gl=US&ceid=US:en"
 }
 }
