@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-19T18:48:50.686906+00:00",
-"generatedAtBaku": "2026-12-19 22:48",
+"generatedAt": "2026-12-19T22:32:05.761781+00:00",
+"generatedAtBaku": "2026-12-20 02:32",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,53 +9,53 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 40,
-"HRAPARAKAM": 7,
-"ArmenianVendetta": 1,
-"caucasar": 3
+"bagramyan26": 30,
+"HRAPARAKAM": 6,
+"ArmenianVendetta": 2,
+"caucasar": 2
 },
 "pages": {
-"apa": 18,
-"qafqazinfo": 7,
-"haqqin": 6,
-"news.am": 35,
-"armenpress-hy": 23,
-"armenpress-en": 28,
-"azatutyun": 13,
-"tert": 13,
-"hetq": 10,
-"hraparak": 15,
-"1in": 11,
+"apa": 13,
+"report": 0,
+"qafqazinfo": 8,
+"caliber": 15,
+"haqqin": 4,
+"news.am": 28,
+"armenpress-hy": 16,
+"armenpress-en": 16,
+"azatutyun": 12,
+"tert": 12,
+"hetq": 11,
+"hraparak": 18,
+"1in": 13,
 "primeminister": 1,
-"civilnet": 23,
-"oc-media": 8,
+"civilnet": 19,
+"oc-media": 1,
 "jam-news": 2,
-"eeas-press": 1,
+"eeas-press": 0,
 "eeas-azerbaijan": 1,
 "eeas-armenia": 0,
 "euma": 1,
 "europarl": 0,
-"osce": 8,
+"osce": 5,
 "nato": 42,
 "un-press": 2,
 "un-azerbaijan": 14,
 "un-armenia": 11,
-"armenianweekly": 8,
+"asbarez": 1,
+"armenianweekly": 5,
 "armenian-assembly": 0,
 "arfd": 1,
-"301am": 5,
-"alphanews": 9
+"301am": 0,
+"alphanews": 3
 },
-"search": 164
+"search": 123
 },
 "errors": {
 "azertag": "403 Client Error: Forbidden for url: https://azertag.az/",
-"report": "403 Client Error: Forbidden for url: https://report.az/",
-"caliber": "403 Client Error: Forbidden for url: https://caliber.az/",
-"europarl": "no links found (page may need JavaScript or blocks bots)",
 "pace": "403 Client Error: Forbidden for url: https://pace.coe.int/en/news",
 "undp-azerbaijan": "403 Client Error: Forbidden for url: https://www.undp.org/azerbaijan",
 "undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia",
-"asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/"
+"301am": "no links found (page may need JavaScript or blocks bots)"
 }
 }
