@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-19T08:34:07.469032+00:00",
-"generatedAtBaku": "2026-12-19 12:34",
+"generatedAt": "2026-12-19T14:37:50.271774+00:00",
+"generatedAtBaku": "2026-12-19 18:37",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,26 +9,26 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 55,
-"HRAPARAKAM": 15,
+"bagramyan26": 51,
+"HRAPARAKAM": 9,
 "ArmenianVendetta": 2,
 "caucasar": 5
 },
 "pages": {
-"azertag": 44,
-"apa": 14,
-"qafqazinfo": 9,
-"haqqin": 11,
-"news.am": 36,
-"armenpress-hy": 16,
-"armenpress-en": 17,
-"azatutyun": 14,
-"tert": 11,
-"hetq": 8,
-"hraparak": 11,
-"1in": 10,
-"primeminister": 1,
-"civilnet": 11,
+"azertag": 48,
+"apa": 17,
+"qafqazinfo": 8,
+"haqqin": 7,
+"news.am": 33,
+"armenpress-hy": 20,
+"armenpress-en": 20,
+"azatutyun": 13,
+"tert": 12,
+"hetq": 10,
+"hraparak": 15,
+"1in": 12,
+"primeminister": 0,
+"civilnet": 14,
 "oc-media": 7,
 "jam-news": 2,
 "eeas-press": 1,
@@ -43,11 +43,11 @@
 "un-armenia": 1,
 "armenianweekly": 8,
 "armenian-assembly": 0,
-"arfd": 0,
-"301am": 0,
+"arfd": 1,
+"301am": 4,
 "alphanews": 9
 },
-"search": 240
+"search": 214
 },
 "errors": {
 "report": "403 Client Error: Forbidden for url: https://report.az/",
@@ -56,7 +56,6 @@
 "pace": "403 Client Error: Forbidden for url: https://pace.coe.int/en/news",
 "undp-azerbaijan": "403 Client Error: Forbidden for url: https://www.undp.org/azerbaijan",
 "undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia",
-"asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/",
-"301am": "no links found (page may need JavaScript or blocks bots)"
+"asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/"
 }
 }
