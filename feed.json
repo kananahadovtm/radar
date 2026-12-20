@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-20T01:25:38.218085+00:00",
-"generatedAtBaku": "2026-12-20 05:25",
+"generatedAt": "2026-12-20T07:05:02.661880+00:00",
+"generatedAtBaku": "2026-12-20 11:05",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,23 +9,23 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 26,
-"HRAPARAKAM": 6,
+"bagramyan26": 28,
+"HRAPARAKAM": 5,
 "ArmenianVendetta": 2,
-"caucasar": 2
+"caucasar": 3
 },
 "pages": {
-"apa": 13,
-"qafqazinfo": 7,
-"haqqin": 4,
+"apa": 14,
+"qafqazinfo": 9,
+"haqqin": 3,
 "news.am": 20,
 "armenpress-hy": 16,
 "armenpress-en": 16,
 "azatutyun": 8,
-"tert": 9,
+"tert": 8,
 "hetq": 10,
-"hraparak": 13,
-"1in": 11,
+"hraparak": 11,
+"1in": 12,
 "primeminister": 1,
 "civilnet": 16,
 "oc-media": 1,
@@ -43,10 +43,10 @@
 "armenianweekly": 2,
 "armenian-assembly": 0,
 "arfd": 1,
-"301am": 2,
+"301am": 1,
 "alphanews": 2
 },
-"search": 104
+"search": 119
 },
 "errors": {
 "azertag": "403 Client Error: Forbidden for url: https://azertag.az/",
