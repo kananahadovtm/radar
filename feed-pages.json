@@ -1,47 +1,369 @@
 {
-"generatedAt": "2026-12-21T02:39:47.447695+00:00",
-"generatedAtBaku": "2026-12-21 06:39",
+"generatedAt": "2026-12-21T09:39:49.001902+00:00",
+"generatedAtBaku": "2026-12-21 13:39",
 "hours": 30,
 "pages": {
-"apa": [
+"azertag": [
 {
-"title": "Prezident İlham Əliyevin doğum günü ilə əlaqədar “44” bədii filmi ödənişsiz nümayiş olunacaq 20:15 20 dekabr 2026",
-"url": "https://apa.az/incesenet/prezident-ilham-eliyevin-dogum-gunu-ile-elaqedar-44-bedii-filmi-odenissiz-numayis-olunacaq-1024374",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "Azərbaycanda 550 meqavat gücündə külək elektrik stansiyası və süni intellekt kampusu yaradılacaq VİDEO",
+"url": "https://azertag.az/xeber/azerbaycanda_550_meqavat_gucunde_kulek_elektrik_stansiyasi_ve_suni_intellekt_kampusu_yaradilacaq_video-4561230",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "Prezident İlham Əliyevlə Pezeşkian arasında telefon danışığı olub, Ağbənd-Kəlalə körpüsünün tezliklə açılmasının zəruriliyi qeyd edilib 19:31 20 dekabr 2026",
-"url": "https://apa.az/resmi-xeber/prezident-ilham-eliyevle-pezeskian-arasinda-telefon-danisigi-olub-agbend-kelale-korpusunun-tezlikle-acilmasinin-zeruriliyi-qeyd-edilib-1024365",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "Azərbaycanın kişi stolüstü tennisçiləri Avrasiya Liqasının qalibi olublar",
+"url": "https://azertag.az/xeber/azerbaycanin_kisi_stolustu_tennischileri_avrasiya_liqasinin_qalibi_olublar-4560687",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycanın “Böyük Qafqaz Biosfer Rezervi” UNESCO-nun paylaşımında yer alıb",
+"url": "https://azertag.az/xeber/azerbaycanin_boyuk_qafqaz_biosfer_rezervi_unesco_nun_paylasiminda_yer_alib-4560546",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Türkiyədə baş verən zəlzələ Azərbaycanın sərhəd rayonlarında da hiss olunub",
+"url": "https://azertag.az/xeber/turkiyede_bas_veren_zelzele_azerbaycanin_serhed_rayonlarinda_da_hiss_olunub-4560504",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycan ilə Pakistan arasında kənd təsərrüfatı sahəsində Anlaşma Memorandumu imzalanıb VİDEO",
+"url": "https://azertag.az/xeber/azerbaycan_ile_pakistan_arasinda_kend_teserrufati_sahesinde_anlasma_memorandumu_imzalanib_video-4560378",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Qərbi Azərbaycanda tarixi abidələrimiz – Qindavaz monastırı",
+"url": "https://azertag.az/xeber/qerbi_azerbaycanda_tarixi_abidelerimiz___qindavaz_monastiri-4561287",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Rüstəm İsmayılov: Azərbaycanda dörd pilot layihənin həyata keçirilməsini planlaşdırırıq",
+"url": "https://azertag.az/xeber/rustem_ismayilov_azerbaycanda_dord_pilot_layihenin_heyata_kechirilmesini_planlasdiririq-4561494",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "“Azərbaycanın çoxşaxəli geosiyasi kimliyi və orta güc statusu” – yeni monoqrafiya",
+"url": "https://azertag.az/xeber/azerbaycanin_choxsaxeli_geosiyasi_kimliyi_ve_orta_guc_statusu___yeni_monoqrafiya-4561482",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Rusiya-Azərbaycan İşgüzar Şurasının iclasında 2 sənəd imzalanıb",
+"url": "https://azertag.az/xeber/rusiya_azerbaycan_isguzar_surasinin_iclasinda_2_sened_imzalanib-4561470",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Emin Ağalarov: Azərbaycan-Rusiya İşgüzar Şurası ölkələr arasında iqtisadi əməkdaşlığın inkişafına fəal dəstək verib",
+"url": "https://azertag.az/xeber/emin_agalarov_azerbaycan_rusiya_isguzar_surasi_olkeler_arasinda_iqtisadi_emekdasligin_inkisafina_feal_destek_verib-4561464",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycan, Gürcüstan və Türkiyə arasında parlamentlərarası əməkdaşlığın əhəmiyyəti vurğulanıb",
+"url": "https://azertag.az/xeber/azerbaycan_gurcustan_ve_turkiye_arasinda_parlamentlerarasi_emekdasligin_ehemiyyeti_vurgulanib-4561428",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Elnur Əliyev: Bu ilin yanvar-noyabr aylarında “Şimal-Cənub” dəhlizi ilə tranzit yükdaşımalarının həcmi 30 faiz artıb VİDEO",
+"url": "https://video.azertag.az/site/video/354717",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "MEK ilə Azərbaycan Texnologiya Universiteti arasında anlaşma memorandumu imzalanıb",
+"url": "https://azertag.az/xeber/mek_ile_azerbaycan_texnologiya_universiteti_arasinda_anlasma_memorandumu_imzalanib-4561416",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycandan Rusiyaya olan investisiyanın həcmi açıqlanıb VİDEO",
+"url": "https://video.azertag.az/site/video/354711",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Deputat: Azərbaycan “ağıllı güc” siyasəti ilə yeni geosiyasi mərhələyə qədəm qoyub",
+"url": "https://azertag.az/xeber/deputat_azerbaycan_agilli_guc_siyaseti_ile_yeni_geosiyasi_merheleye_qedem_qoyub-4561377",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Krasnoyarska Azərbaycandan ilk dəfə birbaşa xurma çatdırılıb",
+"url": "https://azertag.az/xeber/krasnoyarska_azerbaycandan_ilk_defe_birbasa_xurma_chatdirilib-4561347",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Fərhad Hacıyev: Azərbaycan dilində elmi materialların internetdə təqdim olunması vacibdir",
+"url": "https://azertag.az/xeber/ferhad_haciyev_azerbaycan_dilinde_elmi_materiallarin_internetde_teqdim_olunmasi_vacibdir-4561338",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Cənub Qaz Dəhlizi: Azərbaycanın enerji strategiyasının yeni mərhələsi və Prezident İlham Əliyevin layihənin reallaşmasında rolu",
+"url": "https://azertag.az/xeber/cenub_qaz_dehlizi_azerbaycanin_enerji_strategiyasinin_yeni_merhelesi_ve_prezident_ilham_aliyevin_layihenin_reallasmasinda_rolu-4561326",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycan-Rusiya İşgüzar Şurasının növbəti iclası işə başlayıb VİDEO",
+"url": "https://video.azertag.az/site/video/354702",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "“Kolumbiyadakı Azərbaycanlılar və Azərbaycanın Dostları Assosiasiyası”nın təsisçisi və rəhbəri Cavid Adıgözəlovdan",
+"url": "https://azertag.az/xeber/kolumbiyadaki_azerbaycanlilar_ve_azerbaycanin_dostlari_assosiasiyasinin_tesischisi_ve_rehberi_cavid_adigozelovdan-4561458",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycan-Yaponiya Dostluq Mərkəzinin sədri Xəlil Kələntərdən",
+"url": "https://azertag.az/xeber/azerbaycan_yaponiya_dostluq_merkezinin_sedri_xelil_kelenterden-4561401",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "® “Flawless Solutions” Azərbaycan bazarına innovativ həllərin gətirilməsinə töhfə verir VİDEO",
+"url": "https://video.azertag.az/site/video/354696",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Gürcüstanın ən böyük ixrac tərəfdaşları arasında Azərbaycan üçüncüdür",
+"url": "https://azertag.az/xeber/gurcustanin_en_boyuk_ixrac_terefdaslari_arasinda_azerbaycan_uchuncudur-4561254",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Misir-Azərbaycan Dostluq Cəmiyyətinin sədri Seymur Nəsirovdan",
+"url": "https://azertag.az/xeber/misir_azerbaycan_dostluq_cemiyyetinin_sedri_seymur_nesirovdan-4561476",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Macarıstandakı Azərbaycan Evinin rəhbəri İbrahim Səfərlidən",
+"url": "https://azertag.az/xeber/macaristandaki_azerbaycan_evinin_rehberi_ibrahim_seferliden-4561404",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycanda 550 meqavat gücündə külək elektrik stansiyası və süni intellekt kampusu yaradılacaq VİDEO",
+"url": "https://video.azertag.az/site/video/354705",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycanda kənd təsərrüfatının inkişafı: Prezident təşəbbüsləri, dövlət siyasəti və aqrar islahatların nəticələri",
+"url": "https://azertag.az/xeber/azerbaycanda_kend_teserrufatinin_inkisafi_prezident_tesebbusleri_dovlet_siyaseti_ve_aqrar_islahatlarin_neticeleri-4561239",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycan-İrlandiya Mədəniyyət Assosiasiyasının sədri Əşrəf Tağıyevdən",
+"url": "https://azertag.az/xeber/azerbaycan_irlandiya_medeniyyet_assosiasiyasinin_sedri_esref_tagiyevden-4561467",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Mətin Məmmədli: Azərbaycanın gücü təhdidlərin qarşısını alan çəkindirici amildir",
+"url": "https://azertag.az/xeber/metin_memmedli_azerbaycanin_gucu_tehdidlerin_qarsisini_alan_chekindirici_amildir-4561197",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Elnarə Kərimova: 35 ildir Türkiyədə Azərbaycan mədəniyyətinin təbliğinə töhfə verməyə çalışıram",
+"url": "https://azertag.az/xeber/elnare_kerimova_35_ildir_turkiyede_azerbaycan_medeniyyetinin_tebligine_tohfe_vermeye_chalisiram-4561188",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Britaniya Azərbaycan Cəmiyyətinin sədri və “Qarabağ” məktəbinin təsisçisi Fəridə Pənahovadan",
+"url": "https://azertag.az/xeber/britaniya_azerbaycan_cemiyyetinin_sedri_ve_qarabag_mektebinin_tesischisi_feride_penahovadan-4561221",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "İğdır Azərbaycan Evinin sədri Ziya Zakir Acardan",
+"url": "https://azertag.az/xeber/igdir_azerbaycan_evinin_sedri_ziya_zakir_acardan-4561191",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "“Neftçi” Azərbaycan çempionatlarının yüksək dəstəsində 500-cü ev oyununu keçirib",
+"url": "https://azertag.az/xeber/neftchi_azerbaycan_chempionatlarinin_yuksek_destesinde_500_cu_ev_oyununu_kechirib-4561158",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Akademik: Azərbaycanda rəqəmsal kriminalistika üzrə yüksəkixtisaslı kadrların hazırlanmasına ehtiyac var",
+"url": "https://azertag.az/xeber/akademik_azerbaycanda_reqemsal_kriminalistika_uzre_yuksekixtisasli_kadrlarin_hazirlanmasina_ehtiyac_var-4561155",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Türkiyə Azərbaycan Dərnəkləri Federasiyasının İdarə Heyətinin sədri Ədalət Turandan",
+"url": "https://azertag.az/xeber/turkiye_azerbaycan_dernekleri_federasiyasinin_idare_heyetinin_sedri_edalet_turandan-4561182",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Dövlət Məşğulluq Agentliyi: Azərbaycanda sosial xidmətlərin 90 faizindən çoxu elektronlaşdırılıb",
+"url": "https://azertag.az/xeber/dovlet_mesgulluq_agentliyi_azerbaycanda_sosial_xidmetlerin_90_faizinden_choxu_elektronlasdirilib-4561140",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Rusiyanın Stavropol vilayətində fəaliyyət göstərən “Odlar Yurdu” Azərbaycan Milli Mədəniyyət Mərkəzi ictimai təşkilatının rəhbəri Fəxrəddin Yarıyevdən",
+"url": "https://azertag.az/xeber/rusiyanin_stavropol_vilayetinde_fealiyyet_gosteren_odlar_yurdu_azerbaycan_milli_medeniyyet_merkezi_ictimai_teskilatinin_rehberi_fexreddin_yariyevden-4561212",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "BTİ rəsmisi: Süni intellektin idarə olunması istiqamətində Azərbaycanla birgə fəaliyyət üçün böyük potensial var",
+"url": "https://azertag.az/xeber/bti_resmisi_suni_intellektin_idare_olunmasi_istiqametinde_azerbaycanla_birge_fealiyyet_uchun_boyuk_potensial_var-4561128",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Rusiya Federasiyasının Həştərxan vilayətinin qubernatoru İqor Babuşkindən",
+"url": "https://azertag.az/xeber/rusiya_federasiyasinin_hesterxan_vilayetinin_qubernatoru_iqor_babuskinden-4561152",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "ABŞ-də fəaliyyət göstərən Hyuston-Bakı Qardaşlaşmış Şəhərlər Assosiasiyasının rəhbəri İradə Axundovadan",
+"url": "https://azertag.az/xeber/abs_de_fealiyyet_gosteren_hyuston_baki_qardaslasmis_seherler_assosiasiyasinin_rehberi_irade_axundovadan-4561134",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "ABŞ-də fəaliyyət göstərən Azərbaycan-Amerika Musiqi Fondunun təsisçisi və icraçı direktoru Cəmilə Cavadova-Spitzberqdən",
+"url": "https://azertag.az/xeber/abs_de_fealiyyet_gosteren_azerbaycan_amerika_musiqi_fondunun_tesischisi_ve_icrachi_direktoru_cemile_cavadova_spitzberqden-4561122",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "“Araz-Naxçıvan” 25-ci dəfə öz meydanında heç-heçə edib",
+"url": "https://azertag.az/xeber/araz_naxchivan_25_ci_defe_oz_meydaninda_hech_heche_edib-4561095",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "BTİ: Azərbaycanın rəqəmsal bacarıqlar üzrə milli fəaliyyət planı olmalıdır",
+"url": "https://azertag.az/xeber/bti_azerbaycanin_reqemsal_bacariqlar_uzre_milli_fealiyyet_plani_olmalidir-4561065",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "BMU-da Qərbi Azərbaycanın memarlıq irsinə həsr edilən seminar təşkil olunub",
+"url": "https://azertag.az/xeber/bmu_da_qerbi_azerbaycanin_memarliq_irsine_hesr_edilen_seminar_teskil_olunub-4561059",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Səfir: Azərbaycanın rəqəmsallaşma sahəsində əldə etdiyi təcrübənin öyrənilməsi Avstriya üçün xüsusi əhəmiyyət daşıyır",
+"url": "https://azertag.az/xeber/sefir_azerbaycanin_reqemsallasma_sahesinde_elde_etdiyi_tecrubenin_oyrenilmesi_avstriya_uchun_xususi_ehemiyyet_dasiyir-4561050",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycanda rəqəmsal bacarıqların qiymətləndirilməsi üzrə genişmiqyaslı sorğu keçirilib",
+"url": "https://azertag.az/xeber/azerbaycanda_reqemsal_bacariqlarin_qiymetlendirilmesi_uzre_genismiqyasli_sorgu_kechirilib-4561002",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycanda rəqəmsal bacarıqların inkişafı üzrə qiymətləndirmə nəticələri təqdim olunur VİDEO",
+"url": "https://video.azertag.az/site/video/354699",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycan şahmatçısı Dubayda keçirilən beynəlxalq turnirin qalibi olub",
+"url": "https://azertag.az/xeber/azerbaycan_sahmatchisi_dubayda_kechirilen_beynelxalq_turnirin_qalibi_olub-4560957",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Premyer Liqa: “Qarabağ” və “Sabah” bu gün meydana çıxacaq",
+"url": "https://azertag.az/xeber/premyer_liqa_qarabag_ve_sabah_bu_gun_meydana_chixacaq-4560936",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycanəsilli gənc müğənni Rusiyanın “Səs. Uşaqlar” layihəsinin finalında",
+"url": "https://azertag.az/xeber/4560666",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Norveçin Hamar şəhərində Dünya Azərbaycanlılarının Həmrəyliyi Günü qeyd olunub",
+"url": "https://azertag.az/xeber/4560705",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "ADAU-nun dosenti: TRIPP Azərbaycanın aqrar ixrac potensialının reallaşdırılması baxımından da strateji əhəmiyyət daşıyır",
+"url": "https://azertag.az/xeber/adau_nun_dosenti_tripp_azerbaycanin_aqrar_ixrac_potensialinin_reallasdirilmasi_baximindan_da_strateji_ehemiyyet_dasiyir-4561101",
+"firstSeenBaku": "2026-12-21 13:39"
+}
+],
+"apa": [
+{
+"title": "Ağbənd–Kəlalə körpüsü və sərhəd terminalı yaxın vaxtlarda istifadəyə veriləcək 13:37 21 dekabr 2026",
+"url": "https://apa.az/infrastruktur/agbend-kelale-korpusu-ve-serhed-terminali-yaxin-vaxtlarda-istifadeye-verilecek-1024540",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "İğdırda avtobus aşıb, xəsarət alanlardan 9-u Azərbaycan vətəndaşıdır - FOTO 13:23 21 dekabr 2026",
+"url": "https://apa.az/hadise/igdirda-avtobus-asib-xesaret-alanlardan-9-u-azerbaycan-vetendasidir-foto-1024530",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Bakıda Azərbaycan-Rusiya İşgüzar Şurasının iclası keçirilib, iki sənəd imzalanıb - FOTO 13:13 21 dekabr 2026",
+"url": "https://apa.az/sahibkarliq/bakida-azerbaycan-rusiya-isguzar-surasinin-iclasi-kecirilib-iki-sened-imzalanib-foto-1024529",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Rusiya şirkətləri Qarabağ və Şərqi Zəngəzurun bərpası üçün layihələrdə iştiraka dəvət olunub 12:44 21 dekabr 2026",
+"url": "https://apa.az/sahibkarliq/rusiya-sirketleri-qarabag-ve-serqi-zengezurun-berpasi-ucun-layihelerde-istiraka-devet-olunub-1024517",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Nazir müavini: Rusiya Azərbaycanın xarici ticarət əməkdaşlığının əsas istiqamətlərindən biri olaraq qalır 12:41 21 dekabr 2026",
+"url": "https://apa.az/sahibkarliq/nazir-muavini-rusiya-azerbaycanin-xarici-ticaret-emekdasliginin-esas-istiqametlerinden-biri-olaraq-qalir-1024514",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Elnur Əliyev: Şimal-Cənub dəhlizi üzrə tranzit daşımaların həcmi 30%-ə yaxın artıb 12:38 21 dekabr 2026",
+"url": "https://apa.az/infrastruktur/elnur-eliyev-simal-cenub-dehlizi-uzre-tranzit-dasimalarin-hecmi-30-e-yaxin-artib-1024511",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Bakıda torpaq zəbt etməkdə təqsirləndirilən 74 yaşlı qadına hökm oxunub 12:14 21 dekabr 2026",
+"url": "https://apa.az/hadise/bakida-torpaq-zebt-etmekde-teqsirlendirilen-74-yasli-qadina-hokm-oxunub-1024508",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycanda külək enerjisi və süni intellekt infrastrukturunun inkişafı üzrə memorandum imzalanıb - YENİLƏNİB 11:59 21 dekabr 2026",
+"url": "https://apa.az/senaye-ve-energetika/azerbaycanda-kulek-enerjisi-ve-suni-intellekt-infrastrukturunun-inkisafi-uzre-memorandum-imzalanib-yenilenib-1024500",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycan bu il 170 mln. dollarlıq Gürcüstan məhsulu alıb 11:58 21 dekabr 2026",
+"url": "https://apa.az/senaye-ve-energetika/azerbaycan-bu-il-170-mln-dollarliq-gurcustan-mehsulu-alib-1024502",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "BMTMM-də “Azərbaycanın xarici siyasətinin strateji prioritetləri: güc vasitəsilə sülh və regional əməkdaşlıq” mövzusunda tədbir keçirilib 11:42 21 dekabr 2026",
+"url": "https://apa.az/xarici-siyaset/bmtmm-de-azerbaycanin-xarici-siyasetinin-strateji-prioritetleri-guc-vasitesile-sulh-ve-regional-emekdasliq-movzusunda-tedbir-kecirilib-1024492",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Gürcüstan Azərbaycandan idxalı 16%-dən çox artırıb 11:36 21 dekabr 2026",
+"url": "https://apa.az/aqrar-senaye-kompleksi/gurcustan-azerbaycandan-idxali-16-den-cox-artirib-1024482",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Bakıda konsertdə dava ilə bağlı cinayət işi açılıb 11:33 21 dekabr 2026",
+"url": "https://apa.az/hadise/bakida-konsertde-dava-ile-bagli-cinayet-isi-acilib-1024487",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Həştərxanın qubernatoru Prezident İlham Əliyevə təbrik məktubu ünvanlayıb 11:22 21 dekabr 2026",
+"url": "https://apa.az/resmi-xeber/hesterxanin-qubernatoru-prezident-ilham-eliyeve-tebrik-mektubu-unvanlayib-1024479",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Kasım-Jomart Tokayev Prezident İlham Əliyevi təbrik edib 11:10 21 dekabr 2026",
+"url": "https://apa.az/resmi-xeber/kasim-jomart-tokayev-prezident-ilham-eliyevi-tebrik-edib-1024478",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Qətər Əmiri Prezident İlham Əliyevə təbrik məktubu ünvanlayıb 11:04 21 dekabr 2026",
+"url": "https://apa.az/resmi-xeber/qeter-emiri-prezident-ilham-eliyeve-tebrik-mektubu-unvanlayib-1024473",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Albaniya Prezidenti Azərbaycan liderini təbrik edib 10:52 21 dekabr 2026",
+"url": "https://apa.az/resmi-xeber/albaniya-prezidenti-azerbaycan-liderini-tebrik-edib-1024467",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Lukaşenko Azərbaycan Prezidentinə təbrik ünvanlayıb 10:13 21 dekabr 2026",
+"url": "https://apa.az/resmi-xeber/lukasenko-azerbaycan-prezidentine-tebrik-unvanlayib-1024449",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Çin lideri Prezident İlham Əliyevi təbrik edib 10:05 21 dekabr 2026",
+"url": "https://apa.az/resmi-xeber/cin-lideri-prezident-ilham-eliyevi-tebrik-edib-1024448",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Zəngəzur dəhlizinə aparan magistralın tikintisi yekunlaşmaq üzrədir - VİDEO 09:38 21 dekabr 2026",
+"url": "https://apa.az/dehlizler/zengezur-dehlizine-aparan-magistralin-tikintisi-yekunlasmaq-uzredir-video-1024440",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
 "title": "Ermənistanın işğal dövründəki dağıdıcı mirası: Azərbaycan torpaqlarında mədəni irsin sistemli məhvi - TƏHLİL 16:31 20 dekabr 2026",
 "url": "https://apa.az/siyasi/ermenistanin-isgal-dovrundeki-dagidici-mirasi-azerbaycan-torpaqlarinda-medeni-irsin-sistemli-mehvi-tehlil-1024357",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "Azərbaycanın stolüstü tennis komandası Avrasiya Super Liqasına vəsiqə qazanıb 15:41 20 dekabr 2026",
-"url": "https://apa.az/stolustu-oyunlar/azerbaycanin-stolustu-tennis-komandasi-avrasiya-super-liqasina-vesiqe-qazanib-1024350",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "Azərbaycanın beynəlxalq axtarışa verdiyi şəxs Türkiyədə saxlanılıb 13:08 20 dekabr 2026",
-"url": "https://apa.az/hadise/azerbaycanin-beynelxalq-axtarisa-verdiyi-sexs-turkiyede-saxlanilib-1024344",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "Xalq rəssamı: Qarabağda dağıdılmış şəhər və kəndlərin fotoları bütün müəssisələrdə nümayiş etdirilməlidir 12:57 20 dekabr 2026",
-"url": "https://apa.az/incesenet/xalq-ressami-qarabagda-dagidilmis-seher-ve-kendlerin-fotolari-butun-muessiselerde-numayis-etdirilmelidir-1024342",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "Bakıda “Urbisid – Dağıdılmış şəhərlər” tarixi-bədii sərgisi - FOTOLENT 12:11 20 dekabr 2026",
-"url": "https://apa.az/unknown/bakida-urbisid-dagidilmis-seherler-tarixi-bedii-sergisi-fotolent-1024338",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "Prorektor: “Urbisid – Dağıdılmış şəhərlər” sərgisi Qarabağdan gətirilən artefaktlar, daşlar və xalçalar əsasında qurulub 11:40 20 dekabr 2026",
-"url": "https://apa.az/incesenet/prorektor-urbisid-dagidilmis-seherler-sergisi-qarabagdan-getirilen-artefaktlar-daslar-ve-xalcalar-esasinda-qurulub-1024328",
 "firstSeenBaku": "2026-12-20 17:46"
 },
 {
@@ -52,6 +374,56 @@
 ],
 "qafqazinfo": [
 {
+"title": "Kamran Əliyev Kəlbəcərə yeni hərbi prokuror təyin etdi",
+"url": "https://qafqazinfo.az/news/detail/kamran-eliyev-kelbecere-yeni-herbi-prokuror-teyin-etdi-532715",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Qlobal təşəbbüslərdən strateji tərəfdaşlıqlara - Azərbaycanın 23 illik xarici siyasət uğurları",
+"url": "https://qafqazinfo.az/news/detail/qlobal-tesebbuslerden-strateji-terefdasliqlara-azerbaycanin-23-illik-xarici-siyaset-ugurlari-532685",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Bakıda uşaqlar maşında “partladan” partladıb? - 3 avtomobil kül oldu",
+"url": "https://bax.tv/embed/230213.html",
+"firstSeenBaku": "2026-12-20 17:46"
+},
+{
+"title": "Bu gecə Azərbaycana qış fəsli daxil olur",
+"url": "https://qafqazinfo.az/news/detail/bu-gece-azerbaycana-qis-fesli-daxil-olur-532706",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Si Cinpin İlham Əliyevi təbrik etdi",
+"url": "https://qafqazinfo.az/news/detail/si-cinpin-ilham-eliyevi-tebrik-etdi-532683",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Bakıda gözlənilən yarmarka açıldı - Fotolar",
+"url": "https://qafqazinfo.az/news/detail/bakida-gozlenilen-yarmarka-acildi-fotolar-530098",
+"firstSeenBaku": "2026-12-21 02:49"
+},
+{
+"title": "Azərbaycan onlayn xidmətlər indeksində dünyada 11-ci yerdədir",
+"url": "https://qafqazinfo.az/news/detail/azerbaycan-onlayn-xidmetler-indeksinde-dunyada-11-ci-yerdedir-532688",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azərbaycanda rəqəmsal savadlılıq səviyyəsi açıqlandı",
+"url": "https://qafqazinfo.az/news/detail/azerbaycanda-reqemsal-savadliliq-seviyyesi-aciqlandi-532686",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "“Sabah” “İmişli”yə, “Qarabağ” isə “Şəfa”ya qarşı",
+"url": "https://qafqazinfo.az/news/detail/sabah-imisliye-qarabag-ise-sefaya-qarsi-532679",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Bakıda İstanbulun əyləncə ruhunu yaşadan restoran - Fotolar",
+"url": "https://qafqazinfo.az/news/detail/bakida-istanbulun-eylence-ruhunu-yasadan-restoran-fotolar-532675",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
 "title": "İlham Əliyev Pezeşkianla danışdı",
 "url": "https://qafqazinfo.az/news/detail/ilham-eliyev-pezeskianla-danisdi-532649",
 "firstSeenBaku": "2026-12-20 22:49"
@@ -60,130 +432,140 @@
 "title": "“İnqilab Məmmədov Azərbaycan futboluna ləkədir”",
 "url": "https://qafqazinfo.az/news/detail/inqilab-memmedov-azerbaycan-futboluna-lekedir-532648",
 "firstSeenBaku": "2026-12-20 22:49"
-},
-{
-"title": "Bakıda uşaqlar maşında “partladan” partladıb? - 3 avtomobil kül oldu",
-"url": "https://qafqazinfo.az/news/detail/bakida-usaqlar-masinda-partladan-partladib-3-avtomobil-kul-oldu-532626",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "Bakıda uşaqlar maşında “partladan” partladıb? - 3 avtomobil kül oldu",
-"url": "https://bax.tv/embed/230213.html",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "Ermənistanın işğal dövründəki əməlləri - Torpaqlarımızda mədəni irsimizin məhvi siyasəti",
-"url": "https://qafqazinfo.az/news/detail/ermenistanin-isgal-dovrundeki-emelleri-torpaqlarimizda-medeni-irsimizin-mehvi-siyaseti-532640",
-"firstSeenBaku": "2026-12-20 22:49"
-},
-{
-"title": "Bakıda gözlənilən yarmarka açıldı - Fotolar",
-"url": "https://qafqazinfo.az/news/detail/bakida-gozlenilen-yarmarka-acildi-fotolar-530098",
-"firstSeenBaku": "2026-12-21 02:49"
-},
-{
-"title": "4 yaşlı qız ağır yanıq xəsarətləri aldı - Sabirabaddan Bakıya gətirildi",
-"url": "https://qafqazinfo.az/news/detail/4-yasli-qiz-agir-yaniq-xesaretleri-aldi-sabirabaddan-bakiya-getirildi-532618",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "“Qırmızı bülleten”lə axtarılan 5 nəfər İstanbulda tutuldu - Aralarında azərbaycanlı da var",
-"url": "https://qafqazinfo.az/news/detail/qirmizi-bulletenle-axtarilan-5-nefer-istanbulda-tutuldu-aralarinda-azerbaycanli-da-var-532619",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "Bakıda “Urbisid – Dağıdılmış şəhərlər” tarixi-bədii sərgisi keçirilir - Fotolar",
-"url": "https://qafqazinfo.az/news/detail/bakida-urbisid-dagidilmis-seherler-tarixi-bedii-sergisi-kecirilir-fotolar-532611",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "Türkiyədə zəlzələ oldu - Naxçıvanda 4 bala qədər hiss edildi+Yenilənib",
-"url": "https://qafqazinfo.az/news/detail/turkiyede-zelzele-oldu-naxcivanda-4-bala-qeder-hiss-edildiyenilenib-532607",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "NATO-dan iri texnologiya şirkətlərinə çağırış - “Müharibəyə hazırlaşın”",
-"url": "https://qafqazinfo.az/news/detail/nato-dan-iri-texnologiya-sirketlerine-cagiris-muharibeye-hazirlasin-532606",
-"firstSeenBaku": "2026-12-20 11:05"
-},
-{
-"title": "Cennifer Lopez Bakıda konsert verəcək",
-"url": "https://qafqazinfo.az/news/detail/cennifer-lopez-bakida-konsert-verecek-532600",
-"firstSeenBaku": "2026-12-20 02:32"
 }
 ],
-"haqqin": [
+"caliber": [
 {
-"title": "Новость дня Телефонный разговор Алиева и Пезешкиана. Что обсудили?",
-"url": "https://haqqin.az/newsarchive/401845",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "Из пепла к возрождению: как Азербайджан возвращает жизнь освобожденным землям Обзор Теймура Атаева",
+"url": "https://caliber.az/post/iz-pepla-k-vozrozhdeniyu-kak-azerbajdzhan-vozvrashaet-zhizn-osvobozhdennym-zemlyam",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "Алиев решает вторую после Карабаха историческую задачу Главная тема 20 декабря 2026, 02:14 9758",
-"url": "https://haqqin.az/newsarchive/401777",
-"firstSeenBaku": "2026-12-20 02:32"
+"title": "Эфир меняет формат: что ждет азербайджанское телевидение Обзор Хазара Ахундова",
+"url": "https://caliber.az/post/efir-menyaet-format-chto-zhdet-azerbajdzhanskoe-televidenie",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "Багдад берет под контроль границы Иракского Курдистана",
-"url": "https://haqqin.az/newsarchive/401859",
-"firstSeenBaku": "2026-12-21 02:49"
+"title": "Азербайджан, Грузия и Турция намерены укреплять трёхстороннее парламентское сотрудничество ПОЛИТИКА 21 Декабря 2026 13:15 106",
+"url": "https://caliber.az/post/azerbajdzhan-gruziya-i-turciya-namereny-ukreplyat-tryohstoronnee-parlamentskoe-sotrudnichestvo",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "Американским сенаторам запретили служебные романы",
-"url": "https://haqqin.az/newsarchive/401850",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "ANAMA: От мин очищено 713,6 гектара КАРАБАХ 21 Декабря 2026 13:13 99",
+"url": "https://caliber.az/post/anama-ot-min-ochisheno-713-6-gektara",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Снегопад обесточил часть штата Вашингтон МИР 21 Декабря 2026 13:25 88",
+"url": "https://caliber.az/post/snegopad-obestochil-chast-shtata-vashington",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Президент Индонезии планирует посетить Азербайджан МИР 21 Декабря 2026 13:31 72",
+"url": "https://caliber.az/post/prezident-indonezii-planiruet-posetit-azerbajdzhan",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Замминистра: Россия инвестировала в Азербайджан около 12 млрд долларов ЭКОНОМИКА 21 Декабря 2026 12:48",
+"url": "https://caliber.az/post/zamministra-rossiya-investirovala-v-azerbajdzhan-okolo-12-mlrd-dollarov",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Драка из‑за девушки на концерте Jony в Баку? Возбуждено уголовное дело / Видео СОЦИУМ 21 Декабря 2026 12:33",
+"url": "https://caliber.az/post/draka-iz-za-devushki-na-koncerte-jony-v-baku",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "В Азербайджане построят новый дата-центр для ИИ и облачных технологий ЭКОНОМИКА 21 Декабря 2026 12:10",
+"url": "https://caliber.az/post/v-azerbajdzhane-postroyat-novyj-data-centr-dlya-ii-i-oblachnyh-tehnologij",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "В Азербайджане дан старт новому проекту по ветровой энергетике и ИИ ФОТО ЭКОНОМИКА 21 Декабря 2026 12:04",
+"url": "https://caliber.az/post/v-azerbajdzhane-dan-start-novomu-proektu-po-vetrovoj-energetike-i-ii",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "В Армении оппозиционер стал мэром РЕГИОН 21 Декабря 2026 12:01",
+"url": "https://caliber.az/post/v-armenii-oppozicioner-stal-merom",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Австрия хочет перенять цифровой опыт Азербайджана ЭКОНОМИКА 21 Декабря 2026 11:49",
+"url": "https://caliber.az/post/avstriya-hochet-perenyat-cifrovoj-opyt-azerbajdzhana",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Пашинян едет в Петербург РЕГИОН 21 Декабря 2026 11:22",
+"url": "https://caliber.az/post/pashinyan-edet-v-peterburg",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Мировые лидеры поздравляют президента Азербайджана ОБНОВЛЕНО ХРОНИКА 21 Декабря 2026 11:20",
+"url": "https://caliber.az/post/mirovye-lidery-pozdravlyayut-prezidenta-azerbajdzhana",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Токаев — Алиеву: В Казахстане Вас знают и уважают как надёжного друга ХРОНИКА 21 Декабря 2026 11:17",
+"url": "https://caliber.az/post/tokaev-alievu-v-kazahstane-vas-znayut-i-uvazhayut-kak-nadyozhnogo-druga",
+"firstSeenBaku": "2026-12-21 13:39"
 }
 ],
 "news.am": [
 {
-"title": "Ռոբերտ Քոչարյանի առողջական վիճակի շուրջ ստեղծված իրավիճակը դուրս է եկել իրավական գործընթացից և մարդկային նորմերի շրջանակներից. «Ուժեղ Հայաստան»",
-"url": "https://news.am/hy/news/1082528",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "Ադրբեջանը հայտարարել է, որ մինչև Սյունիք տանող ճանապարհի շինարարությունն ավարտվել է 97 տոկոսով",
+"url": "https://news.am/hy/news/1082585",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "00:25 Նյու Յորք նահանգի քաղաքն ու շրջանը դատի են տվել Թրամփին՝ Օնտարիո լիճը Ամերիկա լիճ վերանվանելու համար",
-"url": "https://news.am/hy/news/1082541",
-"firstSeenBaku": "2026-12-21 02:49"
+"title": "13:32 ԵՄ-ն նախատեսում է նոր վճար սահմանել արտասահմանյան առցանց խանութներից պատվիրված ապրանքների համար",
+"url": "https://news.am/hy/news/1082577",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "դեկտեմբերի 20 | 23:09 Կոնգրեսական Մասին Թրամփին մեղադրել է Իրանի դեմ պատերազմ սկսելով Սահմանադրությունը խախտելու մեջ",
-"url": "https://news.am/hy/news/1082530",
-"firstSeenBaku": "2026-12-21 02:49"
+"title": "13:28 Ռոբերտ Քոչարյանի հանդեպ Փաշինյանը վրեժխնդրությո՞ւն ունի. հարց՝ Ալեքսանյանին",
+"url": "https://news.am/hy/video/1082648",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "դեկտեմբերի 20 | 21:53 Իրանի և Ադրբեջանի նախագահները պայմանավորվել են հակազդել տարածաշրջանային կայունությանը սպառնացող սադրանքներին",
-"url": "https://news.am/hy/news/1082539",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "13:23 «Անօրինական որոշումներով կալանքի են տանում Ռոբերտ Քոչարյանին, որովհետեւ դա պահանջում է Փաշինյանը»",
+"url": "https://news.am/hy/video/1082645",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "դեկտեմբերի 20 | 21:32 Ղարաբաղն ազատագրած նախագահն այսօր խոշտանգվում է Ղարաբաղը հանձնողի ցուցումով. Միքայել Մինասյան",
-"url": "https://news.am/hy/news/1082537",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "13:14 Մեր երկրները բոլոր ուղղություններով ունեն ամուր փոխգործակցություն. Փաշինյանը՝ Վրաստանի գլխավոր դատախազին",
+"url": "https://news.am/hy/news/1082642",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "դեկտեմբերի 20 | 20:51 «Այլընտրանք Գերմանիայի համար» կուսակցության կառավարությունը չեղարկել է թեկնածուների՝ հակասահմանադրական կազմակերպություններին անդամակցելու ստուգումը",
-"url": "https://news.am/hy/news/1082510",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "12:55 Իրանը հայտարարել է, որ Ադրբեջանի հետ շփումներում բարձրացնում է լուծում պահանջող հարցեր",
+"url": "https://news.am/hy/news/1082632",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "դեկտեմբերի 20 | 20:35 Շվեյցարիայում կառավարությանը մեղադրել են ավելի քան 100 հազար հայերի՝ Ղարաբաղ վերադարձնելու հարցում անգործության մեջ",
-"url": "https://news.am/hy/news/1082526",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "12:32 Ադրբեջանgիների կողմից Կավաքավանքը երկրորդ անգամ ենթարկվել է վшնդшլիզմի",
+"url": "https://news.am/hy/news/1082627",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "դեկտեմբերի 20 | 20:30 Style Հայաստանը կհյուրընկալի «Մանկական Եվրատեսիլ 2027»-ը, Մաշա Մուրադյանն ամուսնալուծվել է, Անի Երանյանն ու Մհեր Բաղդասարյանը ցուցադրել են ամուսնական մատանիները. Instagram",
-"url": "https://style.news.am/hy/news/120698",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "11:55 Ադրբեջանցի դիվերսանտը պահվում է 32 ք/մ մակերեսով հարմարավետ խցում, իսկ Ռոբերտ Քոչարյանը՝ 7 ք/մ-ում",
+"url": "https://news.am/hy/news/1082607",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "դեկտեմբերի 20 | 20:08 Ալիևն ու Փեզեշքիանը հեռախոսով քննարկել են «Հյուսիս–Հարավ» միջանցքն ու Աղբենդ–Քելալե կամրջի բացումը",
-"url": "https://news.am/hy/news/1082521",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "11:41 Ալկոհոլի սպառման վարկանիշային աղյուսակը. ի՞նչ ցուցանիշներ է գրանցել Հայաստանը",
+"url": "https://news.am/hy/news/1082599",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "դեկտեմբերի 20 | 20:06 ՆԱՏՕ-ն չի տեսնում նշաններ, որ Ռուսաստանն անհապաղ հարձակման է պատրաստվում",
-"url": "https://news.am/hy/news/1082506",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "11:37 Երևանում 2027-ին կանցկացվեն ևս 51 կմ նոր ավտոբուսային գծեր. Ավինյան",
+"url": "https://news.am/hy/news/1082600",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "11:32 Թրամփի ազգականները նացիստական կուսակցության անդամ են եղել. Bild",
+"url": "https://news.am/hy/news/1082580",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
 "title": "Օպերացիա սչմ. Փաշինյանը խորոված է արել",
@@ -206,44 +588,149 @@
 "firstSeenBaku": "2026-12-20 17:46"
 },
 {
-"title": "Միջադեպ Երևանի կենտրոնում. դանակшհարված 3 երիտասարդներ տեղափոխվել են հիվանդանոց Այսօր դեկտեմբերի 20-ին, միջադեպ է տեղի ունեցել Երևանի կենտրոնում։ Ժամը 05:50-ի սահմաններում դեկտեմբերի 20, 12:53",
+"title": "Միջադեպ Երևանի կենտրոնում. դանակшհարված 3 երիտասարդներ տեղափոխվել են հիվանդանոց դեկտեմբերի 20, 12:53",
 "url": "https://news.am/hy/news/1082464",
 "firstSeenBaku": "2026-12-20 17:46"
+},
+{
+"title": "Հայաստանում կացության կարգավիճակ ունեցող օտարերկրյացիները կարող են օգտվել սոցիալական մի շարք երաշխիքներից դեկտեմբերի 21, 10:52",
+"url": "https://news.am/hy/news/1082589",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Վաշինգտոնի Աստվածաշնչի թանգարանում կգործի հայկական ժառանգության մշտական ցուցադրություն. ստորագրվել է համաձայնագիր Հայաստանի Հանրապետության և Վաշինգտոնի Աստվածաշնչի թանգարանի ներկայացուցիչները հայտարարում դեկտեմբերի 21, 08:17",
+"url": "https://news.am/hy/news/1082554",
+"firstSeenBaku": "2026-12-21 13:39"
 }
 ],
 "armenpress-hy": [
 {
-"title": "Թուրքիայում տեղի ունեցած երկրաշարժը զգացվել է նաև Հայաստանի տարածքում 02:08, 20 դեկտեմբերի",
-"url": "https://armenpress.am/hy/article/1268780",
-"firstSeenBaku": "2026-12-20 02:32"
+"title": "Վրաստան Հայաստանի վարչապետն ընդունել է Վրաստանի գլխավոր դատախազին Հայաստանի վարչապետ Նիկոլ Փաշինյանն ընդունել է Վրաստանի գլխավոր դատախազ Գիորգի Գվարաքիձեին։Ինչպես «Արմենպրես»-ը տեղեկանում է ՀՀ վարչապետի աշխատակազմի տարածած հաղ... 13:16, 21 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1268843",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "18:53, 20 դեկտեմբերի «Հայաստան» դաշինքը պնդում է, որ Ռոբերտ Քոչարյանի առողջական վիճակն անհամատեղելի է կալանքի հետ",
-"url": "https://armenpress.am/hy/article/1268795",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "Հայաստան Հակակոռուպցիոն կոմիտեն մանրամասներ է հայտնում Սամվել Բալասանյանի նկատմամբ հարուցված քրեական վարույթի նախաքննությունից 12:57, 21 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1268841",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "18:34, 20 դեկտեմբերի Գևորգ Ղազարյանը ֆուտբոլասերներին կոչ է անում միանալ ՀՖՖ նախագահի ընտրություններին ընդառաջ կազմակերվող խաղաղ երթին",
-"url": "https://armenpress.am/hy/article/1268794",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "Երևան Ավտոբուսային գոտիների խախտումների համար տուգանքները կվերանայվեն. Տիգրան Ավինյան 12:41, 21 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1268837",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "17:19, 20 դեկտեմբերի Հռոմի պապը հույս է հայտնել, որ Ռուսաստանի և Ուկրաինայի միջև Սուրբ Ծննդյան հրադադարը կհանգեցնի կայուն խաղաղության",
-"url": "https://armenpress.am/hy/article/1268792",
-"firstSeenBaku": "2026-12-20 17:46"
+"title": "Երևան Երևանի 49-րդ մանկապարտեզում բռնության դեպքի առնչությամբ աշխատանքից ազատվել են դաստիարակն ու տնօրենը 13:06, 21 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1268842",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "16:46, 20 դեկտեմբերի Առաջիկա օրերին Հայաստանում սպասվում է առանց տեղումների եղանակ, օդի ջերմաստիճանն էապես չի փոխվի",
-"url": "https://armenpress.am/hy/article/1268790",
-"firstSeenBaku": "2026-12-20 17:46"
+"title": "Երևան 2027 թվականին Երևանում կներդրվի 51 կմ առանձնացված ավտոբուսային գոտի. դրանք կվերաբերեն 81 երթուղիներից 77-ին 12:13, 21 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1268831",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Լուսանկար Ֆուտբոլի երկրպագուների կազմակերպած միասնական երթը դեպի Հայաստանի ֆուտբոլի ֆեդերացիայի գրասենյակ 12:26, 21 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1268834",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Տեսանյութ Ավտոբուսային նոր գոտիներ Երևանում. ի՞նչ է փոխվելու 2027-ին 11:01, 21 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1268816",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Տեսանյութ Այս քանակի աղ ու ավազ, տեխնիկա Երևանում երբևէ չի եղել. Ավինյանը ձնամաքրման աշխտանքների մասին 10:47, 21 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1268812",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
 "title": "Հայաստան Կապահովվի նոր տարկետման համակարգի կիրարկումը. ուսումն ավարտելուց հետո առնվազն 3 տարի պետք է աշխատել ՀՀ-ում Հայաստանի կրթության և գիտության ոլորտում բացառիկ նվաճում ունեցող քաղաքացիներին պարտադիր զինվորական ծառայության զորակոչից ազատելու գործընթացի կատարելագործմամբ պա... 17:08, 29 հոկտեմբերի",
 "url": "https://armenpress.am/hy/article/1264247",
 "firstSeenBaku": "2026-12-20 17:46"
+},
+{
+"title": "Մշակույթ Վաշինգտոնի Աստվածաշնչի թանգարանում կգործի հայկական հոգևոր ու պատմական ժառանգության մշտական ցուցադրություն 09:19, 21 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1268800",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Սպորտ Արագ և կայծակնային շախմատի աշխարհի առաջնությունում Հայաստանն ունի 8 մասնակից 10:11, 21 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1268806",
+"firstSeenBaku": "2026-12-21 13:39"
 }
 ],
 "armenpress-en": [
+{
+"title": "Armenian Prime Minister meets Georgian Prosecutor General 13:21, 21 December",
+"url": "https://armenpress.am/en/article/1268843",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Yerevan to introduce over 50 km of dedicated bus lanes in 2027 12:21, 21 December",
+"url": "https://armenpress.am/en/article/1268831",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Yerevan Yerevan Traffic Management Center director named 11:51, 21 December",
+"url": "https://armenpress.am/en/article/1268825",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Social issues Foreign citizens with residence status in Armenia eligible for various social benefits 11:31, 21 December",
+"url": "https://armenpress.am/en/article/1268822",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Yerevan Yerevan City Hall says snow-clearing operations were carried out as planned 11:10, 21 December",
+"url": "https://armenpress.am/en/article/1268817",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Azerbaijan Iran, Azerbaijan presidents stress stronger ties in phone call 10:28, 21 December",
+"url": "https://armenpress.am/en/article/1268808",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "11:05 Yerevan City Hall presents new bus routes planned for 2027",
+"url": "https://armenpress.am/en/article/1268816",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "11:04 Extraordinary session of Armenia's parliament",
+"url": "https://armenpress.am/en/article/1268815",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "10:16 Armenia to have eight chess players in World Rapid and Blitz Championships",
+"url": "https://armenpress.am/en/article/1268806",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Photos Football fans take part in united march to Football Federation of Armenia office organized by First Armenian Front (FAF) fan initiative 12:32, 21 December",
+"url": "https://armenpress.am/en/article/1268834",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Videos Avinyan says Yerevan has never had more resources for snow clearing 10:56, 21 December",
+"url": "https://armenpress.am/en/article/1268812",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Videos Yerevan official denies mismanagement of snow-clearing operations 10:39, 21 December",
+"url": "https://armenpress.am/en/article/1268809",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Videos Yerevan City Hall executive meeting 09:52, 21 December",
+"url": "https://armenpress.am/en/article/1268804",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Culture Armenian Christian Heritage Endowment established at Museum of the Bible 09:28, 21 December",
+"url": "https://armenpress.am/en/article/1268800",
+"firstSeenBaku": "2026-12-21 13:39"
+},
 {
 "title": "China Armenian Investigative Committee staff attend training on combating cross-border crime in China 16:00, 5 November",
 "url": "https://armenpress.am/en/article/1264888",
@@ -262,41 +749,41 @@
 "firstSeenBaku": "2026-12-20 22:49"
 },
 {
-"title": "«Քոչարյանի առողջական վիճակն անհամատեղելի է կալանքի հետ». «Հայաստան» դաշինք",
-"url": "https://www.azatutyun.am/a/33924513.html",
-"firstSeenBaku": "2026-12-20 22:49"
-},
-{
-"title": "Հռոմի պապը հույս է հայտնել, որ Ուկրաինայում ամանորյա հրադադարը կվերածվի վերջնական խաղաղության",
-"url": "https://www.azatutyun.am/a/hromi-papy-houys-e-haytnel-or-oukrainayoum-amanorya-hradadary-kveratsvi-verjnakan-khaghaghoutyan/33924476.html",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
 "title": "Երևանի քաղաքապետարանը «Մուլտի ուելնես»-ի շարժական գույքն օգտագործում է առանց հիմքերի",
 "url": "https://www.azatutyun.am/a/33906799.html",
 "firstSeenBaku": "2026-12-20 17:46"
 },
 {
-"title": "2 Երկրաշարժ Թուրքիայում, զգացվել է նաև Հայաստանի տարածքում",
+"title": "1 Երկրաշարժ Թուրքիայում, զգացվել է նաև Հայաստանի տարածքում",
 "url": "https://www.azatutyun.am/a/erkrasharzh-tourkiayoum-zgatsvel-e-naev-hayastanoum/33924361.html",
 "firstSeenBaku": "2026-12-20 11:05"
 }
 ],
 "tert": [
 {
-"title": "Հայաստանում կալանքը վերածվում է մարդու կյանքի համար իրական uպառնալիքի՝ պատշաճ բժշկական օգնության մեխանիզմների իսպառ բացակայության պայմաններում. «Ուժեղ Հայաստան»-ի հայտարարությունը՝ Քոչարյանի առողջական վիճակի վատթարացման վերաբերյալ",
-"url": "https://www.tert.am/am/news/2026/12/20/strong-armenia-kocharyan/4294714",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "Մայամիի պատրանքը՝ Օսլոյի գործընթացի հայելում. հռչակագրային խաղաղության իրավական բացերն ու աշխարհաքաղաքական ռիսկերը. Իրանի հարցերով փորձագետ",
+"url": "https://www.tert.am/am/news/2026/12/21/mayami-oslo/4294738",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "Ռոբերտ Քոչարյանը պետք է անհապաղ ազատ արձակվի. Ղարաբաղն ազատագրած նախագահն այսօր խnշտանգվում է Ղարաբաղը հանձնողի ցուցումով. Միքայել Մինասյան",
-"url": "https://www.tert.am/am/news/2026/12/20/mikayel-minasyan/4294716",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "«Զանգեզուրի միջանցք» տանող ավտոճանապարհի շինարարությունն ավարտվել է 97 տոկոսով. Ադրբեջանի պետական գործակալություն",
+"url": "https://www.tert.am/am/news/2026/12/21/zangezur-road/4294745",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "Ալիևը և Փեզեշքիանը անդրադարձել են «Հյուսիս-Հարավ» տրանսպորտային միջանցքի նախագծի իրականացմանը",
-"url": "https://www.tert.am/am/news/2026/12/20/azerbaijan-iran/4294709",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "Երևանում 2027-ին կանցկացվեն նոր ավտոբուսային գծեր",
+"url": "https://www.tert.am/am/news/2026/12/21/yerevan-bus/4294744",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Երևանի քաղաքապետարանի համաձայնությունը վստահորեն չունեք՝ հիմնանորոգված կամ միջին նորոգված ճանապարհները քանդելու հետ կապված, եթե դա աշխարհացունց վթար չի. Ավինյան",
+"url": "https://www.tert.am/am/news/2026/12/21/tigran-avinyan/4294730",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "4 մլն դոլար՝ Վաշինգտոնի Աստվածաշնչի թանգարանում հայկական հոգևոր ու պատմական ժառանգության մշտական ցուցադրության համար",
+"url": "https://www.tert.am/am/news/2026/12/21/arm-vashington/4294721",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
 "title": "Երևանում շինաշխատանքների ժամանակ 19-րդ հարկից ընկած և մահացшծ 20-ամյա երիտասարդի ձերբակալված եղբայրն ազատ է արձակվել. փաստաբան",
@@ -309,12 +796,22 @@
 "firstSeenBaku": "2026-12-20 17:46"
 },
 {
-"title": "Մեղրի-Երևան ավտոճանապարհին 48-ամյա վարորդը «Iveco» բեռնատարով կողաշրջվել է․ կա վիրավnր",
-"url": "https://www.tert.am/am/news/2026/12/20/iveco-meghri-yerevan/4294713",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "Վրաստանի գլխավոր դատախազը Փաշինյանի հետ հանդիպման ժամանակ նշել է, որ երկու երկրների միջև առկա բարեկամական հարաբերությունները նպաստում են նաև դատախազությունների միջև արդյունավետ համագործակցության",
+"url": "https://www.tert.am/am/news/2026/12/21/pashinyan-giorgi/4294772",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Ֆինանսական գրագիտության դասընթացներ Երևանի 10 շախմատի դպրոցում․ Իդրամ և IDBank (լուսանկարներ)",
+"url": "https://www.tert.am/am/news/2026/12/21/idbank-armenia/4294734",
+"firstSeenBaku": "2026-12-21 13:39"
 }
 ],
 "hetq": [
+{
+"title": "Գործակարգավարական խորհրդակցություն՝ Երևանի քաղաքապետարանում 10:12, 21 դեկտեմբերի",
+"url": "https://hetq.am/hy/article/186434",
+"firstSeenBaku": "2026-12-21 13:39"
+},
 {
 "title": "Հոսանքազրկումներ՝ Երևանում և մարզերում 22:00, 20 դեկտեմբերի",
 "url": "https://hetq.am/hy/article/186430",
@@ -324,16 +821,6 @@
 "title": "Քոչարյանի առողջական վիճակը վատթարացել է․ «Հայաստան» դաշինքի հայտարարությունը 20:30, 20 դեկտեմբերի",
 "url": "https://hetq.am/hy/article/186432",
 "firstSeenBaku": "2026-12-20 22:49"
-},
-{
-"title": "Հայաստանի տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ 10:24, 20 դեկտեմբերի",
-"url": "https://hetq.am/hy/article/186422",
-"firstSeenBaku": "2026-12-20 11:05"
-},
-{
-"title": "Երկրաշարժ Թուրքիայում. ցնցումները զգացվել են Երևանում և Հայաստանի մարզերում 02:23, 20 դեկտեմբերի",
-"url": "https://hetq.am/hy/article/186421",
-"firstSeenBaku": "2026-12-20 02:32"
 },
 {
 "title": "Վերաքննիչ դատարանն ուժի մեջ է թողել Արցախի ներկայացուցչության շենքի գրանցումն անվավեր ճանաչելու վճիռը 22:47, 12 դեկտեմբերի",
@@ -353,54 +840,44 @@
 "firstSeenBaku": "2026-12-20 22:49"
 },
 {
-"title": "Նիկոլ Փաշինյանին Էրդողանն ու Ալիևը ապաստան կտան, բա մյուսնե՞րը. բոլորը պատասխան...",
+"title": "Հենց Փաշինյանի քարոզչական թեզերն են աշխատում խաղաղության դեմ",
+"url": "https://hraparak.am/am/post/58c6da06b5920aa1a8cfc4540196ddf7",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Ադրբեջանցի դիվերսանտը պահվում է 32 ք/մ մակերեսով հարմարավետ...",
+"url": "https://hraparak.am/am/post/75153bbc36878da2fe8cca5a62a6e660",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Մարիամ Փաշինյանի նոր ֆոտոշարքը",
+"url": "https://hraparak.am/am/post/cc01c4e84ffe553d4dba03ea03383b4c",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Նիկոլ Փաշինյանին Էրդողանն ու Ալիևը ապաստան կտան, բ...",
 "url": "https://hraparak.am/am/post/04842c6f253f8fbd009df196dd379143",
 "firstSeenBaku": "2026-12-21 02:49"
-},
-{
-"title": "Ադրբեջանցուն գուրգուրում են, իսկ Քոչարյանին մեր միջնորդությա...",
-"url": "https://hraparak.am/am/post/cee6f0a08b36631a3f52375088d165ed",
-"firstSeenBaku": "2026-12-20 22:49"
-},
-{
-"title": "ՆԱՏՕ-ն խոշոր ընկերություններին կոչ է անում պատրաստվել հնարավ...",
-"url": "https://hraparak.am/am/post/a534b38d7891387d003044d798dfe219",
-"firstSeenBaku": "2026-12-20 22:49"
 }
 ],
 "1in": [
 {
-"title": "Բաքվին՝ ճանապարհային քարտեզ, Երևանին՝ վերջնագիր Հեղինակ՝ Արամ Ամատունի 18:00 2026.12.20",
-"url": "https://www.1in.am/3792369.html",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "Կարապետյանների ութհարկանի շենքի ճարտարապետը Փաշինյանն է Հեղինակ՝ Արամ Ամատունի 13:00 2026.12.21",
+"url": "https://www.1in.am/3792551.html",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "Թրամփի գործոնով պայմանավորված՝ Ռուսաստանի արձագանքը Մայամիի հռչակագրին կլինի բավականին «ըմբռնողական» Հեղինակ՝ Ռուբեն Մեհրաբյան 22:00 2026.12.20",
+"title": "Թրամփի գործոնով պայմանավորված՝ Ռուսաստանի արձագանքը Մայամիի հռչակագրին կլինի բավականին «ըմբռնողական»",
 "url": "https://www.1in.am/3792157.html",
 "firstSeenBaku": "2026-12-20 22:49"
 },
 {
-"title": "Երևանում անցկացվել է «Ապաինստիտուցիոնալացում 3.0» լաբորատորիան",
-"url": "https://www.1in.am/3792300.html",
-"firstSeenBaku": "2026-12-21 02:49"
+"title": "Ամանորյա բլուզից մինչև Լատվիային ուղղված սպառնալիք․ Մարգարիտա Սիմոնյանի նոր սկանդալը",
+"url": "https://www.1in.am/3792454.html",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "Ալիևի «միջանցքի» հնգամյա պատմությունը",
-"url": "https://www.1in.am/3792240.html",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "Վանաձորի դիմակայությունը լինելու է Երևանի ընտրությունների փորձաքարը",
-"url": "https://www.1in.am/3792153.html",
-"firstSeenBaku": "2026-12-20 22:49"
-},
-{
-"title": "Առաջիկա օրերին Հայաստանում սպասվում է առանց տեղումների եղանակ, օդի ջերմաստիճանն էապես չի փոխվի Հայաստանի ամբողջ տարածքում դեկտեմբերի 21-25-ը սպասվում է առանց տեղումների եղանակ: Այդ մասին հայտնում է Հիդրոօդերևութաբանության և մոնիթորինգի կենտրոնը։ Քամին՝ հյուսիսարևմտյան՝ … 23:20 2026.12.20",
-"url": "https://www.1in.am/3792375.html",
-"firstSeenBaku": "2026-12-20 22:49"
-},
-{
-"title": "Ալիևը և Փեզեշքիանը հեռախոսազրույց են ունեցել 22:50 2026.12.20",
+"title": "Ալիևը և Փեզեշքիանը հեռախոսազրույց են ունեցել",
 "url": "https://www.1in.am/3792403.html",
 "firstSeenBaku": "2026-12-21 02:49"
 },
@@ -415,29 +892,19 @@
 "firstSeenBaku": "2026-12-21 02:49"
 },
 {
-"title": "Երևանում մթնոլորտային օդի որակը դեկտեմբերի 9-15-ը․ ամփոփ տվյալներ",
-"url": "https://www.1in.am/3792424.html",
-"firstSeenBaku": "2026-12-21 02:49"
+"title": "Հայաստանում կացության կարգավիճակ ունեցող օտարերկրյա քաղաքացիները կարող են օգտվել ՀՀ օրենքներով նախատեսված սոցիալական մի շարք երաշխիքներից",
+"url": "https://www.1in.am/3792491.html",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "Գևորգ Ղազարյանը ֆուտբոլասերներին կոչ է անում միանալ ՀՖՖ նախագահի ընտրություններին ընդառաջ կազմակերվող խաղաղ երթին",
-"url": "https://www.1in.am/3792384.html",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "Հուսով եմ՝ թերուս պատգամավորները կամ անորակ թերթոնները սենսացիա չեն սարքի. Ռուբինյանը՝ Ղազարյանին",
+"url": "https://www.1in.am/3792530.html",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
-"title": "Հռոմի պապը հույս է հայտնել, որ Ռուսաստանի և Ուկրաինայի միջև Սուրբ Ծննդյան հրադադարը կհանգեցնի կայուն խաղաղության",
-"url": "https://www.1in.am/3792378.html",
-"firstSeenBaku": "2026-12-20 22:49"
-},
-{
-"title": "Երևանում դանակահարություն է տեղի ունեցել․ կա 3 վիրավոր",
-"url": "https://www.1in.am/3792321.html",
-"firstSeenBaku": "2026-12-20 22:49"
-},
-{
-"title": "Օպերացիա սչմ․ Նիկոլ Փաշինյանը տեսանյութ է հրապարակել",
-"url": "https://www.1in.am/3792372.html",
-"firstSeenBaku": "2026-12-20 22:49"
+"title": "Արագ և կայծակնային շախմատի աշխարհի առաջնությունում Հայաստանն ունի 8 մասնակից",
+"url": "https://www.1in.am/3792479.html",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
 "title": "ԱՄՆ-ն փորձելու է ռազմական հավասար հնարավորություններ ստեղծել Երևանի և Բաքվի համար",
@@ -445,9 +912,24 @@
 "firstSeenBaku": "2026-12-20 11:05"
 },
 {
+"title": "Վանաձորի դիմակայությունը լինելու է Երևանի ընտրությունների փորձաքարը",
+"url": "https://www.1in.am/3792153.html",
+"firstSeenBaku": "2026-12-20 22:49"
+},
+{
 "title": "Հայաստանի ապագան կերտում են ոչ թե հեռվից խորհուրդ տվողները, այլ այստեղ ապրողներն ու աշխատողները",
 "url": "https://www.1in.am/3789746.html",
 "firstSeenBaku": "2026-12-21 02:49"
+},
+{
+"title": "2026-12-20 Բաքվին՝ ճանապարհային քարտեզ, Երևանին՝ վերջնագիր",
+"url": "https://www.1in.am/3792369.html",
+"firstSeenBaku": "2026-12-20 22:49"
+},
+{
+"title": "2026-12-20 Վաշինգտոնում թիրախավորել են Հայաստանի առևտուրն Իրանի հետ",
+"url": "https://www.1in.am/3792255.html",
+"firstSeenBaku": "2026-12-20 17:46"
 }
 ],
 "civilnet": [
@@ -514,9 +996,39 @@
 "firstSeenBaku": "2026-12-21 02:49"
 },
 {
+"title": "EU Statement in response to the address by the Special Representative of the OSCE CiO for the Promotion of Dialogue and Confidence-building, OSCE Permanent Council No. 1591 - Vienna, 17 December 2026",
+"url": "https://www.eeas.europa.eu/delegations/vienna-international-organisations/eu-statement-response-address-special-representative-osce-cio-promotion-dialogue-and-confidence_en",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "EU Statement on the Russian Federation’s ongoing aggression against Ukraine, OSCE Permanent Council No. 1591 - Vienna, 17 December 2026",
+"url": "https://www.eeas.europa.eu/delegations/vienna-international-organisations/eu-statement-russian-federations-ongoing-aggression-against-ukraine-osce-permanent-council-no-1591_en",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "EU Statement in response to the Presentations by the Chairs of the Three Committees, OSCE Permanent Council No. 1591 - Vienna, 17 December 2026",
+"url": "https://www.eeas.europa.eu/delegations/vienna-international-organisations/eu-statement-response-presentations-chairs-three-committees-osce-permanent-council-no-1591-vienna-17_en",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "EU INTERPRETATIVE STATEMENT UNDER PARAGRAPH IV.1(A)6 OF THE OSCE RULES OF PROCEDURE, OSCE Permanent Council No. 1591 - Vienna, 17 December 2026",
+"url": "https://www.eeas.europa.eu/delegations/vienna-international-organisations/eu-interpretative-statement-under-paragraph-iv1a6-osce-rules-procedure-osce-permanent-council-no-0_en",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "EU INTERPRETATIVE STATEMENT UNDER PARAGRAPH IV.1(A)6 OF THE OSCE RULES OF PROCEDURE, OSCE Permanent Council No. 1591 - Vienna, 17 December 2026",
+"url": "https://www.eeas.europa.eu/delegations/vienna-international-organisations/eu-interpretative-statement-under-paragraph-iv1a6-osce-rules-procedure-osce-permanent-council-no_en",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
 "title": "Jordan: Joint Statement by HR/VP Kallas and Commissioners Šuica and Lahbib on latest executions",
 "url": "https://www.eeas.europa.eu/eeas/jordan-joint-statement-hrvp-kallas-and-commissioners-suica-and-lahbib-latest-executions_en",
 "firstSeenBaku": "2026-12-20 17:46"
+},
+{
+"title": "European Peace Facility: Council adopts €20 million package to support the Army of the Republic of North Macedonia",
+"url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/european-peace-facility-council-adopts-20-million-package-to-support-the-army-of-the-republic-of-north-macedonia/?utm_source=brevo&utm_medium=email&utm_campaign=AUTOMATED%20-%20Alert%20-%20Newsletter&utm_id=3318",
+"firstSeenBaku": "2026-12-21 13:39"
 }
 ],
 "eeas-azerbaijan": [
@@ -689,6 +1201,28 @@
 "firstSeenBaku": "2026-12-20 17:46"
 }
 ],
+"armenianweekly": [
+{
+"title": "Joint statement on passport rights for displaced Artsakh Armenians",
+"url": "https://armenianweekly.com/2026/12/17/joint-statement-on-passport-rights-for-displaced-artsakh-armenians/comment-page-1/",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Greater Boston Armenians donate rehab equipment to Soldier’s Home",
+"url": "https://armenianweekly.com/2026/12/18/greater-boston-armenians-donate-rehab-equipment-to-soldiers-home/comment-page-1/",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "A renewed opposition front takes shape in Armenia",
+"url": "https://armenianweekly.com/2026/12/17/a-renewed-opposition-front-takes-shape-in-armenia/comment-page-1/",
+"firstSeenBaku": "2026-12-21 13:39"
+},
+{
+"title": "Why hundreds of Harvard students are studying Armenia",
+"url": "https://armenianweekly.com/2026/12/02/why-hundreds-of-harvard-students-are-studying-armenia/comment-page-1/",
+"firstSeenBaku": "2026-12-21 13:39"
+}
+],
 "armenian-assembly": [
 {
 "title": "ARMENIAN ASSEMBLY OF AMERICA",
@@ -710,53 +1244,6 @@
 {
 "title": "Armenian National Committee-International",
 "url": "https://www.arfd.am/eng/news_cats/armenian-national-committee-international/",
-"firstSeenBaku": "2026-12-20 17:46"
-}
-],
-"301am": [
-{
-"title": "FREE ARMENIAN HOSTAGES",
-"url": "https://www.301.am/free-armenian-hostages/",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "Armenians in Iran: Centuries of History and Community",
-"url": "https://www.301.am/2026/04/02/armenians-in-iran-centuries-of-history-and-community/",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "A Relic That Survived the Armenian Genocide",
-"url": "https://www.301.am/2026/04/24/a-relic-that-survived-the-armenian-genocide/",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "Ajapahyans: The Final Remnants of Armenian Royalty",
-"url": "https://www.301.am/2025/06/28/ajapahyans-the-final-remnants-of-armenian-royalty/",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "First-Ever Mayoral Primary Elections in Armenia Elect New Gyumri Interim Mayor",
-"url": "https://www.301.am/2024/12/11/first-ever-mayoral-primary-elections-in-armenia-elect-new-gyumri-interim-mayor/",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "Yerevan’s Urban Chaos as a Tool of Social Control",
-"url": "https://www.301.am/2026/11/13/yerevans-urban-chaos-as-a-tool-of-social-control/",
-"firstSeenBaku": "2026-12-21 02:49"
-},
-{
-"title": "Armenian Who Got Lost Was Tortured to Death in Baku; Armed Azerbaijani Who Shot Mother May Have Gotten Lost, Pashinyan Says",
-"url": "https://www.301.am/2026/10/08/azerbaijan-tortured-armenian-who-got-lost-across-border-while-pashinyan-suggests-armed-azerbaijani-soldier-may-have-done-the-same/",
-"firstSeenBaku": "2026-12-21 02:49"
-},
-{
-"title": "Azerbaijan Lectures Armenia About Peace While Armenians Are Shot in Shaki and Held Hostage in Baku",
-"url": "https://www.301.am/2026/10/02/azerbaijan-lectures-armenia-about-peace-while-armenians-are-shot-in-shaki-and-held-hostage-in-baku/",
-"firstSeenBaku": "2026-12-20 17:46"
-},
-{
-"title": "Pashinyan-Ordered Church Report Uses Disputed Allegations to Build Case for Leadership Change",
-"url": "https://www.301.am/2026/09/25/pashinyan-ordered-church-report-uses-disputed-allegations-to-build-case-for-leadership-change/",
 "firstSeenBaku": "2026-12-20 17:46"
 }
 ],
@@ -785,6 +1272,11 @@
 "title": "Will Trump or Pashinyan invite Moscow to join TRIPP? Will Russian border guards stay after 2029? Alpha News Room 18.12.2026",
 "url": "https://alphanews.am/en/21400-2/",
 "firstSeenBaku": "2026-12-21 02:49"
+},
+{
+"title": "“Robert Kocharyan must be released immediately!”: Armenia Alliance December 21 2026, 09:40",
+"url": "https://alphanews.am/en/robert-kocharyan-must-be-released-immediately-armenia-alliance/",
+"firstSeenBaku": "2026-12-21 13:39"
 },
 {
 "title": "“Our staff are closely monitoring the situation in all countries, including Armenia”: head of Council of Europe Congress October 29 2026, 17:10",
