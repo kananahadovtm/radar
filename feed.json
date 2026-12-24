@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-24T17:55:35.260735+00:00",
-"generatedAtBaku": "2026-12-24 21:55",
+"generatedAt": "2026-12-24T23:14:52.640992+00:00",
+"generatedAtBaku": "2026-12-25 03:14",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,25 +9,25 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 74,
+"bagramyan26": 57,
 "HRAPARAKAM": 10,
-"ArmenianVendetta": 15,
-"caucasar": 8
+"ArmenianVendetta": 14,
+"caucasar": 6
 },
 "pages": {
 "apa": 24,
-"qafqazinfo": 25,
-"haqqin": 9,
-"news.am": 39,
+"qafqazinfo": 26,
+"haqqin": 5,
+"news.am": 37,
 "armenpress-hy": 18,
-"armenpress-en": 31,
-"azatutyun": 11,
-"tert": 17,
+"armenpress-en": 30,
+"azatutyun": 12,
+"tert": 14,
 "hetq": 8,
-"hraparak": 9,
-"1in": 16,
+"hraparak": 7,
+"1in": 17,
 "primeminister": 0,
-"civilnet": 9,
+"civilnet": 11,
 "oc-media": 4,
 "jam-news": 1,
 "eeas-press": 0,
@@ -39,13 +39,13 @@
 "un-press": 0,
 "un-azerbaijan": 2,
 "un-armenia": 2,
-"armenianweekly": 9,
+"armenianweekly": 12,
 "armenian-assembly": 0,
 "arfd": 1,
-"301am": 9,
-"alphanews": 13
+"301am": 10,
+"alphanews": 12
 },
-"search": 274
+"search": 280
 },
 "errors": {
 "azertag": "403 Client Error: Forbidden for url: https://azertag.az/",
@@ -57,8 +57,6 @@
 "undp-azerbaijan": "403 Client Error: Forbidden for url: https://www.undp.org/azerbaijan",
 "undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia",
 "asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/",
-"search:European Parliament Azerbaijan": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=European+Parliament+Azerbaijan+when%3A2d&hl=en&gl=US&ceid=US:en",
-"search:PACE Azerbaijan": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=PACE+Azerbaijan+when%3A2d&hl=en&gl=US&ceid=US:en",
-"search:OSCE Azerbaijan": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=OSCE+Azerbaijan+when:2d&hl=en-US&gl=US&ceid=US:en"
+"search:European Parliament Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=European+Parliament+Armenia+when:2d&hl=en-US&gl=US&ceid=US:en"
 }
 }
