@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-24T03:42:01.451783+00:00",
-"generatedAtBaku": "2026-12-24 07:42",
+"generatedAt": "2026-12-24T10:55:52.260730+00:00",
+"generatedAtBaku": "2026-12-24 14:55",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,46 +9,46 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 50,
-"HRAPARAKAM": 0,
-"ArmenianVendetta": 8,
-"caucasar": 6
+"bagramyan26": 71,
+"HRAPARAKAM": 8,
+"ArmenianVendetta": 15,
+"caucasar": 8
 },
 "pages": {
-"apa": 25,
-"qafqazinfo": 19,
-"haqqin": 4,
-"news.am": 26,
-"armenpress-hy": 10,
-"armenpress-en": 22,
-"azatutyun": 7,
-"tert": 10,
-"hetq": 7,
+"azertag": 54,
+"apa": 22,
+"qafqazinfo": 23,
+"haqqin": 10,
+"news.am": 43,
+"armenpress-hy": 18,
+"armenpress-en": 24,
+"azatutyun": 13,
+"tert": 14,
+"hetq": 12,
 "hraparak": 9,
-"1in": 14,
+"1in": 21,
 "primeminister": 0,
-"civilnet": 9,
-"oc-media": 4,
+"civilnet": 11,
+"oc-media": 5,
 "jam-news": 3,
 "eeas-press": 0,
 "eeas-azerbaijan": 1,
-"eeas-armenia": 1,
+"eeas-armenia": 2,
 "euma": 0,
 "europarl": 0,
 "nato": 0,
 "un-press": 0,
-"un-azerbaijan": 1,
+"un-azerbaijan": 2,
 "un-armenia": 2,
 "armenianweekly": 10,
 "armenian-assembly": 0,
-"arfd": 1,
-"301am": 5,
-"alphanews": 9
+"arfd": 0,
+"301am": 8,
+"alphanews": 11
 },
-"search": 152
+"search": 202
 },
 "errors": {
-"azertag": "403 Client Error: Forbidden for url: https://azertag.az/",
 "report": "403 Client Error: Forbidden for url: https://report.az/",
 "caliber": "403 Client Error: Forbidden for url: https://caliber.az/",
 "europarl": "no links found (page may need JavaScript or blocks bots)",
@@ -56,6 +56,10 @@
 "osce": "403 Client Error: Forbidden for url: https://www.osce.org/news",
 "undp-azerbaijan": "403 Client Error: Forbidden for url: https://www.undp.org/azerbaijan",
 "undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia",
-"asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/"
+"asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/",
+"search:European Parliament Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=European+Parliament+Armenia+when%3A2d&hl=en&gl=US&ceid=US:en",
+"search:Kallas Azerbaijan Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Kallas+Azerbaijan+Armenia+when:2d&hl=en-US&gl=US&ceid=US:en",
+"search:eurasianet Azerbaijan Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=eurasianet+Azerbaijan+Armenia+when%3A2d&hl=en&gl=US&ceid=US:en",
+"search:ECHR Azerbaijan": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=ECHR+Azerbaijan+when%3A2d&hl=en&gl=US&ceid=US:en"
 }
 }
