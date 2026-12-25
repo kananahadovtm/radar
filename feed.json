@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-25T17:55:52.830225+00:00",
-"generatedAtBaku": "2026-12-25 21:55",
+"generatedAt": "2026-12-25T23:11:59.148716+00:00",
+"generatedAtBaku": "2026-12-26 03:11",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,25 +9,25 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 72,
-"HRAPARAKAM": 9,
-"ArmenianVendetta": 7,
-"caucasar": 7
+"bagramyan26": 51,
+"HRAPARAKAM": 8,
+"ArmenianVendetta": 5,
+"caucasar": 5
 },
 "pages": {
-"apa": 19,
-"qafqazinfo": 18,
-"haqqin": 6,
+"apa": 13,
+"qafqazinfo": 17,
+"haqqin": 5,
 "news.am": 38,
-"armenpress-hy": 17,
-"armenpress-en": 28,
+"armenpress-hy": 20,
+"armenpress-en": 31,
 "azatutyun": 16,
-"tert": 14,
+"tert": 15,
 "hetq": 5,
 "hraparak": 13,
-"1in": 10,
+"1in": 14,
 "primeminister": 0,
-"civilnet": 6,
+"civilnet": 9,
 "oc-media": 7,
 "jam-news": 2,
 "eeas-press": 0,
@@ -39,13 +39,13 @@
 "un-press": 1,
 "un-azerbaijan": 0,
 "un-armenia": 1,
-"armenianweekly": 3,
+"armenianweekly": 4,
 "armenian-assembly": 0,
 "arfd": 1,
-"301am": 3,
-"alphanews": 12
+"301am": 5,
+"alphanews": 13
 },
-"search": 231
+"search": 142
 },
 "errors": {
 "azertag": "403 Client Error: Forbidden for url: https://azertag.az/",
