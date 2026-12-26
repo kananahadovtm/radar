@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-26T16:39:12.747311+00:00",
-"generatedAtBaku": "2026-12-26 20:39",
+"generatedAt": "2026-12-26T20:27:21.474350+00:00",
+"generatedAtBaku": "2026-12-27 00:27",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,53 +9,53 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 38,
-"HRAPARAKAM": 9,
-"ArmenianVendetta": 8,
-"caucasar": 4
+"bagramyan26": 27,
+"HRAPARAKAM": 8,
+"ArmenianVendetta": 7,
+"caucasar": 3
 },
 "pages": {
-"apa": 18,
-"report": 2,
-"qafqazinfo": 9,
-"caliber": 25,
-"news.am": 29,
-"armenpress-hy": 18,
-"armenpress-en": 24,
-"azatutyun": 12,
-"tert": 11,
-"hetq": 7,
-"hraparak": 16,
-"1in": 11,
-"primeminister": 0,
-"civilnet": 11,
-"oc-media": 5,
+"apa": 16,
+"qafqazinfo": 14,
+"haqqin": 7,
+"news.am": 26,
+"armenpress-hy": 15,
+"armenpress-en": 21,
+"azatutyun": 10,
+"tert": 12,
+"hetq": 6,
+"hraparak": 13,
+"1in": 12,
+"primeminister": 1,
+"civilnet": 9,
+"oc-media": 4,
 "jam-news": 3,
 "eeas-press": 0,
 "eeas-azerbaijan": 0,
 "eeas-armenia": 0,
 "euma": 1,
-"europarl": 1,
+"europarl": 0,
 "nato": 0,
 "un-press": 2,
 "un-azerbaijan": 1,
 "un-armenia": 1,
-"asbarez": 21,
 "armenianweekly": 6,
 "armenian-assembly": 0,
-"arfd": 0,
-"301am": 0,
-"alphanews": 15
+"arfd": 1,
+"301am": 4,
+"alphanews": 11
 },
-"search": 165
+"search": 137
 },
 "errors": {
 "azertag": "403 Client Error: Forbidden for url: https://azertag.az/",
-"haqqin": "403 Client Error: Forbidden for url: https://haqqin.az/",
+"report": "403 Client Error: Forbidden for url: https://report.az/",
+"caliber": "403 Client Error: Forbidden for url: https://caliber.az/",
+"europarl": "no links found (page may need JavaScript or blocks bots)",
 "pace": "403 Client Error: Forbidden for url: https://pace.coe.int/en/news",
 "osce": "403 Client Error: Forbidden for url: https://www.osce.org/news",
 "undp-azerbaijan": "403 Client Error: Forbidden for url: https://www.undp.org/azerbaijan",
 "undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia",
-"301am": "no links found (page may need JavaScript or blocks bots)"
+"asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/"
 }
 }
