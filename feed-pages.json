@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-27T19:08:37.252464+00:00",
-"generatedAtBaku": "2026-12-27 23:08",
+"generatedAt": "2026-12-27T23:15:10.655708+00:00",
+"generatedAtBaku": "2026-12-28 03:15",
 "hours": 30,
 "pages": {
 "apa": [
@@ -35,19 +35,14 @@
 "firstSeenBaku": "2026-12-27 17:58"
 },
 {
-"title": "Mirzoyan: Ermənistan Azərbaycandan qaz ala bilər 11:43 27 dekabr 2026",
-"url": "https://apa.az/xarici-siyaset/mirzoyan-ermenistan-azerbaycandan-qaz-ala-biler-1026553",
-"firstSeenBaku": "2026-12-27 17:58"
-},
-{
-"title": "Babiş: İnanıram ki, 2027-ci il sülh ili olacaq 00:38 27 dekabr 2026",
-"url": "https://apa.az/avropa/babis-inaniram-ki-2027-ci-il-sulh-ili-olacaq-1026502?locale=az",
-"firstSeenBaku": "2026-12-27 04:01"
-},
-{
 "title": "Hulusi Kılıç: Azərbaycan Avrasiyanın vazkeçilməz ölkəsidir 15:58",
 "url": "https://apa.az/blog/blog-single/hulusi-kilic-azerbaycan-avrasiyanin-vazkecilmez-olkesidir-255",
 "firstSeenBaku": "2026-12-27 04:01"
+},
+{
+"title": "Mirzoyan: Ermənistan Azərbaycandan qaz ala bilər 11:43",
+"url": "https://apa.az/xarici-siyaset/mirzoyan-ermenistan-azerbaycandan-qaz-ala-biler-1026553",
+"firstSeenBaku": "2026-12-27 17:58"
 }
 ],
 "qafqazinfo": [
@@ -105,11 +100,6 @@
 "title": "“Sülh sazişi üçün Konstitusiya referendumu tezliklə keçirilməlidir” - Ararat Mirzoyan",
 "url": "https://qafqazinfo.az/news/detail/sulh-sazisi-ucun-konstitusiya-referendumu-tezlikle-kecirilmelidir-ararat-mirzoyan-533394",
 "firstSeenBaku": "2026-12-27 00:27"
-},
-{
-"title": "Bakıda suçiçəyindən komaya düşən yeniyetmə ayıldı - Video",
-"url": "https://qafqazinfo.az/news/detail/bakida-suciceyinden-komaya-dusen-yeniyetme-ayildi-video-533369",
-"firstSeenBaku": "2026-12-26 20:39"
 }
 ],
 "haqqin": [
@@ -119,9 +109,9 @@
 "firstSeenBaku": "2026-12-27 10:33"
 },
 {
-"title": "Уния во спасение? Лисневски и Исак комментируют для haqqin.az 26 декабря 2026, 19:02 3794",
-"url": "https://haqqin.az/newsarchive/402411",
-"firstSeenBaku": "2026-12-27 00:27"
+"title": "Как вылечить азербайджанский футбол? Не жалеет ли, что пришел в АФФА? За что полюбил «Ливерпуль»? Вторая часть беседы haqqin.az с Джахангиром Фараджуллаевым 01:57 472",
+"url": "https://haqqin.az/newsarchive/402459",
+"firstSeenBaku": "2026-12-28 03:15"
 }
 ],
 "news.am": [
@@ -141,34 +131,29 @@
 "firstSeenBaku": "2026-12-27 17:58"
 },
 {
-"title": "21:07 Գրենլանդիայի վարչապետը հայտնել է, որ չորս անգամ հրաժարվել է խոսել Թրամփի հետ",
+"title": "01:51 Պանկին․ Հայաստանի ժողովուրդը պետք է ինքն ընտրություն անի ԵԱՏՄ-ի և Եվրամիության միջև",
+"url": "https://news.am/hy/news/1083916",
+"firstSeenBaku": "2026-12-28 03:15"
+},
+{
+"title": "00:00 ՌԴ ԱԳՆ․ Փաշինյանն ինքն է առաջարկել ԵԱՏՄ-ում Հայաստանի ապագայի վերաբերյալ հանրաքվեի անցկացման ժամկետները",
+"url": "https://news.am/hy/news/1083913",
+"firstSeenBaku": "2026-12-28 03:15"
+},
+{
+"title": "դեկտեմբերի 27 | 23:24 Լատվիայի ներքին գործերի նախարարն առաջարկել է սահմանափակել երեխաների՝ Ռուսաստանի և Բելառուսի հետ երկքաղաքացիություն ունենալու հնարավորությունը",
+"url": "https://news.am/hy/news/1083902",
+"firstSeenBaku": "2026-12-28 03:15"
+},
+{
+"title": "դեկտեմբերի 27 | 21:07 Գրենլանդիայի վարչապետը հայտնել է, որ չորս անգամ հրաժարվել է խոսել Թրամփի հետ",
 "url": "https://news.am/hy/news/1083892",
 "firstSeenBaku": "2026-12-27 23:08"
 },
 {
-"title": "17:40 Լեհաստանը խստացրել է վերահսկողությունը Ռուսաստանի Կալինինգրադի մարզի հետ սահմանին․ սպասման ժամանակը կարող է հասնել 8 ժամի",
-"url": "https://news.am/hy/news/1083869",
-"firstSeenBaku": "2026-12-27 17:58"
-},
-{
-"title": "17:10 Nikkei Asia․ ՆԱՏՕ-ն Ճապոնիային առաջարկել է սպառազինության համատեղ գնումների մասին համաձայնագիր կնքել",
-"url": "https://news.am/hy/news/1083855",
-"firstSeenBaku": "2026-12-27 17:58"
-},
-{
-"title": "16:45 Style Սուրբ Ծննդյան համը․ Երևանի տոնավաճառների գաստրոնոմիական գայթակղությունները",
-"url": "https://style.news.am/hy/news/120816",
-"firstSeenBaku": "2026-12-27 17:58"
-},
-{
-"title": "16:29 Գեներալ Շեքարչի․ Տարածաշրջանում ՆԱՏՕ-ի բոլոր երկրները որսացել են իրանական հրթիռներ",
+"title": "Գեներալ Շեքարչի․ Տարածաշրջանում ՆԱՏՕ-ի բոլոր երկրները որսացել են իրանական հրթիռներ դեկտեմբերի 27, 16:29",
 "url": "https://news.am/hy/news/1083872",
 "firstSeenBaku": "2026-12-27 17:58"
-},
-{
-"title": "Ուղիղ Հայաստանը ռեկորդային ծավալով ռուսական գազ է ստացել. Օրը մեկ տողով 26.12.2026",
-"url": "https://news.am/hy/video/1083788",
-"firstSeenBaku": "2026-12-26 20:39"
 },
 {
 "title": "Պուտինը հույս է հայտնել, որ Ուկրաինայում շուտով խաղաղություն կհաստատվի, իսկ Եվրոպայի հետ հարաբերությունները կվերականգնվեն դեկտեմբերի 27, 15:55",
@@ -201,14 +186,14 @@
 "firstSeenBaku": "2026-12-27 00:27"
 },
 {
-"title": "Երևան-Արմավիր ճանապարհի բախվել են «Nissan»-ն ու «BMW». կան վիրավորներ դեկտեմբերի 27, 11:53",
-"url": "https://news.am/hy/news/1083835",
+"title": "Սուրբ Ծննդյան համը․ Երևանի տոնավաճառների գաստրոնոմիական գայթակղությունները դեկտեմբերի 27, 16:45",
+"url": "https://style.news.am/hy/news/120816",
 "firstSeenBaku": "2026-12-27 17:58"
 },
 {
-"title": "Երևանում փաստաբանը «Kia»-ով վրաերթի է ենթարկել 28-ամյա հետիոտնին․ վերջինս հիվանդանոցում մահացել է դեկտեմբերի 26, 19:50",
-"url": "https://news.am/hy/news/1083785",
-"firstSeenBaku": "2026-12-26 20:39"
+"title": "Երևան-Արմավիր ճանապարհի բախվել են «Nissan»-ն ու «BMW». կան վիրավորներ դեկտեմբերի 27, 11:53",
+"url": "https://news.am/hy/news/1083835",
+"firstSeenBaku": "2026-12-27 17:58"
 }
 ],
 "armenpress-hy": [
@@ -216,21 +201,6 @@
 "title": "Հայաստանը 2030թ-ին կստանձնի ԵԱՀԿ նախագահությունը 10:59, 27 դեկտեմբերի",
 "url": "https://armenpress.am/hy/article/1269381",
 "firstSeenBaku": "2026-12-27 17:58"
-},
-{
-"title": "Հայաստան Արարատի մարզի մի շարք բնակավայրերում սպասվում են ջրամատակարարման գրաֆիկի խախտումներ 17:35, 26 դեկտեմբերի",
-"url": "https://armenpress.am/hy/article/1269377",
-"firstSeenBaku": "2026-12-26 20:39"
-},
-{
-"title": "Հայաստան ՆԳ նախարարը Երևանի երեխայի խնամքի կենտրոնի սաներին պարեկների և փրկարարների համազգեստներ է նվիրել 14:54, 26 դեկտեմբերի",
-"url": "https://armenpress.am/hy/article/1269366",
-"firstSeenBaku": "2026-12-26 20:39"
-},
-{
-"title": "Ադրբեջան Ադրբեջանի նախագահի օգնականը Թեհրանում հանդիպել է Իրանի արտգործնախարարին 15:30, 26 դեկտեմբերի",
-"url": "https://armenpress.am/hy/article/1269367",
-"firstSeenBaku": "2026-12-26 20:39"
 },
 {
 "title": "Հայաստան Կապահովվի նոր տարկետման համակարգի կիրարկումը. ուսումն ավարտելուց հետո առնվազն 3 տարի պետք է աշխատել ՀՀ-ում Հայաստանի կրթության և գիտության ոլորտում բացառիկ նվաճում ունեցող քաղաքացիներին պարտադիր զինվորական ծառայության զորակոչից ազատելու գործընթացի կատարելագործմամբ պա... 17:08, 29 հոկտեմբերի",
@@ -249,16 +219,6 @@
 }
 ],
 "armenpress-en": [
-{
-"title": "Temperatures to remain largely unchanged across Armenia next week 14:54, 26 December",
-"url": "https://armenpress.am/en/article/1269365",
-"firstSeenBaku": "2026-12-26 20:39"
-},
-{
-"title": "Azerbaijan Azerbaijani top official meets Iranian FM in Tehran 15:48, 26 December",
-"url": "https://armenpress.am/en/article/1269367",
-"firstSeenBaku": "2026-12-26 20:39"
-},
 {
 "title": "Army Defense Ministry denies brawl preceded fatal traffic accident The Armenian Defense Ministry has denied reports that a brawl among servicemen preceded the fatal road accident near Chambarak on August 19, while reiterating t... 12:26, 22 August",
 "url": "https://armenpress.am/en/article/1258641",
@@ -327,11 +287,6 @@
 "firstSeenBaku": "2026-12-27 17:58"
 },
 {
-"title": "«Գազպրոմ»-ը հաղորդում է Հայաստան գազի օրական առաքման նոր ռեկորդի մասին",
-"url": "https://www.azatutyun.am/a/gazprom-hayastan-gaz-%D6%85rakan-arakman-nor-rekord/33928347.html",
-"firstSeenBaku": "2026-12-26 20:39"
-},
-{
 "title": "Երևանի քաղաքապետարանը «Մուլտի ուելնես»-ի շարժական գույքն օգտագործում է առանց հիմքերի",
 "url": "https://www.azatutyun.am/a/33906799.html",
 "firstSeenBaku": "2026-12-27 23:08"
@@ -367,18 +322,13 @@
 "title": "Առաջինը՝ Հայաստանում, միակը՝ տարածաշրջանում․ «Մարկ Սևունի»-ն շոկոլադագործության մեջ նոր չափանիշ է սահմանում՝ Երևանի շոկոլադի գործարանի 20-ամյակի առթիվ (տեսանյութ, լուսանկարներ)",
 "url": "https://www.tert.am/am/news/2026/12/26/marc-sevuni/4295480",
 "firstSeenBaku": "2026-12-27 00:27"
-},
-{
-"title": "«Գազպրոմ»-ը թարմացրել է Հայաստան ռուսական գազի օրական մատակարարումների ռեկորդը",
-"url": "https://www.tert.am/am/news/2026/12/26/gazprom-armenia/4295481",
-"firstSeenBaku": "2026-12-26 20:39"
 }
 ],
 "hetq": [
 {
-"title": "Աղբանոցներ՝ առանց սահմանների. աղբի չլուծվող խնդիրը 17:46, 26 դեկտեմբերի",
-"url": "https://hetq.am/hy/article/186578",
-"firstSeenBaku": "2026-12-26 20:39"
+"title": "Հոսանքազրկումներ՝ Երևանում և մարզերում 01:00, 28 դեկտեմբերի",
+"url": "https://hetq.am/hy/article/186590",
+"firstSeenBaku": "2026-12-28 03:15"
 },
 {
 "title": "Վերաքննիչ դատարանն ուժի մեջ է թողել Արցախի ներկայացուցչության շենքի գրանցումն անվավեր ճանաչելու վճիռը 22:47, 12 դեկտեմբերի",
@@ -408,11 +358,6 @@
 "firstSeenBaku": "2026-12-27 23:08"
 },
 {
-"title": "Ինչ օգուտ կտա ԱՄՆ-ին՝ TRIPP գործարկումը",
-"url": "https://hraparak.am/am/post/29eda39494775dd80ccfc11e5520008a",
-"firstSeenBaku": "2026-12-27 17:58"
-},
-{
 "title": "Թուրքիան Թրամփի ուղու մաս է, բայց չի բացառվում, որ սահմանը չբացի՝ բլոկ...",
 "url": "https://hraparak.am/am/post/01b69df6c16533572fd0acbccd4997ae",
 "firstSeenBaku": "2026-12-27 17:58"
@@ -426,11 +371,6 @@
 "title": "ԼՂ հակամարտությունը, 907-րդ բանաձևը, Ալիևի սադրիչ խոսքերը․ Արաղչին դիմ...",
 "url": "https://hraparak.am/am/post/b5cda3c7a33a871516b1dec515588c73",
 "firstSeenBaku": "2026-12-27 10:33"
-},
-{
-"title": "Վրաստանի դիրքորոշումը վիրավորական է Հայաստանի և Ադրբեջանի՝ ԵԱՀԿ նախագա...",
-"url": "https://hraparak.am/am/post/4be8bcc14dfd910d7a51c1071e5606d8",
-"firstSeenBaku": "2026-12-26 20:39"
 }
 ],
 "1in": [
@@ -445,7 +385,7 @@
 "firstSeenBaku": "2026-12-27 17:58"
 },
 {
-"title": "Երևանը խցանվել է պետական բյուջեում 22:40 2026.12.27",
+"title": "Երևանը խցանվել է պետական բյուջեում 23:00 2026.12.27",
 "url": "https://www.1in.am/3794824.html",
 "firstSeenBaku": "2026-12-27 23:08"
 },
@@ -458,11 +398,6 @@
 "title": "Սիմֆոնիկ երաժշտություն, բալետ և ժամանակակից պար. «Մարդուկ-Ջարդուկը» կներկայացվի նոր մոտեցմամբ Հայաստանի պետական սիմֆոնիկ նվագախումբը և Գաբրիել Սունդուկյանի անվան ազգային ակադեմիական թատրոնը դեկտեմբերի 27-30-ը հանդիսատեսին կներկայացնեն Պյոտր Չայկովսկու «Մարդուկ-Ջարդուկը» համերգ-ներկայացումը՝ բոլորովի",
 "url": "https://www.1in.am/3794553.html",
 "firstSeenBaku": "2026-12-27 23:08"
-},
-{
-"title": "Ադրբեջանի նախագահի օգնականը Թեհրանում հանդիպել է Իրանի արտգործնախարարին",
-"url": "https://www.1in.am/3794687.html",
-"firstSeenBaku": "2026-12-26 20:39"
 },
 {
 "title": "Ճապոնիայի ԱԳ պետնախարարին ներկայացվել են ՀՀ-ի և Ադրբեջանի միջև խաղաղությանն ուղղված աշխատանքները",
@@ -478,11 +413,6 @@
 "title": "ՌԴ-ն և ՀՀ-ն չեն հատում վերջին կարմիր գծերը. արտահերթ ընտրությունը Երևանի համար ռիսկային է լինելու",
 "url": "https://www.1in.am/3794515.html",
 "firstSeenBaku": "2026-12-27 10:33"
-},
-{
-"title": "Ռուսաստանն ուզում է Հայաստանը սեպ սարքի աշխարհը կապելու ճանապարհին",
-"url": "https://www.1in.am/3794507.html",
-"firstSeenBaku": "2026-12-26 20:39"
 },
 {
 "title": "TRIPP-ը «Թուրանական ճանապարհ» որակելով՝ ՌԴ-ն խաղադրույք է կատարում մեր հոգեբանական տրավմաների վրա",
@@ -509,34 +439,24 @@
 ],
 "civilnet": [
 {
-"title": "21:38 Armenia's Mariam Mkrtchyan beats former world champion Kosteniuk at World Rapid",
+"title": "27 December, 21:38 Armenia's Mariam Mkrtchyan beats former world champion Kosteniuk at World Rapid",
 "url": "https://civilnet.am/en/news/1016260",
 "firstSeenBaku": "2026-12-27 23:08"
 },
 {
-"title": "19:13 Armenia's Central Bank governor rejects weakening dram to help exporters",
+"title": "27 December, 19:13 Armenia's Central Bank governor rejects weakening dram to help exporters",
 "url": "https://civilnet.am/en/news/1016258",
 "firstSeenBaku": "2026-12-27 23:08"
 },
 {
-"title": "16:28 Armenia sees no political obstacles to Russian-led nuclear plant, foreign minister says",
+"title": "27 December, 16:28 Armenia sees no political obstacles to Russian-led nuclear plant, foreign minister says",
 "url": "https://civilnet.am/en/news/1016253",
 "firstSeenBaku": "2026-12-27 17:58"
 },
 {
-"title": "16:20 Armenia has no plans for now to revise core treaties with Russia, foreign minister says",
+"title": "27 December, 16:20 Armenia has no plans for now to revise core treaties with Russia, foreign minister says",
 "url": "https://civilnet.am/en/news/1016252",
 "firstSeenBaku": "2026-12-27 17:58"
-},
-{
-"title": "26 December, 19:05 Armenia’s Zvartnots Airport unveils $330 million expansion plan: THIS WEEK IN BUSINESS",
-"url": "https://civilnet.am/en/news/1016215",
-"firstSeenBaku": "2026-12-26 20:39"
-},
-{
-"title": "Yerevan to end free parking for EVs",
-"url": "https://civilnet.am/en/stories/1402",
-"firstSeenBaku": "2026-12-26 20:39"
 },
 {
 "title": "Prosecutors seek forfeiture of stake in Armenia’s largest mine",
@@ -589,16 +509,6 @@
 "title": "Georgia and Armenia discuss regional peace and economic cooperation",
 "url": "https://jam-news.net/georgia-armenia-relations-discuss-regional-peace-and-economic-cooperation/",
 "firstSeenBaku": "2026-12-27 23:08"
-},
-{
-"title": "Ilham Aliyev turns 65: why victory in Karabakh has not led to softer political regime in Azerbaijan",
-"url": "https://jam-news.net/ilham-aliyev-turns-65-why-victory-in-karabakh-has-not-led-to-softer-political-regime-in-azerbaijan/",
-"firstSeenBaku": "2026-12-26 20:39"
-},
-{
-"title": "Armenia’s economic activity index rises: which sectors are leading? Latest data",
-"url": "https://jam-news.net/armenias-economic-activity-index-rises-which-sectors-are-leading-latest-data/",
-"firstSeenBaku": "2026-12-26 20:39"
 }
 ],
 "eeas-press": [
