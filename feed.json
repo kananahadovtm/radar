@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-31T07:20:35.591587+00:00",
-"generatedAtBaku": "2026-12-31 11:20",
+"generatedAt": "2026-12-31T15:44:28.660694+00:00",
+"generatedAtBaku": "2026-12-31 19:44",
 "hours": 30,
 "files": [
 "feed-telegram.json",
@@ -9,43 +9,43 @@
 ],
 "counts": {
 "telegram": {
-"bagramyan26": 56,
-"HRAPARAKAM": 5,
+"bagramyan26": 38,
+"HRAPARAKAM": 2,
 "ArmenianVendetta": 10,
-"caucasar": 5
+"caucasar": 8
 },
 "pages": {
-"apa": 12,
-"qafqazinfo": 16,
-"haqqin": 3,
-"news.am": 18,
-"armenpress-hy": 14,
-"armenpress-en": 22,
-"azatutyun": 12,
-"tert": 15,
+"apa": 14,
+"qafqazinfo": 19,
+"haqqin": 2,
+"news.am": 20,
+"armenpress-hy": 11,
+"armenpress-en": 20,
+"azatutyun": 10,
+"tert": 10,
 "hetq": 6,
-"hraparak": 8,
-"1in": 11,
+"hraparak": 7,
+"1in": 18,
 "primeminister": 2,
-"civilnet": 7,
+"civilnet": 6,
 "oc-media": 5,
 "jam-news": 3,
-"eeas-press": 0,
+"eeas-press": 1,
 "eeas-azerbaijan": 1,
 "eeas-armenia": 1,
 "euma": 0,
 "europarl": 0,
 "nato": 0,
-"un-press": 2,
+"un-press": 1,
 "un-azerbaijan": 1,
 "un-armenia": 2,
-"armenianweekly": 10,
+"armenianweekly": 11,
 "armenian-assembly": 0,
-"arfd": 3,
+"arfd": 1,
 "301am": 5,
-"alphanews": 8
+"alphanews": 6
 },
-"search": 190
+"search": 177
 },
 "errors": {
 "azertag": "403 Client Error: Forbidden for url: https://azertag.az/",
@@ -57,8 +57,8 @@
 "undp-azerbaijan": "403 Client Error: Forbidden for url: https://www.undp.org/azerbaijan",
 "undp-armenia": "403 Client Error: Forbidden for url: https://www.undp.org/armenia",
 "asbarez": "403 Client Error: Forbidden for url: https://asbarez.com/",
-"search:Armenia EU": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Armenia+EU+when:2d&hl=en-US&gl=US&ceid=US:en",
-"search:EUMA Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EUMA+Armenia+when%3A2d&hl=en&gl=US&ceid=US:en",
-"search:PACE Azerbaijan": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=PACE+Azerbaijan+when:2d&hl=en-US&gl=US&ceid=US:en"
+"search:EUMA Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EUMA+Armenia+when:2d&hl=en-US&gl=US&ceid=US:en",
+"search:NATO Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=NATO+Armenia+when:2d&hl=en-US&gl=US&ceid=US:en",
+"search:ECHR Armenia": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=ECHR+Armenia+when%3A2d&hl=en&gl=US&ceid=US:en"
 }
 }
