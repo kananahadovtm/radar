@@ -1,9 +1,24 @@
 {
-"generatedAt": "2026-12-31T21:33:04.448583+00:00",
-"generatedAtBaku": "2027-01-01 01:33",
+"generatedAt": "2027-01-01T02:07:16.700783+00:00",
+"generatedAtBaku": "2027-01-01 06:07",
 "hours": 30,
 "pages": {
 "apa": [
+{
+"title": "Naxçıvanda ağır qəza, xəsarət alanlar var 03:03 1 yanvar 2027",
+"url": "https://apa.az/hadise/naxcivanda-agir-qeza-xesaret-alanlar-var-1027862",
+"firstSeenBaku": "2027-01-01 06:07"
+},
+{
+"title": "Türkiyənin Naxçıvandakı Baş Konsulluğunun binasında yanğın olub 02:22 1 yanvar 2027",
+"url": "https://apa.az/hadise/turkiyenin-naxcivandaki-bas-konsullugunun-binasinda-yangin-olub-1027858",
+"firstSeenBaku": "2027-01-01 06:07"
+},
+{
+"title": "Birinci vitse-prezident Mehriban Əliyeva sosial media hesablarında Yeni il münasibətilə paylaşım edib 02:05 1 yanvar 2027",
+"url": "https://apa.az/resmi-xeber/birinci-vitse-prezident-mehriban-eliyeva-sosial-media-hesablarinda-yeni-il-munasibetile-paylasim-edib-1027867",
+"firstSeenBaku": "2027-01-01 06:07"
+},
 {
 "title": "Naxçıvanda Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il münasibəti ilə atəşfəşanlıq olub 00:27 1 yanvar 2027",
 "url": "https://apa.az/sosial/naxcivanda-dunya-azerbaycanlilarinin-hemreyliyi-gunu-ve-yeni-il-munasibeti-ile-atesfesanliq-olub-1027847",
@@ -100,21 +115,6 @@
 "firstSeenBaku": "2026-12-31 19:44"
 },
 {
-"title": "Naxçıvan şəhəri Yeni il ab-havasında - FOTOLENT 17:30 31 dekabr 2026",
-"url": "https://apa.az/sosial/naxcivan-seheri-yeni-il-ab-havasinda-fotolent-1027786",
-"firstSeenBaku": "2026-12-31 19:44"
-},
-{
-"title": "Bakı Yeni ili belə qarşılayır - FOTOLENT 17:00 31 dekabr 2026",
-"url": "https://apa.az/sosial/baki-yeni-ili-bele-qarsilayir-fotolent-1027614",
-"firstSeenBaku": "2026-12-31 19:44"
-},
-{
-"title": "Bakıda qətl törədilib, şübhəli saxlanılıb 16:47 31 dekabr 2026",
-"url": "https://apa.az/hadise/bakida-qetl-toredilib-subheli-saxlanilib-1027783",
-"firstSeenBaku": "2026-12-31 19:44"
-},
-{
 "title": "Prezident İlham Əliyevin Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il münasibətilə müraciəti - VİDEO - YENİLƏNİB 00:03 1 yanvar 2027",
 "url": "https://apa.az/resmi-xeber/prezident-ilham-eliyevin-dunya-azerbaycanlilarinin-hemreyliyi-gunu-ve-yeni-il-munasibetile-muracieti-video-yenilenib-1027820?locale=az",
 "firstSeenBaku": "2027-01-01 01:33"
@@ -122,11 +122,6 @@
 {
 "title": "Xankəndidə Yeni il və Dünya Azərbaycanlılarının Həmrəyliyi Günü münasibətilə bayram proqramı təşkil olunub 00:26 1 yanvar 2027",
 "url": "https://apa.az/sosial/xankendide-yeni-il-ve-dunya-azerbaycanlilarinin-hemreyliyi-gunu-munasibetile-bayram-proqrami-teskil-olunub-1027851?locale=az",
-"firstSeenBaku": "2027-01-01 01:33"
-},
-{
-"title": "Naxçıvanda Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il münasibəti ilə atəşfəşanlıq olub 00:27 1 yanvar 2027",
-"url": "https://apa.az/sosial/naxcivanda-dunya-azerbaycanlilarinin-hemreyliyi-gunu-ve-yeni-il-munasibeti-ile-atesfesanliq-olub-1027847?locale=az",
 "firstSeenBaku": "2027-01-01 01:33"
 },
 {
@@ -147,14 +142,19 @@
 "firstSeenBaku": "2026-12-31 11:20"
 },
 {
-"title": "“Zəngəzur dəhlizi beynəlxalq nəqliyyat marşrutuna çevrilir”",
-"url": "https://qafqazinfo.az/news/detail/zengezur-dehlizi-beynelxalq-neqliyyat-marsrutuna-cevrilir-533888",
-"firstSeenBaku": "2027-01-01 01:33"
+"title": "Mehriban Əliyevadan bayram - Təbriki",
+"url": "https://qafqazinfo.az/news/detail/mehriban-eliyevadan-bayram-tebriki-533893",
+"firstSeenBaku": "2027-01-01 06:07"
 },
 {
 "title": "Bakıda marşrut avtobusu yanıb kül oldu - Video",
 "url": "https://www.youtube.com/embed/CEQJMjrztSQ",
 "firstSeenBaku": "2026-12-31 11:20"
+},
+{
+"title": "“Zəngəzur dəhlizi beynəlxalq nəqliyyat marşrutuna çevrilir”",
+"url": "https://qafqazinfo.az/news/detail/zengezur-dehlizi-beynelxalq-neqliyyat-marsrutuna-cevrilir-533888",
+"firstSeenBaku": "2027-01-01 01:33"
 },
 {
 "title": "Leyla və Arzu Əliyevalar - Övladları ilə",
@@ -210,33 +210,28 @@
 "title": "Bakıda 11-ci sinif şagirdi vəfat etdi",
 "url": "https://qafqazinfo.az/news/detail/bakida-11-ci-sinif-sagirdi-vefat-etdi-533824",
 "firstSeenBaku": "2026-12-31 11:20"
-},
-{
-"title": "Mehriban Əliyevanın sosial şəbəkə hesablarında Həmrəylik Günü münasibətilə videoçarx yayımlanıb",
-"url": "https://qafqazinfo.az/news/detail/mehriban-eliyevanin-sosial-sebeke-hesablarinda-hemreylik-gunu-munasibetile-videocarx-yayimlanib-533827",
-"firstSeenBaku": "2026-12-31 11:20"
-},
-{
-"title": "Azərbaycanın zəngin mədəniyyəti “Euronews” telekanalında - Video",
-"url": "https://qafqazinfo.az/news/detail/azerbaycanin-zengin-medeniyyeti-euronews-telekanalinda-video-533763",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "30.12.2026 16:28 35 yaşında dosent, 42 yaşında isə professor adını qazanan azərbaycanlı kardioloq",
-"url": "https://qafqazinfo.az/news/detail/35-yasinda-dosent-42-yasinda-ise-professor-adini-qazanan-azerbaycanli-kardioloq-533734",
-"firstSeenBaku": "2026-12-30 22:01"
 }
 ],
 "haqqin": [
 {
-"title": "Мы — великий народ, а Азербайджан — уже средняя держава Новогоднее обращение Ильхама Алиева 00:10 1118",
+"title": "Мы — великий народ, а Азербайджан — уже средняя держава Новогоднее обращение Ильхама Алиева 00:10 2432",
 "url": "https://haqqin.az/newsarchive/402843",
 "firstSeenBaku": "2027-01-01 01:33"
 },
 {
-"title": "Кто извел азербайджанского буйвола? наши проблемы 31 декабря 2026, 15:56 3245",
+"title": "Кто извел азербайджанского буйвола? наши проблемы 31 декабря 2026, 15:56 3437",
 "url": "https://haqqin.az/newsarchive/402811",
 "firstSeenBaku": "2026-12-31 19:44"
+},
+{
+"title": "Как азербайджанские дзюдоисты заработали 210 тысяч евро",
+"url": "https://haqqin.az/newsarchive/402853",
+"firstSeenBaku": "2027-01-01 06:07"
+},
+{
+"title": "Мехрибан Алиева: Пусть каждый прожитый год приумножает в нас мудрость, терпение и щедрость!",
+"url": "https://haqqin.az/newsarchive/402852",
+"firstSeenBaku": "2027-01-01 06:07"
 },
 {
 "title": "Мехрибан Алиева и ее дочери посетили учреждение социального обслуживания пожилых людей фото",
@@ -309,105 +304,30 @@
 "title": "Հարթավան և Շենավան գյուղերի խաչմերուկում ճակատ-ճակատի բախվել են «Mercedes Sprinter»-ը և «Kia Stinger»-ը․ կան վիրավորներ Այսօր՝ դեկտեմբերի 31-ին, խոշոր ավտովթար է տեղի ունեցել Արագածոտնի մարզում։ Ժամը 08։30-ի սահմաններում դեկտեմբերի 31, 10:47",
 "url": "https://news.am/hy/news/1084571",
 "firstSeenBaku": "2026-12-31 11:20"
-},
-{
-"title": "Երևանում բժիշկ ամուսիններին մարմնական վնասվածքներ պատճառած տղան ձերբակալված է, իսկ դեպքից մեկ օր առաջ հիվանդանոց է դիմել բժշկի մյուս որդին դեկտեմբերի 30, 17:22",
-"url": "https://news.am/hy/news/1084481",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Դժբախտ պատահարի հետևանքով արցախցու զոհվելու դեպքով եղբոր ձերբակալությունը դատարանը ոչ իրավաչափ ճանաչեց դեկտեմբերի 30, 15:29",
-"url": "https://news.am/hy/news/1084452",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "դեկտեմբերի 30, 18:04 ՆԱՏՕ-ի մտահոգությունների ֆոնին Ֆրանսիան պատրաստ է դիտարկել Ուկրաինայի երկնքում ռուսական հրթիռներ խոցելու հնարավորությունը Ֆրանսիան պատրաստ է դիտարկել ռուսական հրթիռներն Ուկրաինայի օդային տարածքում խոցելու հնարավորությունը,",
-"url": "https://news.am/hy/news/1084477",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "դեկտեմբերի 30, 17:15 Ռուսաստանն ու Ուկրաինան սկսել են ռազմագերիների փոխանակումը «700-ը՝ 700-ի դիմաց» սկզբունքով Ռուսաստանն ու Ուկրաինան Բելառուսի և Ուկրաինայի սահմանին սկսել են ռազմագերիների փոխանակումը։",
-"url": "https://news.am/hy/news/1084473",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Հարի Փոթերի մասին նոր սերիալը դիտումների ռեկորդ է սահմանել «Հարի Փոթերը և փիլիսոփայական քարը» սերիալի առաջին երկու սերիաները երեք օրվա ընթացքում տարբեր դեկտեմբերի 30, 15:55",
-"url": "https://news.am/hy/news/1084337",
-"firstSeenBaku": "2026-12-30 22:01"
 }
 ],
 "armenpress-hy": [
-{
-"title": "Հայաստան Վլադիմիր Պուտինն Ամանորի և Սուրբ ծննդյան տոների առթիվ շնորհավորել է Նիկոլ Փաշինյանին և Վահագն Խաչատուրյանին Ռուսաստանի նախագահ Վլադիմիր Պուտինը Ամանորի և Սուրբ ծննդյան տոների կապակցությամբ շնորհավորական ուղերձներ է հղել Հայաստանի վարչապետ Նիկոլ Փաշինյանին և նախագահ Վա... 14:21, 30 դեկտեմբեր",
-"url": "https://armenpress.am/hy/article/1269656",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Երևան Երևանում ձյան տեղումների հետևանքով հնարավոր է ճանապարհների և մայթերի սառցակալում 13:58, 30 դեկտեմբերի",
-"url": "https://armenpress.am/hy/article/1269650",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Հայաստան ՊՆ-ն մրցույթ է հայտարարում «1991 ստորաբաժանման» արհեստական բանականության և գիտական դասակներում ծառայելու համար 16:00, 30 դեկտեմբերի",
-"url": "https://armenpress.am/hy/article/1269666",
-"firstSeenBaku": "2026-12-30 22:01"
-},
 {
 "title": "22:11, 30 դեկտեմբերի 2026 Ռոբերտ Քոչարյանը հիվանդանոցից դուրս է գրվել սահմանված բոլոր ընթացակարգերի պահպանմամբ. Առողջապահության նախարարություն",
 "url": "https://armenpress.am/hy/article/1269675",
 "firstSeenBaku": "2026-12-31 04:00"
 },
 {
-"title": "19:49, 30 դեկտեմբերի 2026 Սահմանին հանդիպումը ժպիտով ու ջերմ վերաբերմունքով․ ԱԱԾ սահմանապահների ծառայությունը",
-"url": "https://armenpress.am/hy/article/1269673",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Տեսանյութ Հայաստանում արտագաղթը դադարել է, սկսվել է ներգաղթ․ Փաշինյանը ցուցանիշներ ներկայացրեց 12:53, 30 դեկտեմբերի",
-"url": "https://armenpress.am/hy/article/1269634",
-"firstSeenBaku": "2026-12-30 22:01"
+"title": "Գիտություն Աստղագիտական ի՞նչ երևույթներ են Հայաստանի տարածքից տեսանելի լինելու 2027 թվականին 17:17, 24 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1269209",
+"firstSeenBaku": "2027-01-01 06:07"
 }
 ],
 "armenpress-en": [
-{
-"title": "Armenia's culture sector: major projects and ambitious plans for 2027 15:01, 30 December",
-"url": "https://armenpress.am/en/article/1269648",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Pashinyan reiterates vision of Armenia joining European Union 14:21, 30 December",
-"url": "https://armenpress.am/en/article/1269655",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Armenia Putin sends New Year and Christmas greetings to Armenian president and prime minister Russian President Vladimir Putin has sent New Year and Christmas greetings to Armenian President Vahagn Khachaturyan and Prime Minister Nikol Pashinyan, the Kre... 14:30, 30 December",
-"url": "https://armenpress.am/en/article/1269656",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Law Armenia to establish autonomous Personal Data Protection Commission 14:08, 30 December",
-"url": "https://armenpress.am/en/article/1269649",
-"firstSeenBaku": "2026-12-30 22:01"
-},
 {
 "title": "22:35, 31 December 2026 New Year message by RA NA President Ruben Rubinyan",
 "url": "https://armenpress.am/en/article/1269684",
 "firstSeenBaku": "2027-01-01 01:33"
 },
 {
-"title": "17:08, 30 December 2026 Armenian foreign minister honours ministry staff",
-"url": "https://armenpress.am/en/article/1269670",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Photos PM Nikol Pashinyan's press briefing 13:17, 30 December",
-"url": "https://armenpress.am/en/article/1269637",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Videos Emigration has stopped and return migration has begun, Pashinyan says, presenting figures 12:57, 30 December",
-"url": "https://armenpress.am/en/article/1269634",
-"firstSeenBaku": "2026-12-30 22:01"
+"title": "Science One of five eclipses in 2027 to be fully visible from Armenia 17:29, 24 December",
+"url": "https://armenpress.am/en/article/1269209",
+"firstSeenBaku": "2027-01-01 06:07"
 },
 {
 "title": "U. S. Armenia’s high-tech industry and AI minister and US chargé d’affaires discuss expanding technological and energy cooperation 20:16, 23 December",
@@ -432,19 +352,9 @@
 "firstSeenBaku": "2027-01-01 01:33"
 },
 {
-"title": "«Թող խփեն»/«Փաշինյանին սպանելու ցանկություն որևէ մեկը չունի». վարչապետը մարտահրավեր է նետում, ընդդիմությունը՝ մերժում",
-"url": "https://www.azatutyun.am/a/33930780.html",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Ռուս ռազմական ոստիկանների գործողությունները սպառնալիք են Հայաստանի ինքնիշխանությանը. Սաքունց",
-"url": "https://www.azatutyun.am/a/33930897.html",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Մոսկվան զգուշացնում է, Երևանը չի նահանջում | ԹԵՄԱ",
-"url": "https://www.azatutyun.am/a/33930791.html",
-"firstSeenBaku": "2026-12-30 22:01"
+"title": "Հայաստանը հունվարին կդիմի Եվրասիական դատարան՝ սահմանափակումների հարցով. Պապոյան",
+"url": "https://www.azatutyun.am/a/33927271.html",
+"firstSeenBaku": "2027-01-01 06:07"
 },
 {
 "title": "Զանգեզուրի պղնձամոլիբդենայինի ևս 12.5 տոկոս բաժնեմասը կարող է դառնալ պետական",
@@ -452,14 +362,14 @@
 "firstSeenBaku": "2026-12-31 11:20"
 },
 {
-"title": "4 «Պատճառը միջադեպն է». Փաշինյանը՝ ՍԱՏՄ-ում պաշտոնանկությունների մասին",
-"url": "https://www.azatutyun.am/a/pashinyany-satm-oum-pashtonankoutyounneri-masin/33930644.html",
-"firstSeenBaku": "2026-12-31 11:20"
+"title": "5 Երևանում հայ - ռուսական բարեկամությունը խորհրդանշող արձան բացվեց",
+"url": "https://www.azatutyun.am/a/25187524.html",
+"firstSeenBaku": "2027-01-01 06:07"
 },
 {
-"title": "5 Փաշինյանի մարտահրավերը՝ «խփե՛ք ինձ»",
-"url": "https://www.azatutyun.am/a/33930916.html",
-"firstSeenBaku": "2026-12-30 22:01"
+"title": "4 «Հանրաքվեների երկիր Հայաստան»",
+"url": "https://www.azatutyun.am/a/33916614.html",
+"firstSeenBaku": "2027-01-01 06:07"
 }
 ],
 "tert": [
@@ -516,21 +426,6 @@
 "firstSeenBaku": "2027-01-01 01:33"
 },
 {
-"title": "Սոճիներից բացի՝ Հայաստանում չորանում են նաեւ գիհիներն ու նոճիները․ Սեւանի ափամերձ անտառները վտանգի տակ են 17:48, 30 դեկտեմբերի 2026",
-"url": "https://hetq.am/hy/article/186611",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Երկաթի, պողպատի, պղնձի և ալյումինի արտահանման ժամանակավոր սահմանափակում կկիրառվի 15:35, 30 դեկտեմբերի 2026",
-"url": "https://hetq.am/hy/article/186635",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Կսահմանվեն սոցիալական ծախսերի, ՀԿ-ներին, ԶԼՄ-ներին և կուսակցություններին հատկացումների նոր կարգավորումներ 15:20, 30 դեկտեմբերի 2026",
-"url": "https://hetq.am/hy/article/186632",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
 "title": "Սարո Բաղդասարյան Հայկ Մակիյան Արցախում թողած ձեռնարկության շարունակվող վարկերը 18:03, 8 դեկտեմբերի 2026",
 "url": "https://hetq.am/hy/article/186059",
 "firstSeenBaku": "2026-12-31 11:20"
@@ -552,11 +447,6 @@
 }
 ],
 "hraparak": [
-{
-"title": "Ադրբեջանից մատ են թափ տալիս՝ TRIPP-ը մեզ շատ է անհրաժեշտ",
-"url": "https://hraparak.am/am/post/6fd98b5bfbfc99110aa74401aa960f4f",
-"firstSeenBaku": "2026-12-30 22:01"
-},
 {
 "title": "Ազատություն բոլոր քաղբանտարկյալներին՝ Երևանում և Բաքվում․ Գա...",
 "url": "https://hraparak.am/am/post/2b06821a3d79f936c524c06824b78d6e",
@@ -600,6 +490,11 @@
 "firstSeenBaku": "2027-01-01 01:33"
 },
 {
+"title": "Վարչապետ Նիկոլ Փաշինյանի ամանորյա ուղերձը",
+"url": "https://www.1in.am/3796410.html",
+"firstSeenBaku": "2027-01-01 06:07"
+},
+{
 "title": "Հայաստանի ամենաթանկ ձեռքբերումը՝ վաղվա օրը",
 "url": "https://www.1in.am/3796175.html",
 "firstSeenBaku": "2027-01-01 01:33"
@@ -613,11 +508,6 @@
 "title": "Հայաստանի 7 միլիարդ դոլարի գաղտնիքը",
 "url": "https://www.1in.am/3796249.html",
 "firstSeenBaku": "2027-01-01 01:33"
-},
-{
-"title": "Ադրբեջանը ցամաքային սահմանները փակ է պահելու մինչև 2027 թվականի հուլիսի 1-ը",
-"url": "https://www.1in.am/3795841.html",
-"firstSeenBaku": "2026-12-30 22:01"
 },
 {
 "title": "Կիբեռանվտանգության սպառնալիքների պատճառով Նիդեռլանդներում բանկերը սահմանափակել է ծառայությունները",
@@ -680,9 +570,9 @@
 "firstSeenBaku": "2026-12-31 19:44"
 },
 {
-"title": "2026-12-30 Մեսսիի հայկական ներդրումը և Հայաստանի արգենտինական անակնկալը",
-"url": "https://www.1in.am/3795637.html",
-"firstSeenBaku": "2026-12-30 22:01"
+"title": "2026-12-31 Հայաստանի թանկ պարտքը և Ադրբեջանի 74մլրդ դոլարը",
+"url": "https://www.1in.am/3796185.html",
+"firstSeenBaku": "2027-01-01 06:07"
 },
 {
 "title": "Համավարակի միլիոնները. «Մեդլայնի» ֆինանսական հետքը Հայաստանից ԱՄՆ",
@@ -695,28 +585,11 @@
 "firstSeenBaku": "2026-12-31 19:44"
 }
 ],
-"primeminister": [
-{
-"title": "Over 900 million dollars' worth of assets and funds have been returned to the Republic of Armenia; the Government adopts further decisions regarding the restitution of illicit assets",
-"url": "https://www.primeminister.am/en/press-release/item/2026/12/30/Cabinet-meeting/",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "Today's award winners prove that the citizen is the pillar of the Republic of Armenia and statehood. The Prime Minister attends the \"Hero of Our Times\" award ceremony",
-"url": "https://www.primeminister.am/en/press-release/item/2026/12/29/Nikol-Pashinyan-the-Hero-of-Our-Time/",
-"firstSeenBaku": "2026-12-30 22:01"
-}
-],
 "civilnet": [
 {
 "title": "31 December 2026, 20:05 Armenia in 2026: Peace, Power and Political Reality",
 "url": "https://civilnet.am/en/news/1016286",
 "firstSeenBaku": "2027-01-01 01:33"
-},
-{
-"title": "30 December 2026, 15:02 New attempted abduction by Russian military personnel reported in Armenia",
-"url": "https://civilnet.am/en/news/1016332",
-"firstSeenBaku": "2026-12-30 22:01"
 },
 {
 "title": "Should Armenia change its constitution for peace?",
@@ -786,11 +659,6 @@
 "title": "What would you give Armenia if you were Father Frost? Video poll in Yerevan",
 "url": "https://jam-news.net/what-would-you-give-armenia-if-you-were-father-frost-video-poll-in-yerevan/",
 "firstSeenBaku": "2026-12-31 04:00"
-},
-{
-"title": "Armenia, Azerbaijan, and Georgia, top stories this morning",
-"url": "https://jam-news.net/news-in-azerbaijan-armenia-georgia-28-31-december-2026/",
-"firstSeenBaku": "2026-12-30 22:01"
 }
 ],
 "eeas-press": [
@@ -836,11 +704,6 @@
 "firstSeenBaku": "2026-12-31 11:20"
 },
 {
-"title": "Armenia Artsakh Fund delivers $17.4 million in medicines in 2026",
-"url": "https://armenianweekly.com/2026/12/30/armenia-artsakh-fund-delivers-17-4-million-in-medicines-in-2026/",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
 "title": "ANCA welcomes Rep. Gottheimer’s support for Jerusalem’s Armenian Quarter",
 "url": "https://armenianweekly.com/2026/12/16/anca-welcomes-rep-gottheimers-support-for-jerusalems-armenian-quarter/",
 "firstSeenBaku": "2026-12-31 11:20"
@@ -881,7 +744,24 @@
 "firstSeenBaku": "2026-12-31 04:00"
 }
 ],
+"arfd": [
+{
+"title": "Azerbaijan’s Diplomatic Tour Served to Normalize F",
+"url": "https://www.arfd.am/eng/news/8898/",
+"firstSeenBaku": "2027-01-01 06:07"
+}
+],
 "301am": [
+{
+"title": "Where the Fancy Began in 19th-Century Yerevan: Yegor Khanzadyan’s House",
+"url": "https://www.301.am/2026/12/24/where-the-fancy-began-in-19th-century-yerevan-yegor-khanzadyans-house/",
+"firstSeenBaku": "2027-01-01 06:07"
+},
+{
+"title": "Armenia Names Its Best Athletes of 2026",
+"url": "https://www.301.am/2026/12/24/armenia-names-its-best-athletes-of-2026/",
+"firstSeenBaku": "2027-01-01 06:07"
+},
 {
 "title": "Obscuring Torture, Obstructing Rehabilitation: Returned Armenian Hostages’ Recovery Left to the Government’s Unfettered Discretion",
 "url": "https://www.301.am/2026/12/16/obscuring-torture-obstructing-rehabilitation-returned-armenian-hostages-recovery-left-to-the-governments-unfettered-discretion/",
@@ -924,16 +804,6 @@
 }
 ],
 "alphanews": [
-{
-"title": "“We discussed arranging regular visits for those in prison with Baku”: Pashinyan December 30 2026, 13:00",
-"url": "https://alphanews.am/en/we-discussed-arranging-regular-visits-for-those-in-prison-with-baku-pashinyan/",
-"firstSeenBaku": "2026-12-30 22:01"
-},
-{
-"title": "“I see Armenia in the EU, it’s only a question of timing”: Pashinyan December 30 2026, 12:30",
-"url": "https://alphanews.am/en/i-see-armenia-in-the-eu-its-only-a-question-of-timing-pashinyan/",
-"firstSeenBaku": "2026-12-30 22:01"
-},
 {
 "title": "Beniamin Matevosyan: “I was forced to”: Pashinyan to Putin on the adopted EU law",
 "url": "https://alphanews.am/en/projects/beniamin-matevosyan-i-was-forced-to-pashinyan-to-putin-on-the-adopted-eu-law/",
