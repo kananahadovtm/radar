@@ -1,13 +1,13 @@
 {
-"generatedAt": "2027-01-02T00:10:22.346018+00:00",
-"generatedAtBaku": "2027-01-02 04:10",
+"generatedAt": "2027-01-02T07:07:16.171756+00:00",
+"generatedAtBaku": "2027-01-02 11:07",
 "hours": 30,
 "pages": {
 "apa": [
 {
-"title": "Finlandiya NATO-nun hava məkanına nəzarət sisteminə qoşulub 22:57 1 yanvar 2027",
-"url": "https://apa.az/avropa/finlandiya-nato-nun-hava-mekanina-nezaret-sistemine-qosulub-1027968",
-"firstSeenBaku": "2027-01-02 04:10"
+"title": "Azərbaycanda əczaçılıq məhsullarının istehsalı 53%-dən çox artıb 10:44 2 yanvar 2027",
+"url": "https://apa.az/aqrar-senaye-kompleksi/azerbaycanda-eczaciliq-mehsullarinin-istehsali-53-den-cox-artib-1028122",
+"firstSeenBaku": "2027-01-02 11:07"
 },
 {
 "title": "2026-cı il – Azərbaycanın dövlətçilik tarixində geosiyasi yüksəliş və fundamental nailiyyətlər mərhələsi – TƏHLİL 12:50 1 yanvar 2027",
@@ -28,24 +28,9 @@
 "title": "Birinci vitse-prezident Mehriban Əliyeva sosial media hesablarında Yeni il münasibətilə paylaşım edib 02:05",
 "url": "https://apa.az/resmi-xeber/birinci-vitse-prezident-mehriban-eliyeva-sosial-media-hesablarinda-yeni-il-munasibetile-paylasim-edib-1027867",
 "firstSeenBaku": "2027-01-01 06:07"
-},
-{
-"title": "Prezident İlham Əliyevin Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il münasibətilə müraciəti - VİDEO - YENİLƏNİB 00:03",
-"url": "https://apa.az/resmi-xeber/prezident-ilham-eliyevin-dunya-azerbaycanlilarinin-hemreyliyi-gunu-ve-yeni-il-munasibetile-muracieti-video-yenilenib-1027820",
-"firstSeenBaku": "2027-01-01 01:33"
-},
-{
-"title": "18:51 1 yanvar 2027 Bakı Metropoliteni: Metro nəqliyyatının dayanıqlı inkişafı maliyyələşmə modelindən də asılıdır",
-"url": "https://apa.az/infrastruktur/baki-metropoliteni-metro-neqliyyatinin-dayaniqli-inkisafi-maliyyelesme-modelinden-de-asilidir-1027939",
-"firstSeenBaku": "2027-01-01 22:30"
 }
 ],
 "qafqazinfo": [
-{
-"title": "Bakıda yüz minlərlə insan Prezidentin müraciətini belə dinlədi - Video",
-"url": "https://qafqazinfo.az/news/detail/bakida-yuz-minlerle-insan-prezidentin-muracietini-bele-dinledi-video-533902",
-"firstSeenBaku": "2027-01-01 14:12"
-},
 {
 "title": "Bakıda yüz minlərlə insan Prezidentin müraciətini belə dinlədi - Video",
 "url": "https://bax.tv/embed/230762.html",
@@ -62,14 +47,14 @@
 "firstSeenBaku": "2027-01-01 14:12"
 },
 {
-"title": "“Zəngəzur dəhlizi beynəlxalq nəqliyyat marşrutuna çevrilir”",
-"url": "https://qafqazinfo.az/news/detail/zengezur-dehlizi-beynelxalq-neqliyyat-marsrutuna-cevrilir-533888",
-"firstSeenBaku": "2027-01-01 01:33"
-},
-{
 "title": "Dünya yanacaq bazarında böhran: Azərbaycan hansı mövqedədir?",
 "url": "https://qafqazinfo.az/news/detail/dunya-yanacaq-bazarinda-bohran-azerbaycan-hansi-movqededir-533934",
 "firstSeenBaku": "2027-01-01 22:30"
+},
+{
+"title": "Bakıda yüz minlərlə insan Prezidentin müraciətini belə dinlədi - Video",
+"url": "https://qafqazinfo.az/news/detail/bakida-yuz-minlerle-insan-prezidentin-muracietini-bele-dinledi-video-533902",
+"firstSeenBaku": "2027-01-01 14:12"
 },
 {
 "title": "50 min avroya görə “Qarabağ”la matçı ləğv etdilər",
@@ -80,19 +65,9 @@
 "title": "Mehriban Əliyevadan bayram - Təbriki",
 "url": "https://qafqazinfo.az/news/detail/mehriban-eliyevadan-bayram-tebriki-533893",
 "firstSeenBaku": "2027-01-01 06:07"
-},
-{
-"title": "Mehriban Əliyeva və qızları bayramı onlarla keçirdi - Fotolar",
-"url": "https://qafqazinfo.az/news/detail/mehriban-eliyeva-ve-qizlari-bayrami-onlarla-kecirdi-fotolar-533884",
-"firstSeenBaku": "2027-01-01 01:33"
 }
 ],
 "haqqin": [
-{
-"title": "Новость дня Мы — великий народ, а Азербайджан — уже средняя держава",
-"url": "https://haqqin.az/newsarchive/402843",
-"firstSeenBaku": "2027-01-01 01:33"
-},
 {
 "title": "Больше никаких «случайных» ракет: Финляндия вошла в ПВО НАТО",
 "url": "https://haqqin.az/newsarchive/402911",
@@ -101,19 +76,19 @@
 ],
 "news.am": [
 {
-"title": "Երազանքս քայլելն է. Շաքիում ադրբեջանցու կրшկոցից վիրավորված Անին Ամանորը հիվանդանոցում է դիմավորում",
-"url": "https://news.am/hy/video/1084715",
-"firstSeenBaku": "2027-01-01 01:33"
+"title": "Իսրայելը քաղաքացիներին կոչ է արել չմեկնել Հայաստան և ևս երեք երկիր՝ Իրանի հնարավոր հարձակումների սպառնալիքի պատճառով",
+"url": "https://news.am/hy/news/1084883",
+"firstSeenBaku": "2027-01-02 11:07"
 },
 {
-"title": "Այսօրվանից Երևանի տրանսպորտի սակագները կփոխվեն հունվարի 1, 13:50",
-"url": "https://news.am/hy/news/1084582",
-"firstSeenBaku": "2027-01-01 14:12"
+"title": "10:55 Իրանը սպառնում է սպանել Թրամփին, նրա ընտանիքին և ԱՄՆ պաշտոնյաներին․ Սպիտակ տան մամուլի քարտուղար",
+"url": "https://news.am/hy/news/1084884",
+"firstSeenBaku": "2027-01-02 11:07"
 },
 {
-"title": "Պետք է խաղաղ ապրել հարևանների հետ, սահմանները բացել. Խաչատուրյան ՀՀ նախագահ Վահագն Խաչատուրյանն ուղերձ է հղել Ամանորի կապակցությամբ: <<Սիրելի՛ հայրենակիցներ, դեկտեմբերի 31, 20:44",
-"url": "https://news.am/hy/video/1084688",
-"firstSeenBaku": "2027-01-01 01:33"
+"title": "09:55 ԱՄՆ Կոնգրեսին տեղեկացրել են Իրանին հասցվող հարվածների մասին, բայց դեմոկրատներին չեն բավարարում Թրամփի բացատրությունները",
+"url": "https://news.am/hy/news/1084876",
+"firstSeenBaku": "2027-01-02 11:07"
 },
 {
 "title": "Երեմյանի փորձը՝ Հայաստանի կայուն գյուղատնտեսության զարգացման համար հոկտեմբերի 24, 11:39",
@@ -151,23 +126,38 @@
 "title": "Գիտություն Աստղագիտական ի՞նչ երևույթներ են Հայաստանի տարածքից տեսանելի լինելու 2027 թվականին 17:17, 24 դեկտեմբերի",
 "url": "https://armenpress.am/hy/article/1269209",
 "firstSeenBaku": "2027-01-01 06:07"
+},
+{
+"title": "Դավիթ Ստեփանյան Քաղաքագետ Քաղաքագետի կարծիքով՝ Թրամփ-Ալիև հանդիպումը դրական կանդրադառնա Հայաստան-Ադրբեջան խաղաղության գործընթացի վրա 16:39, 2 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1267201",
+"firstSeenBaku": "2027-01-02 11:07"
+},
+{
+"title": "Արմեն Պետրոսյան Թրամփ-Ալիև հանդիպումն էականորեն մեծացնում է խաղաղության գինը Հարավային Կովկասում. Արմեն Պետրոսյան 16:25, 2 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1267199",
+"firstSeenBaku": "2027-01-02 11:07"
+},
+{
+"title": "Չինաստան «China Southern Airlines»-ը Երևան–Ուրումչի երթուղով գործարկել է միջազգային տարանցիկ ուղևորափոխադրումների ծառայություն 15:05, 2 դեկտեմբերի",
+"url": "https://armenpress.am/hy/article/1267186",
+"firstSeenBaku": "2027-01-02 11:07"
 }
 ],
 "armenpress-en": [
-{
-"title": "22:35, 31 December 2026 New Year message by RA NA President Ruben Rubinyan",
-"url": "https://armenpress.am/en/article/1269684",
-"firstSeenBaku": "2027-01-01 01:33"
-},
 {
 "title": "Science One of five eclipses in 2027 to be fully visible from Armenia 17:29, 24 December",
 "url": "https://armenpress.am/en/article/1269209",
 "firstSeenBaku": "2027-01-01 06:07"
 },
 {
-"title": "Johnny Melikyan Wrapping up 2026, expert says Armenia's foreign policy poised for tangible results next year 09:13, 24 December",
-"url": "https://armenpress.am/en/article/1269064",
-"firstSeenBaku": "2027-01-01 01:33"
+"title": "David Stepanyan Trump-Aliyev meeting to positively impact Armenia-Azerbaijan peace process, analyst says 16:50, 2 December",
+"url": "https://armenpress.am/en/article/1267201",
+"firstSeenBaku": "2027-01-02 11:07"
+},
+{
+"title": "Armen Petrosyan Trump-Aliyev meeting raises stakes for peace in South Caucasus, analyst says 16:35, 2 December",
+"url": "https://armenpress.am/en/article/1267199",
+"firstSeenBaku": "2027-01-02 11:07"
 },
 {
 "title": "Culture Homecoming of Manuscripts – Armenian government donates exceptional manuscripts to the Matenadaran 21:39, 25 December",
@@ -178,6 +168,11 @@
 "title": "Culture National Gallery of Armenia’s new shop-café-bookstore offers art-inspired souvenirs and more 17:48, 25 December",
 "url": "https://armenpress.am/en/article/1269316",
 "firstSeenBaku": "2027-01-02 04:10"
+},
+{
+"title": "China China Southern Airlines launches international through-transit services on Yerevan–Urumqi route 15:09, 2 December",
+"url": "https://armenpress.am/en/article/1267186",
+"firstSeenBaku": "2027-01-02 11:07"
 }
 ],
 "azatutyun": [
@@ -185,11 +180,6 @@
 "title": "Ալիև. «Զանգեզուրի միջանցքը» վերածվում է միջազգային տրանսպորտային երթուղու",
 "url": "https://www.azatutyun.am/a/33931653.html",
 "firstSeenBaku": "2027-01-01 14:12"
-},
-{
-"title": "2027 թվականը լինելու է առանցքային և շրջադարձային տարի. Փաշինյան",
-"url": "https://www.azatutyun.am/a/33931406.html",
-"firstSeenBaku": "2027-01-01 01:33"
 },
 {
 "title": "Ինչ ասացին Փաշինյանն ու Ալիևը Հայաստանի և Ադրբեջանի ժողովուրդներին",
@@ -210,19 +200,9 @@
 "title": "4 Երևանում հայ - ռուսական բարեկամությունը խորհրդանշող արձան բացվեց",
 "url": "https://www.azatutyun.am/a/25187524.html",
 "firstSeenBaku": "2027-01-01 06:07"
-},
-{
-"title": "5 «Հանրաքվեների երկիր Հայաստան»",
-"url": "https://www.azatutyun.am/a/33916614.html",
-"firstSeenBaku": "2027-01-01 06:07"
 }
 ],
 "tert": [
-{
-"title": "Եթե հանրապետականներն ու դեմոկրատները կարողանային միավորվել, ռեկորդներ կսահմանվեին. հակառակ դեպքում շատ ժամանակ կկորսվի. Թրամփ",
-"url": "https://www.tert.am/am/news/2027/01/01/trump-new-year/4296088",
-"firstSeenBaku": "2027-01-01 22:30"
-},
 {
 "title": "Վրաստանը մոտ 597 տոննա մանդարին է արտահանել Հայաստան",
 "url": "https://www.tert.am/am/news/2027/01/01/mandarin-armenia-georgia/4296064",
@@ -234,36 +214,21 @@
 "firstSeenBaku": "2027-01-01 22:30"
 },
 {
-"title": "Հավատում ենք, որ միասին կարող ենք հաղթահարել բոլոր փորձությունները, կանգնեցնել անվերջ զիջումների անիվը, ուղղել մեր մեջքը և ունենալ արժանապատիվ ու անվտանգ հայրենիք. «Հայաստան» դաշինք",
-"url": "https://www.tert.am/am/news/2027/01/01/armenia-frakcia/4296004",
-"firstSeenBaku": "2027-01-01 14:12"
-},
-{
-"title": "Ամանորին Հանրապետության հրապարակում որևէ հատուկ տոնական միջոցառում տեղի չունեցավ. հազարավոր զբոսաշրջիկներ, հիասթափված և դժգոհ, ստիպված եղան վերադառնալ իրենց կացության վայրեր. իրանցի զբոսաշրջիկները հիասթափված են Երևանից",
-"url": "https://www.tert.am/am/news/2027/01/01/iran-yerevan/4296082",
-"firstSeenBaku": "2027-01-01 22:30"
+"title": "Մերկասառույցի պատճառով Երևան-Արմավիր ավտոճանապարհին բшխվել են 6 ավտոմեքենա. կան վիրավnրներ",
+"url": "https://www.tert.am/am/news/2027/01/02/armavir-region/4296098",
+"firstSeenBaku": "2027-01-02 11:07"
 }
 ],
 "hetq": [
 {
-"title": "Նիկոլ Փաշինյանի ամանորյա ուղերձը 23:49, 31 դեկտեմբերի 2026",
-"url": "https://hetq.am/hy/article/186642",
-"firstSeenBaku": "2027-01-01 01:33"
+"title": "Հայաստանում մի շարք ճանապարհներ փակ են 10:14, 2 հունվարի",
+"url": "https://hetq.am/hy/article/186651",
+"firstSeenBaku": "2027-01-02 11:07"
 },
 {
 "title": "Միլենա Գևորգյան Վահե Սարուխանյան Ֆրունզ Ավետիսյան «ԴասաTOOL»․ ինչպես ստուգել արտասահմանում գրանցված ընկերություններն ու դրանց կապերը 19:00, 17 դեկտեմբերի 2026",
 "url": "https://hetq.am/hy/article/186378",
 "firstSeenBaku": "2027-01-01 14:12"
-},
-{
-"title": "Մայամիի համաձայնությունը, Հայաստանը և պանթուրքիզմի շուրջ բանավեճը 10:30, 24 դեկտեմբերի 2026",
-"url": "https://hetq.am/hy/article/186493",
-"firstSeenBaku": "2027-01-01 01:33"
-},
-{
-"title": "Նարեկ Ալեքսանյան Լուսանկարներ Կեսգիշերնանց Երևան (լուսանկարներ) 23:13, 9 դեկտեմբերի 2026",
-"url": "https://hetq.am/hy/article/186105",
-"firstSeenBaku": "2027-01-01 01:33"
 }
 ],
 "hraparak": [
@@ -290,23 +255,18 @@
 ],
 "1in": [
 {
-"title": "Ի՞նչ է թողնում Մակրոնը Հայաստանին Հեղինակ՝ Արա Խանբաբյան 21:00 2027.01.01",
+"title": "Հորմուզի պատերազմը և Մեղրիի խաղաղությունը Հեղինակ՝ Արման Բաբաջանյան 09:00 2027.01.02",
+"url": "https://www.1in.am/3796565.html",
+"firstSeenBaku": "2027-01-02 11:07"
+},
+{
+"title": "Ադրբեջանը թանկացնում է բենզինը․ ի՞նչ է սպասվում Հայաստանին Հեղինակ՝ Աբրահամ Թադևոսյան 10:15 2027.01.02",
+"url": "https://www.1in.am/3796583.html",
+"firstSeenBaku": "2027-01-02 11:07"
+},
+{
+"title": "Ի՞նչ է թողնում Մակրոնը Հայաստանին",
 "url": "https://www.1in.am/3796443.html",
-"firstSeenBaku": "2027-01-01 22:30"
-},
-{
-"title": "Ինչպես «Ինտերֆաքսը» Հայաստանի իրանական գազը նվիրաբերեց «Գազպրոմին» Հեղինակ՝ Աբրահամ Թադևոսյան 22:00 2027.01.01",
-"url": "https://www.1in.am/3796428.html",
-"firstSeenBaku": "2027-01-01 22:30"
-},
-{
-"title": "Ի՞նչ է կորցնում Իրանը հայ-ադրբեջանական խաղաղությունից Հեղինակ՝ Կարինե Հարությունյան 21:15 2027.01.01",
-"url": "https://www.1in.am/3796446.html",
-"firstSeenBaku": "2027-01-01 22:30"
-},
-{
-"title": "Հայաստանի 7 և Ադրբեջանի 90 միլիարդները․ ինչ արժե խաղաղությունը երկու պետությունների հաշվեկշիռներում",
-"url": "https://www.1in.am/3796434.html",
 "firstSeenBaku": "2027-01-01 22:30"
 },
 {
@@ -315,17 +275,27 @@
 "firstSeenBaku": "2027-01-01 22:30"
 },
 {
-"title": "ԵԱՏՄ 5 երկրների շուկան Հայաստանի համար բացելու է վեցերորդը",
-"url": "https://www.1in.am/3796431.html",
+"title": "Ինչպես «Ինտերֆաքսը» Հայաստանի իրանական գազը նվիրաբերեց «Գազպրոմին»",
+"url": "https://www.1in.am/3796428.html",
 "firstSeenBaku": "2027-01-01 22:30"
 },
 {
-"title": "Ձյունը կհեռանա, բայց ձմեռը դեռ անակնկալներ ունի Հունվարի 1-ի ցերեկը հանրապետության առանձին շրջաններում, այդ թվում՝ Երևանում, սպասվում է թույլ ձյուն։ Սակայն առաջիկա օրերին եղանակը կփոխվի․ հունվարի 2-6-ը … 22:30 2027.01.01",
-"url": "https://www.1in.am/3796529.html",
+"title": "Ի՞նչ է կորցնում Իրանը հայ-ադրբեջանական խաղաղությունից",
+"url": "https://www.1in.am/3796446.html",
+"firstSeenBaku": "2027-01-01 22:30"
+},
+{
+"title": "Պահեստային տարածքում հրդեհ է բռնկվել Հունվարի 1-ին՝ ժամը 17։54-ին, ՆԳՆ 112 օպերատիվ կառավարման կենտրոն ահազանգ է ստացվել, որ հրդեհ է բռնկվել Երևան քաղաքի Արին Բերդի … 00:00 2027.01.02",
+"url": "https://www.1in.am/3796553.html",
 "firstSeenBaku": "2027-01-02 04:10"
 },
 {
-"title": "Ալիևը ամանորյա ուղերձում խոսել է տարածաշրջանի մասին 19:45 2027.01.01",
+"title": "Վերջին 90 տարում Հայաստանում հունվարի միջին ջերմաստիճանը բարձրացել է 1,8 աստիճանով 1935-2025 թվականների ընթացքում Հայաստանում հունվարի օդի միջին ամսական ջերմաստիճանը բարձրացել է 1,8 աստիճանով, իսկ տեղումների քանակը նվազել է շուրջ 8 …",
+"url": "https://www.1in.am/3796538.html",
+"firstSeenBaku": "2027-01-02 04:10"
+},
+{
+"title": "Ալիևը ամանորյա ուղերձում խոսել է տարածաշրջանի մասին",
 "url": "https://www.1in.am/3796510.html",
 "firstSeenBaku": "2027-01-02 04:10"
 },
@@ -335,14 +305,14 @@
 "firstSeenBaku": "2027-01-01 22:30"
 },
 {
+"title": "Իսրայելը քաղաքացիներին հորդորել է չայցելել Հայաստան և ևս երեք երկիր 10:45 2027.01.02",
+"url": "https://www.1in.am/3796592.html",
+"firstSeenBaku": "2027-01-02 11:07"
+},
+{
 "title": "Հայաստանը, ԱՄՆ-ը, Ադրբեջանը, Թուրքիան, Ղազախստանն ու Ուզբեկստանը ստորագրեցին «Թրամփի ուղու» հռչակագիրը",
 "url": "https://www.1in.am/3790717.html",
 "firstSeenBaku": "2027-01-01 14:12"
-},
-{
-"title": "Վերջին 90 տարում Հայաստանում հունվարի միջին ջերմաստիճանը բարձրացել է 1,8 աստիճանով",
-"url": "https://www.1in.am/3796538.html",
-"firstSeenBaku": "2027-01-02 04:10"
 },
 {
 "title": "Նոր տարին՝ խաղաղության, հույսի և լուսավոր օրերի ակնկալիքով․ ՆԳ նախարարն այցելել է փոքրիկ Տիգրանի ընտանիքին",
@@ -355,36 +325,21 @@
 "firstSeenBaku": "2027-01-01 14:12"
 },
 {
-"title": "Ռուսաստանի հետ փոխշահավետությունը չի աշխատելու. Հայաստանը պիտի պլան «Բ» ունենա",
-"url": "https://www.1in.am/3796025.html",
-"firstSeenBaku": "2027-01-01 01:33"
+"title": "2027-01-01 ԵԱՏՄ 5 երկրների շուկան Հայաստանի համար բացելու է վեցերորդը",
+"url": "https://www.1in.am/3796431.html",
+"firstSeenBaku": "2027-01-01 22:30"
 },
 {
 "title": "2027-01-01 Կոպիրկինը հեռանում է․ ի՞նչ կորցրեց ՌԴ-ն Հայաստանում 8,5 տարում",
 "url": "https://www.1in.am/3796419.html",
 "firstSeenBaku": "2027-01-01 22:30"
-},
-{
-"title": "Համավարակի միլիոնները. «Մեդլայնի» ֆինանսական հետքը Հայաստանից ԱՄՆ",
-"url": "https://www.1in.am/3788392.html",
-"firstSeenBaku": "2027-01-01 01:33"
 }
 ],
 "civilnet": [
 {
-"title": "31 December 2026, 20:05 Armenia in 2026: Peace, Power and Political Reality",
-"url": "https://civilnet.am/en/news/1016286",
-"firstSeenBaku": "2027-01-01 01:33"
-},
-{
 "title": "Aliyev’s new demands and Armenia’s relations with Russia In this week’s episode of Insights, Eric Hacopian examines Azerbaijani President Ilham Aliyev’s renewed push for the so-called “Western Azerbaijan” agenda",
 "url": "https://civilnet.am/en/news/1016056",
 "firstSeenBaku": "2027-01-01 14:12"
-},
-{
-"title": "Should Armenia change its constitution for peace?",
-"url": "https://civilnet.am/en/stories/1422",
-"firstSeenBaku": "2027-01-01 01:33"
 },
 {
 "title": "Armenia, Azerbaijan agree to hold meetings in each other's capitals",
@@ -397,14 +352,9 @@
 "firstSeenBaku": "2027-01-02 04:10"
 },
 {
-"title": "Why drugs cost more in Armenia than in Georgia and Moldova By Zhanna Avagyan Levon is 72 and has a chronic lung disease. An inhaler keeps him breathing, and he needs a new one every month. At a pharmacy in Yerevan, it costs 09 December 2026, 16:41",
-"url": "https://civilnet.am/en/news/1015873",
-"firstSeenBaku": "2027-01-01 01:33"
-},
-{
-"title": "Podcast The Creative Economy: Armenia’s Next Big Opportunity 23 November 2026, 20:05",
-"url": "https://civilnet.am/en/news/1015585",
-"firstSeenBaku": "2027-01-01 01:33"
+"title": "Hrair Balian OPINION: Russia's loss is not yet Armenia's gain 25 December 2026, 23:03",
+"url": "https://civilnet.am/en/news/1016227",
+"firstSeenBaku": "2027-01-02 11:07"
 },
 {
 "title": "Important EU spokesperson acknowledges Armenia’s need for ties with Iran By Alexander Pracht The European Union understands that Armenia needs to maintain relations with Iran, despite Brussels’ criticism of the country’s current regime, 17 December 2026, 15:48",
@@ -434,18 +384,18 @@
 "firstSeenBaku": "2027-01-02 04:10"
 }
 ],
-"eeas-armenia": [
+"jam-news": [
 {
-"title": "Armenia and EU mark the 9th anniversary of the signing of CEPA",
-"url": "https://www.eeas.europa.eu/delegations/armenia/armenia-and-eu-mark-9th-anniversary-signing-cepa_en?s=216",
-"firstSeenBaku": "2027-01-01 01:33"
+"title": "Armenian PM: “The main achievement of 2026 was the return of 55,000 citizens to Armenia”",
+"url": "https://jam-news.net/pashinyan-on-armenias-main-achievements-in-2026-the-return-of-55000-citizens/",
+"firstSeenBaku": "2027-01-02 11:07"
 }
 ],
 "armenianweekly": [
 {
-"title": "Afterthought: Armenia and the U.S. foreign policy establishment",
-"url": "https://armenianweekly.com/2026/12/31/afterthought-armenia-and-the-u-s-foreign-policy-establishment/comment-page-1/",
-"firstSeenBaku": "2027-01-01 01:33"
+"title": "ANCA mobilizes Congress against Trump’s reward for Azerbaijan",
+"url": "https://armenianweekly.com/2026/12/02/anca-mobilizes-congress-against-trumps-reward-for-azerbaijan/",
+"firstSeenBaku": "2027-01-02 11:07"
 },
 {
 "title": "Axe murderer, NATO program director serve on same defense journal",
@@ -472,51 +422,31 @@
 "firstSeenBaku": "2027-01-01 06:07"
 },
 {
-"title": "ECtHR Again Rejects Azerbaijan’s Request to Lift Interim Measures, Demands Armenian Hostages’ Verdicts and Medical Records",
-"url": "https://www.301.am/2026/12/09/ecthr-again-rejects-azerbaijans-request-to-lift-interim-measures-demands-armenian-hostages-verdicts-and-medical-records/",
-"firstSeenBaku": "2027-01-01 01:33"
-},
-{
-"title": "Pashinyan Plans to Hold Constitutional and EU–EAEU Referendums Simultaneously in 2027",
-"url": "https://www.301.am/2026/12/09/pashinyan-plans-to-hold-constitutional-and-eu-eaeu-referendums-simultaneously-in-2027/",
-"firstSeenBaku": "2027-01-01 01:33"
-},
-{
 "title": "Armenian Cultural Heritage Under Threat: 2026 in Review",
 "url": "https://www.301.am/2026/12/17/armenian-cultural-heritage-under-threat-2026-in-review/",
 "firstSeenBaku": "2027-01-01 14:12"
 },
 {
-"title": "37 Years Ago, Armenia and Artsakh Adopted a Historic Resolution on Reunification",
-"url": "https://www.301.am/2026/12/01/37-years-ago-armenia-and-artsakh-adopted-a-historic-resolution-on-reunification/",
-"firstSeenBaku": "2027-01-01 01:33"
+"title": "Ahead of Possible Snap Elections, Who Gets to Vote in Armenia?",
+"url": "https://www.301.am/2026/11/16/ahead-of-possible-snap-elections-who-gets-to-vote-in-armenia/",
+"firstSeenBaku": "2027-01-02 11:07"
 },
 {
-"title": "History Museum of Armenia Continues to Present Western Armenia as “Eastern Anatolia”",
-"url": "https://www.301.am/2026/12/01/history-museum-of-armenia-continues-to-present-western-armenia-as-eastern-anatolia/",
-"firstSeenBaku": "2027-01-01 01:33"
-},
-{
-"title": "Armenia’s New Constitution Draft Removes Independence Declaration, Reflects Aliyev’s Demands and Raises Fears of Expanding State Control",
-"url": "https://www.301.am/2026/11/23/armenias-new-constitution-draft-removes-independence-declaration-reflects-aliyevs-demands-and-raises-fears-of-expanding-state-control/",
-"firstSeenBaku": "2027-01-01 01:33"
+"title": "Azerbaijan Destroys Memorial Complex in Khramort, Occupied Artsakh",
+"url": "https://www.301.am/2026/12/18/azerbaijan-destroys-memorial-complex-in-khramort-occupied-artsakh/",
+"firstSeenBaku": "2027-01-02 11:07"
 }
 ],
 "alphanews": [
 {
-"title": "Beniamin Matevosyan: “I was forced to”: Pashinyan to Putin on the adopted EU law",
-"url": "https://alphanews.am/en/projects/beniamin-matevosyan-i-was-forced-to-pashinyan-to-putin-on-the-adopted-eu-law/",
-"firstSeenBaku": "2027-01-01 01:33"
+"title": "Economic price of leaving the EAEU to become Armenia’s main problem: Yakov Kedmi December 25 2026, 21:30",
+"url": "https://alphanews.am/en/economic-price-of-leaving-the-eaeu-to-become-armenias-main-problem-yakov-kedmi/",
+"firstSeenBaku": "2027-01-02 11:07"
 },
 {
-"title": "More than 9,000 children in Yerevan are on kindergarten waiting lists: when will you start building? Manukyan to finance minister December 09 2026, 12:40",
-"url": "https://alphanews.am/en/more-than-9000-children-in-yerevan-are-on-kindergarten-waiting-lists-when-will-you-start-building-manukyan-to-finance-minister/",
-"firstSeenBaku": "2027-01-01 01:33"
-},
-{
-"title": "EDB forecast for 2027: price growth in Armenia to slow to 3.8%, key rate to hold near 7.25% December 09 2026, 14:30",
-"url": "https://alphanews.am/en/edb-forecast-for-2027-price-growth-in-armenia-to-slow-to-3-8-key-rate-to-hold-near-7-25/",
-"firstSeenBaku": "2027-01-01 01:33"
+"title": "Armenian film “Zemfo” enters competition program of Rotterdam International Film Festival December 18 2026, 13:30",
+"url": "https://alphanews.am/en/armenian-film-zemfo-enters-competition-program-of-rotterdam-international-film-festival/",
+"firstSeenBaku": "2027-01-02 11:07"
 }
 ]
 }
